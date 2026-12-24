@@ -12,16 +12,16 @@ async function open(): Promise<Page> {
   await p.waitForTimeout(900);
   return p;
 }
-// Three tabs share the stops: quicker, without swamping the graphics card.
+// Four tabs share the stops: quicker, without swamping the graphics card.
 let next = 0;
 if (!stops.length) await (await open()).screenshot({ path: `${prefix}.png` });
-await Promise.all(Array.from({ length: Math.min(3, stops.length) }, async () => {
+await Promise.all(Array.from({ length: Math.min(4, stops.length) }, async () => {
   const p = await open();
   while (next < stops.length) {
     const s = stops[next++], [n, t = '0.5'] = s.split(':');
     await p.bringToFront();
     await p.evaluate(([n, t]) => { const x = document.querySelectorAll<HTMLElement>('.tube b')[+n]; if (!x) return; const total = document.documentElement.scrollHeight - innerHeight; scrollTo(0, (parseFloat(x.style.top) + parseFloat(x.style.height) * +t) / 100 * total); }, [n, t]);
-    await p.waitForTimeout(1100); await p.screenshot({ path: `${prefix}-${n}${s.includes(':') ? '-' + t : ''}.png` });
+    await p.waitForTimeout(900); await p.screenshot({ path: `${prefix}-${n}${s.includes(':') ? '-' + t : ''}.png` });
   }
 }));
 await b.close();
