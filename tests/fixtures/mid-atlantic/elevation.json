@@ -1,0 +1,13 @@
+{
+  "results": [
+    {
+      "dataset": "gebco2020",
+      "elevation": -3385.0,
+      "location": {
+        "lat": 30.0,
+        "lng": -40.0
+      }
+    }
+  ],
+  "status": "OK"
+}

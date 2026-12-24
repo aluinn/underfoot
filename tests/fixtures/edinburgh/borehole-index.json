@@ -1,0 +1,1906 @@
+{
+    "type":"FeatureCollection",
+    "features":[
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"NT27SE9",
+                "name":"WELL AT ST ANDREW SQ GARDENS",
+                "grid_ref":"NT 25590 74110",
+                "easting":325590.0,
+                "northing":674110.0,
+                "precision":"\u00b1 10 METRES",
+                "length":-2.0,
+                "year_known":null,
+                "sitereport":null,
+                "held_at":"MH",
+                "id":1035345.0,
+                "length_scan_cat":"-2_Y",
+                "bgs_id":1035345.0,
+                "date_updated":"2019-06-03T13:47:15",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/1035345",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":1035345.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -3.193248821785829,
+                    55.95422977381731
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"NT27SE10",
+                "name":"WELL AT CALTON RD",
+                "grid_ref":"NT 26100 73960",
+                "easting":326100.0,
+                "northing":673960.0,
+                "precision":"\u00b1 10 METRES",
+                "length":-2.0,
+                "year_known":"1912",
+                "sitereport":null,
+                "held_at":"MH",
+                "id":1035346.0,
+                "length_scan_cat":"-2_Y",
+                "bgs_id":1035346.0,
+                "date_updated":"2025-06-09T12:36:19",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/1035346",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":1035346.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -3.185041999307776,
+                    55.9529611639552
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"NT27SE37",
+                "name":"BANK OF SCOTLAND 3",
+                "grid_ref":"NT 25639 73676",
+                "easting":325639.0,
+                "northing":673676.0,
+                "precision":"\u00b1 10 METRES",
+                "length":-1.0,
+                "year_known":null,
+                "sitereport":null,
+                "held_at":"MH",
+                "id":1035373.0,
+                "length_scan_cat":"0_Y",
+                "bgs_id":1035373.0,
+                "date_updated":"2013-01-22T18:12:55",
+                "scan_url":"http://shop.bgs.ac.uk/GeoRecords",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":1035373.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -3.1923444203153624,
+                    55.95033883460247
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"NT27SE38",
+                "name":"BANK OF SCOTLAND 4",
+                "grid_ref":"NT 25639 73701",
+                "easting":325639.0,
+                "northing":673701.0,
+                "precision":"\u00b1 10 METRES",
+                "length":-1.0,
+                "year_known":null,
+                "sitereport":null,
+                "held_at":"MH",
+                "id":1035374.0,
+                "length_scan_cat":"0_Y",
+                "bgs_id":1035374.0,
+                "date_updated":"2013-01-22T18:12:55",
+                "scan_url":"http://shop.bgs.ac.uk/GeoRecords",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":1035374.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -3.1923513239188033,
+                    55.95056340466101
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"NT27SE40",
+                "name":"WELL AT ST MARYS BREWERY",
+                "grid_ref":"NT 26270 73610",
+                "easting":326270.0,
+                "northing":673610.0,
+                "precision":"\u00b1 10 METRES",
+                "length":-2.0,
+                "year_known":null,
+                "sitereport":null,
+                "held_at":"MH",
+                "id":1035376.0,
+                "length_scan_cat":"-2_Y",
+                "bgs_id":1035376.0,
+                "date_updated":"2019-07-03T13:48:00",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/1035376",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":1035376.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -3.1822243642841848,
+                    55.94984332175488
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"NT27SE42",
+                "name":"AITCHISONS BREWERY BORE",
+                "grid_ref":"NT 26304 73620",
+                "easting":326304.0,
+                "northing":673620.0,
+                "precision":"\u00b1 10 METRES",
+                "length":184.0,
+                "year_known":"1883",
+                "sitereport":null,
+                "held_at":"MWMH",
+                "id":1035378.0,
+                "length_scan_cat":"3_Y",
+                "bgs_id":1035378.0,
+                "date_updated":"2013-01-07T09:24:04",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/1035378",
+                "ags_log_url":null,
+                "water_well_ref":"NT27/14",
+                "scan_quality":"not Entered"
+            },
+            "id":1035378.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -3.1816827850184755,
+                    55.94993837222572
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"NT27SE55",
+                "name":"ABBEY BREWERY WELL E",
+                "grid_ref":"NT 26310 73880",
+                "easting":326310.0,
+                "northing":673880.0,
+                "precision":"\u00b1 METRE",
+                "length":60.96,
+                "year_known":"1868",
+                "sitereport":null,
+                "held_at":"MH",
+                "id":1035391.0,
+                "length_scan_cat":"3_Y",
+                "bgs_id":1035391.0,
+                "date_updated":"2018-01-22T11:41:02",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/1035391",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":1035391.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -3.181657882640463,
+                    55.95227483095038
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"NT27SE91/4",
+                "name":"E. PRINCES STREET GDNS 4",
+                "grid_ref":"NT 25599 73851",
+                "easting":325599.0,
+                "northing":673851.0,
+                "precision":"\u00b1 10 METRES",
+                "length":12.0,
+                "year_known":null,
+                "sitereport":null,
+                "held_at":"MH",
+                "id":1035445.0,
+                "length_scan_cat":"2_Y",
+                "bgs_id":1035445.0,
+                "date_updated":"2013-08-19T14:20:01",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/1035445",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":1035445.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -3.1930331508488115,
+                    55.95190462512787
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"NT27SE137/8",
+                "name":"MORAY HOUSE EXTENSIONS 8",
+                "grid_ref":"NT 26310 73674",
+                "easting":326310.0,
+                "northing":673674.0,
+                "precision":"\u00b1 10 METRES",
+                "length":5.0,
+                "year_known":null,
+                "sitereport":null,
+                "held_at":"MH",
+                "id":1035544.0,
+                "length_scan_cat":"1_Y",
+                "bgs_id":1035544.0,
+                "date_updated":"2013-01-22T18:01:15",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/1035544",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":1035544.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -3.1816015062140917,
+                    55.950424366760835
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"NT27SE137/11",
+                "name":"MORAY HOUSE EXTENSIONS 11",
+                "grid_ref":"NT 26281 73627",
+                "easting":326281.0,
+                "northing":673627.0,
+                "precision":"\u00b1 10 METRES",
+                "length":5.0,
+                "year_known":null,
+                "sitereport":null,
+                "held_at":"MH",
+                "id":1035547.0,
+                "length_scan_cat":"1_Y",
+                "bgs_id":1035547.0,
+                "date_updated":"2013-01-22T18:01:15",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/1035547",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":1035547.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -3.1820529159134088,
+                    55.949997719740686
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"NT27SE137/12",
+                "name":"MORAY HOUSE EXTENSIONS 12",
+                "grid_ref":"NT 26271 73658",
+                "easting":326271.0,
+                "northing":673658.0,
+                "precision":"\u00b1 10 METRES",
+                "length":4.0,
+                "year_known":null,
+                "sitereport":null,
+                "held_at":"MH",
+                "id":1035548.0,
+                "length_scan_cat":"1_Y",
+                "bgs_id":1035548.0,
+                "date_updated":"2013-01-22T18:01:15",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/1035548",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":1035548.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -3.182221497115156,
+                    55.950274651501935
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"NT27SE137/18",
+                "name":"MORAY HOUSE EXTENSIONS 18",
+                "grid_ref":"NT 26307 73660",
+                "easting":326307.0,
+                "northing":673660.0,
+                "precision":"\u00b1 10 METRES",
+                "length":5.0,
+                "year_known":null,
+                "sitereport":null,
+                "held_at":"MH",
+                "id":1035554.0,
+                "length_scan_cat":"1_Y",
+                "bgs_id":1035554.0,
+                "date_updated":"2013-01-22T18:01:15",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/1035554",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":1035554.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -3.181645703490453,
+                    55.95029814639051
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"NT27SE137/20",
+                "name":"MORAY HOUSE EXTENSIONS 20",
+                "grid_ref":"NT 26305 73618",
+                "easting":326305.0,
+                "northing":673618.0,
+                "precision":"\u00b1 10 METRES",
+                "length":58.0,
+                "year_known":null,
+                "sitereport":null,
+                "held_at":"MH",
+                "id":1035556.0,
+                "length_scan_cat":"3_Y",
+                "bgs_id":1035556.0,
+                "date_updated":"2013-01-07T09:28:10",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/1035556",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":1035556.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -3.1816662283541044,
+                    55.94992056010513
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"NT27SE137/21",
+                "name":"MORAY HOUSE EXTENSIONS 21",
+                "grid_ref":"NT 26298 73643",
+                "easting":326298.0,
+                "northing":673643.0,
+                "precision":"\u00b1 10 METRES",
+                "length":6.0,
+                "year_known":null,
+                "sitereport":null,
+                "held_at":"MH",
+                "id":1035557.0,
+                "length_scan_cat":"1_Y",
+                "bgs_id":1035557.0,
+                "date_updated":"2013-01-22T18:01:14",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/1035557",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":1035557.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -3.18178513596749,
+                    55.950144056109444
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"NT27SE137/22",
+                "name":"MORAY HOUSE EXTENSIONS 22",
+                "grid_ref":"NT 26281 73665",
+                "easting":326281.0,
+                "northing":673665.0,
+                "precision":"\u00b1 10 METRES",
+                "length":3.0,
+                "year_known":null,
+                "sitereport":null,
+                "held_at":"MH",
+                "id":1035558.0,
+                "length_scan_cat":"1_Y",
+                "bgs_id":1035558.0,
+                "date_updated":"2013-01-22T18:01:14",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/1035558",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":1035558.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -3.1820633187559175,
+                    55.95033906751697
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"NT27SE137/23",
+                "name":"MORAY HOUSE EXTENSIONS 23",
+                "grid_ref":"NT 26293 73608",
+                "easting":326293.0,
+                "northing":673608.0,
+                "precision":"\u00b1 10 METRES",
+                "length":6.0,
+                "year_known":null,
+                "sitereport":null,
+                "held_at":"MH",
+                "id":1035559.0,
+                "length_scan_cat":"1_Y",
+                "bgs_id":1035559.0,
+                "date_updated":"2013-01-22T18:01:14",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/1035559",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":1035559.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -3.1818556031517145,
+                    55.94982888893515
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"NT27SE269",
+                "name":"INNER RING ROAD 233",
+                "grid_ref":"NT 26232 73601",
+                "easting":326232.0,
+                "northing":673601.0,
+                "precision":"\u00b1 10 METRES",
+                "length":7.0,
+                "year_known":"1968",
+                "sitereport":null,
+                "held_at":"MH",
+                "id":1035735.0,
+                "length_scan_cat":"1_Y",
+                "bgs_id":1035735.0,
+                "date_updated":"2013-01-22T18:01:04",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/1035735",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":1035735.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -3.182830251789661,
+                    55.94975663694578
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"NT27SE270",
+                "name":"INNER RING ROAD 234",
+                "grid_ref":"NT 26250 73566",
+                "easting":326250.0,
+                "northing":673566.0,
+                "precision":"\u00b1 10 METRES",
+                "length":21.0,
+                "year_known":"1968",
+                "sitereport":null,
+                "held_at":"MH",
+                "id":1035736.0,
+                "length_scan_cat":"2_Y",
+                "bgs_id":1035736.0,
+                "date_updated":"2013-01-22T18:01:04",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/1035736",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":1035736.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -3.1825325000039784,
+                    55.949445004053864
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"NT27SE271",
+                "name":"INNER RING ROAD 236",
+                "grid_ref":"NT 26228 73588",
+                "easting":326228.0,
+                "northing":673588.0,
+                "precision":"\u00b1 10 METRES",
+                "length":6.0,
+                "year_known":"1968",
+                "sitereport":null,
+                "held_at":"MH",
+                "id":1035737.0,
+                "length_scan_cat":"1_Y",
+                "bgs_id":1035737.0,
+                "date_updated":"2013-01-22T18:01:04",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/1035737",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":1035737.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -3.1828907274765865,
+                    55.949639245265026
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"NT27SE272",
+                "name":"INNER RING ROAD 237",
+                "grid_ref":"NT 26242 73591",
+                "easting":326242.0,
+                "northing":673591.0,
+                "precision":"\u00b1 10 METRES",
+                "length":5.0,
+                "year_known":"1968",
+                "sitereport":null,
+                "held_at":"MH",
+                "id":1035738.0,
+                "length_scan_cat":"1_Y",
+                "bgs_id":1035738.0,
+                "date_updated":"2013-01-22T18:01:04",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/1035738",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":1035738.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -3.1826674203158225,
+                    55.949668345541234
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"NT27SE273",
+                "name":"INNER RING ROAD 238",
+                "grid_ref":"NT 26199 73609",
+                "easting":326199.0,
+                "northing":673609.0,
+                "precision":"\u00b1 10 METRES",
+                "length":15.0,
+                "year_known":"1968",
+                "sitereport":null,
+                "held_at":"MH",
+                "id":1035739.0,
+                "length_scan_cat":"2_Y",
+                "bgs_id":1035739.0,
+                "date_updated":"2011-02-21T16:05:57",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/1035739",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":1035739.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -3.1833607494356704,
+                    55.949823426213925
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"NT27SE274",
+                "name":"INNER RING ROAD 239",
+                "grid_ref":"NT 26215 73630",
+                "easting":326215.0,
+                "northing":673630.0,
+                "precision":"\u00b1 10 METRES",
+                "length":9.0,
+                "year_known":"1968",
+                "sitereport":null,
+                "held_at":"MH",
+                "id":1035740.0,
+                "length_scan_cat":"1_Y",
+                "bgs_id":1035740.0,
+                "date_updated":"2013-01-22T18:01:04",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/1035740",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":1035740.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -3.183110354996827,
+                    55.95001452582673
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"NT27SE275",
+                "name":"INNER RING ROAD 240",
+                "grid_ref":"NT 26201 73637",
+                "easting":326201.0,
+                "northing":673637.0,
+                "precision":"\u00b1 10 METRES",
+                "length":7.0,
+                "year_known":"1968",
+                "sitereport":null,
+                "held_at":"MH",
+                "id":1035741.0,
+                "length_scan_cat":"1_Y",
+                "bgs_id":1035741.0,
+                "date_updated":"2013-01-22T18:01:04",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/1035741",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":1035741.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -3.1833364043352432,
+                    55.950075253065
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"NT27SE276",
+                "name":"INNER RING ROAD 241",
+                "grid_ref":"NT 26212 73653",
+                "easting":326212.0,
+                "northing":673653.0,
+                "precision":"\u00b1 10 METRES",
+                "length":7.0,
+                "year_known":"1968",
+                "sitereport":null,
+                "held_at":"MH",
+                "id":1035742.0,
+                "length_scan_cat":"1_Y",
+                "bgs_id":1035742.0,
+                "date_updated":"2013-01-22T18:01:04",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/1035742",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":1035742.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -3.1831646853838347,
+                    55.9502206697448
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"NT27SE277",
+                "name":"INNER RING ROAD 242",
+                "grid_ref":"NT 26205 73685",
+                "easting":326205.0,
+                "northing":673685.0,
+                "precision":"\u00b1 10 METRES",
+                "length":7.0,
+                "year_known":"1968",
+                "sitereport":null,
+                "held_at":"MH",
+                "id":1035743.0,
+                "length_scan_cat":"1_Y",
+                "bgs_id":1035743.0,
+                "date_updated":"2013-01-22T18:01:04",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/1035743",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":1035743.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -3.1832855208762068,
+                    55.95050704407301
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"NT27SE278",
+                "name":"INNER RING ROAD 244",
+                "grid_ref":"NT 26172 73688",
+                "easting":326172.0,
+                "northing":673688.0,
+                "precision":"\u00b1 10 METRES",
+                "length":7.0,
+                "year_known":"1968",
+                "sitereport":null,
+                "held_at":"MH",
+                "id":1035744.0,
+                "length_scan_cat":"1_Y",
+                "bgs_id":1035744.0,
+                "date_updated":"2013-01-22T18:01:03",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/1035744",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":1035744.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -3.183814658709063,
+                    55.95052891717482
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"NT27SE279",
+                "name":"INNER RING ROAD 245",
+                "grid_ref":"NT 26198 73716",
+                "easting":326198.0,
+                "northing":673716.0,
+                "precision":"\u00b1 10 METRES",
+                "length":9.0,
+                "year_known":"1968",
+                "sitereport":null,
+                "held_at":"MH",
+                "id":1035745.0,
+                "length_scan_cat":"1_Y",
+                "bgs_id":1035745.0,
+                "date_updated":"2013-01-22T18:01:03",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/1035745",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":1035745.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -3.18340608410288,
+                    55.950784435430855
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"NT27SE280",
+                "name":"INNER RING ROAD 246",
+                "grid_ref":"NT 26176 73730",
+                "easting":326176.0,
+                "northing":673730.0,
+                "precision":"\u00b1 10 METRES",
+                "length":7.0,
+                "year_known":"1968",
+                "sitereport":null,
+                "held_at":"MH",
+                "id":1035746.0,
+                "length_scan_cat":"1_Y",
+                "bgs_id":1035746.0,
+                "date_updated":"2013-01-22T18:01:03",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/1035746",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":1035746.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -3.1837621350817695,
+                    55.95090681135079
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"NT27SE281",
+                "name":"INNER RING ROAD 248",
+                "grid_ref":"NT 26198 73761",
+                "easting":326198.0,
+                "northing":673761.0,
+                "precision":"\u00b1 10 METRES",
+                "length":8.0,
+                "year_known":"1968",
+                "sitereport":null,
+                "held_at":"MH",
+                "id":1035747.0,
+                "length_scan_cat":"1_Y",
+                "bgs_id":1035747.0,
+                "date_updated":"2013-01-22T18:01:03",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/1035747",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":1035747.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -3.183418417744947,
+                    55.95118866280922
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"NT27SE282",
+                "name":"INNER RING ROAD 250",
+                "grid_ref":"NT 26166 73766",
+                "easting":326166.0,
+                "northing":673766.0,
+                "precision":"\u00b1 10 METRES",
+                "length":7.0,
+                "year_known":"1968",
+                "sitereport":null,
+                "held_at":"MH",
+                "id":1035748.0,
+                "length_scan_cat":"1_Y",
+                "bgs_id":1035748.0,
+                "date_updated":"2013-01-22T18:01:03",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/1035748",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":1035748.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -3.183932103509965,
+                    55.95122865480554
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"NT27SE283",
+                "name":"INNER RING ROAD 252",
+                "grid_ref":"NT 26054 73805",
+                "easting":326054.0,
+                "northing":673805.0,
+                "precision":"\u00b1 10 METRES",
+                "length":7.0,
+                "year_known":"1968",
+                "sitereport":null,
+                "held_at":"MH",
+                "id":1035749.0,
+                "length_scan_cat":"1_Y",
+                "bgs_id":1035749.0,
+                "date_updated":"2013-01-22T18:01:03",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/1035749",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":1035749.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -3.185735916194282,
+                    55.95156174057257
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"NT27SE284",
+                "name":"INNER RING ROAD 256",
+                "grid_ref":"NT 26138 73797",
+                "easting":326138.0,
+                "northing":673797.0,
+                "precision":"\u00b1 10 METRES",
+                "length":9.0,
+                "year_known":"1968",
+                "sitereport":null,
+                "held_at":"MH",
+                "id":1035750.0,
+                "length_scan_cat":"1_Y",
+                "bgs_id":1035750.0,
+                "date_updated":"2013-01-22T18:01:03",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/1035750",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":1035750.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -3.1843888829104223,
+                    55.951502813807764
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"NT27SE285",
+                "name":"INNER RING ROAD 257",
+                "grid_ref":"NT 26161 73801",
+                "easting":326161.0,
+                "northing":673801.0,
+                "precision":"\u00b1 10 METRES",
+                "length":10.0,
+                "year_known":"1968",
+                "sitereport":null,
+                "held_at":"MH",
+                "id":1035751.0,
+                "length_scan_cat":"1_Y",
+                "bgs_id":1035751.0,
+                "date_updated":"2013-01-22T18:01:03",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/1035751",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":1035751.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -3.1840217506439386,
+                    55.951542284509436
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"NT27SE286",
+                "name":"INNER RING ROAD 261",
+                "grid_ref":"NT 26212 73830",
+                "easting":326212.0,
+                "northing":673830.0,
+                "precision":"\u00b1 10 METRES",
+                "length":7.0,
+                "year_known":"1968",
+                "sitereport":null,
+                "held_at":"MH",
+                "id":1035752.0,
+                "length_scan_cat":"1_Y",
+                "bgs_id":1035752.0,
+                "date_updated":"2013-01-22T18:01:03",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/1035752",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":1035752.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -3.183213188611201,
+                    55.951810630886946
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"NT27SE287",
+                "name":"INNER RING ROAD 263",
+                "grid_ref":"NT 26164 73827",
+                "easting":326164.0,
+                "northing":673827.0,
+                "precision":"\u00b1 10 METRES",
+                "length":9.0,
+                "year_known":"1968",
+                "sitereport":null,
+                "held_at":"MH",
+                "id":1035753.0,
+                "length_scan_cat":"1_Y",
+                "bgs_id":1035753.0,
+                "date_updated":"2013-01-22T18:01:03",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/1035753",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":1035753.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -3.183980850386603,
+                    55.95177629961164
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"NT27SE288",
+                "name":"INNER RING ROAD 264",
+                "grid_ref":"NT 26091 73826",
+                "easting":326091.0,
+                "northing":673826.0,
+                "precision":"\u00b1 10 METRES",
+                "length":12.0,
+                "year_known":"1968",
+                "sitereport":null,
+                "held_at":"MH",
+                "id":1035754.0,
+                "length_scan_cat":"2_Y",
+                "bgs_id":1035754.0,
+                "date_updated":"2013-01-22T18:01:03",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/1035754",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":1035754.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -3.1851493111447,
+                    55.95175607961817
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"NT27SE289",
+                "name":"INNER RING ROAD 271",
+                "grid_ref":"NT 26073 73846",
+                "easting":326073.0,
+                "northing":673846.0,
+                "precision":"\u00b1 10 METRES",
+                "length":11.28,
+                "year_known":"1968",
+                "sitereport":null,
+                "held_at":"MH",
+                "id":1035755.0,
+                "length_scan_cat":"2_Y",
+                "bgs_id":1035755.0,
+                "date_updated":"2013-01-22T18:01:03",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/1035755",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":1035755.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -3.185442983430174,
+                    55.95193296356296
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"NT27SE290",
+                "name":"INNER RING ROAD 276",
+                "grid_ref":"NT 26133 73883",
+                "easting":326133.0,
+                "northing":673883.0,
+                "precision":"\u00b1 10 METRES",
+                "length":16.0,
+                "year_known":"1968",
+                "sitereport":null,
+                "held_at":"MH",
+                "id":1035756.0,
+                "length_scan_cat":"2_Y",
+                "bgs_id":1035756.0,
+                "date_updated":"2013-01-22T18:01:03",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/1035756",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":1035756.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -3.1844925257541137,
+                    55.952274567251976
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"NT27SE291",
+                "name":"INNER RING ROAD 277",
+                "grid_ref":"NT 26187 73897",
+                "easting":326187.0,
+                "northing":673897.0,
+                "precision":"\u00b1 10 METRES",
+                "length":15.0,
+                "year_known":"1968",
+                "sitereport":null,
+                "held_at":"MH",
+                "id":1035757.0,
+                "length_scan_cat":"2_Y",
+                "bgs_id":1035757.0,
+                "date_updated":"2013-01-22T18:01:03",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/1035757",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":1035757.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -3.1836318084271498,
+                    55.952408635776685
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"NT27SE292",
+                "name":"INNER RING ROAD 278",
+                "grid_ref":"NT 26243 73872",
+                "easting":326243.0,
+                "northing":673872.0,
+                "precision":"\u00b1 10 METRES",
+                "length":12.0,
+                "year_known":"1968",
+                "sitereport":null,
+                "held_at":"MH",
+                "id":1035758.0,
+                "length_scan_cat":"2_Y",
+                "bgs_id":1035758.0,
+                "date_updated":"2013-01-22T18:01:03",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/1035758",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":1035758.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -3.182728380687191,
+                    55.95219267531174
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"NT27SE294",
+                "name":"INNER RING ROAD 281",
+                "grid_ref":"NT 26159 73922",
+                "easting":326159.0,
+                "northing":673922.0,
+                "precision":"\u00b1 10 METRES",
+                "length":22.0,
+                "year_known":"1968",
+                "sitereport":null,
+                "held_at":"MH",
+                "id":1035760.0,
+                "length_scan_cat":"2_Y",
+                "bgs_id":1035760.0,
+                "date_updated":"2013-01-22T18:01:03",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/1035760",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":1035760.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -3.1840869542044095,
+                    55.95262889883261
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"NT27SE295",
+                "name":"INNER RING ROAD 282",
+                "grid_ref":"NT 26087 73909",
+                "easting":326087.0,
+                "northing":673909.0,
+                "precision":"\u00b1 10 METRES",
+                "length":18.0,
+                "year_known":"1968",
+                "sitereport":null,
+                "held_at":"MH",
+                "id":1035761.0,
+                "length_scan_cat":"2_Y",
+                "bgs_id":1035761.0,
+                "date_updated":"2013-01-22T18:01:03",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/1035761",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":1035761.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -3.1852361359172052,
+                    55.95250103787807
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"NT27SE296",
+                "name":"INNER RING ROAD 283",
+                "grid_ref":"NT 26063 73942",
+                "easting":326063.0,
+                "northing":673942.0,
+                "precision":"\u00b1 10 METRES",
+                "length":34.0,
+                "year_known":"1968",
+                "sitereport":null,
+                "held_at":"MH",
+                "id":1035762.0,
+                "length_scan_cat":"3_Y",
+                "bgs_id":1035762.0,
+                "date_updated":"2013-01-22T18:01:03",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/1035762",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":1035762.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -3.185629446878738,
+                    55.95279377383771
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"NT27SE297",
+                "name":"INNER RING ROAD 286",
+                "grid_ref":"NT 25850 73770",
+                "easting":325850.0,
+                "northing":673770.0,
+                "precision":"\u00b1 100 METRES",
+                "length":7.0,
+                "year_known":"1968",
+                "sitereport":null,
+                "held_at":"MH",
+                "id":1035763.0,
+                "length_scan_cat":"1_Y",
+                "bgs_id":1035763.0,
+                "date_updated":"2013-01-07T09:37:37",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/1035763",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":1035763.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -3.18899231041086,
+                    55.951215865437625
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"NT27SE298",
+                "name":"INNER RING ROAD 287",
+                "grid_ref":"NT 26139 73923",
+                "easting":326139.0,
+                "northing":673923.0,
+                "precision":"\u00b1 10 METRES",
+                "length":23.0,
+                "year_known":"1968",
+                "sitereport":null,
+                "held_at":"MH",
+                "id":1035764.0,
+                "length_scan_cat":"2_Y",
+                "bgs_id":1035764.0,
+                "date_updated":"2013-01-22T18:01:03",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/1035764",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":1035764.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -3.1844074370778954,
+                    55.952634803776924
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"NT27SE299",
+                "name":"INNER RING ROAD 288",
+                "grid_ref":"NT 26112 73971",
+                "easting":326112.0,
+                "northing":673971.0,
+                "precision":"\u00b1 10 METRES",
+                "length":15.0,
+                "year_known":"1968",
+                "sitereport":null,
+                "held_at":"MH",
+                "id":1035765.0,
+                "length_scan_cat":"2_Y",
+                "bgs_id":1035765.0,
+                "date_updated":"2013-01-22T18:01:03",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/1035765",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":1035765.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -3.1848528913566034,
+                    55.953061822833156
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"NT27SE301",
+                "name":"INNER RING ROAD 290",
+                "grid_ref":"NT 26104 73957",
+                "easting":326104.0,
+                "northing":673957.0,
+                "precision":"\u00b1 10 METRES",
+                "length":20.0,
+                "year_known":"1968",
+                "sitereport":null,
+                "held_at":"MWMH",
+                "id":1035767.0,
+                "length_scan_cat":"2_Y",
+                "bgs_id":1035767.0,
+                "date_updated":"2013-01-22T18:01:03",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/1035767",
+                "ags_log_url":null,
+                "water_well_ref":"NT27/69",
+                "scan_quality":"not Entered"
+            },
+            "id":1035767.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -3.1849771336741908,
+                    55.952934831462144
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"NT27SE302",
+                "name":"INNER RING ROAD 291",
+                "grid_ref":"NT 26075 73958",
+                "easting":326075.0,
+                "northing":673958.0,
+                "precision":"\u00b1 10 METRES",
+                "length":18.0,
+                "year_known":"1968",
+                "sitereport":null,
+                "held_at":"MH",
+                "id":1035768.0,
+                "length_scan_cat":"2_Y",
+                "bgs_id":1035768.0,
+                "date_updated":"2013-01-22T18:01:03",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/1035768",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":1035768.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -3.185441714127192,
+                    55.95293934771559
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"NT27SE303",
+                "name":"INNER RING ROAD 292",
+                "grid_ref":"NT 26097 74008",
+                "easting":326097.0,
+                "northing":674008.0,
+                "precision":"\u00b1 10 METRES",
+                "length":24.0,
+                "year_known":"1968",
+                "sitereport":null,
+                "held_at":"MH",
+                "id":1035769.0,
+                "length_scan_cat":"2_Y",
+                "bgs_id":1035769.0,
+                "date_updated":"2013-01-22T18:01:03",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/1035769",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":1035769.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -3.1851032066752354,
+                    55.953391877405934
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"NT27SE304",
+                "name":"INNER RING ROAD 293",
+                "grid_ref":"NT 26057 74020",
+                "easting":326057.0,
+                "northing":674020.0,
+                "precision":"\u00b1 10 METRES",
+                "length":30.0,
+                "year_known":"1968",
+                "sitereport":null,
+                "held_at":"MH",
+                "id":1035770.0,
+                "length_scan_cat":"2_Y",
+                "bgs_id":1035770.0,
+                "date_updated":"2013-01-22T18:01:03",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/1035770",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":1035770.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -3.185746931819301,
+                    55.95349350931099
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"NT27SE305",
+                "name":"INNER RING ROAD 294",
+                "grid_ref":"NT 26091 74041",
+                "easting":326091.0,
+                "northing":674041.0,
+                "precision":"\u00b1 10 METRES",
+                "length":18.0,
+                "year_known":"1968",
+                "sitereport":null,
+                "held_at":"MH",
+                "id":1035771.0,
+                "length_scan_cat":"2_Y",
+                "bgs_id":1035771.0,
+                "date_updated":"2013-01-22T18:01:03",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/1035771",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":1035771.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -3.185208330326494,
+                    55.95368738642418
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"NT27SE306",
+                "name":"INNER RING ROAD 294A",
+                "grid_ref":"NT 26087 74060",
+                "easting":326087.0,
+                "northing":674060.0,
+                "precision":"\u00b1 10 METRES",
+                "length":10.0,
+                "year_known":"1968",
+                "sitereport":null,
+                "held_at":"MH",
+                "id":1035772.0,
+                "length_scan_cat":"1_Y",
+                "bgs_id":1035772.0,
+                "date_updated":"2013-01-22T18:01:02",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/1035772",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":1035772.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -3.185277590039363,
+                    55.95385744391383
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"NT27SE307",
+                "name":"INNER RING ROAD BH295A & BH295",
+                "grid_ref":"NT 26087 74070",
+                "easting":326087.0,
+                "northing":674070.0,
+                "precision":"\u00b1 10 METRES",
+                "length":21.0,
+                "year_known":"1968",
+                "sitereport":null,
+                "held_at":"MH",
+                "id":1035773.0,
+                "length_scan_cat":"2_Y",
+                "bgs_id":1035773.0,
+                "date_updated":"2013-01-22T18:01:02",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/1035773",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":1035773.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -3.185280335471218,
+                    55.9539472721168
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"NT27SE308",
+                "name":"INNER RING ROAD 296",
+                "grid_ref":"NT 26048 74128",
+                "easting":326048.0,
+                "northing":674128.0,
+                "precision":"\u00b1 10 METRES",
+                "length":19.0,
+                "year_known":"1968",
+                "sitereport":null,
+                "held_at":"MH",
+                "id":1035774.0,
+                "length_scan_cat":"2_Y",
+                "bgs_id":1035774.0,
+                "date_updated":"2013-01-22T18:01:02",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/1035774",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":1035774.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -3.1859206952213697,
+                    55.95446226677317
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"NT27SE309",
+                "name":"INNER RING ROAD 297",
+                "grid_ref":"NT 26050 74077",
+                "easting":326050.0,
+                "northing":674077.0,
+                "precision":"\u00b1 10 METRES",
+                "length":19.0,
+                "year_known":"1968",
+                "sitereport":null,
+                "held_at":"MH",
+                "id":1035775.0,
+                "length_scan_cat":"2_Y",
+                "bgs_id":1035775.0,
+                "date_updated":"2013-01-22T18:01:02",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/1035775",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":1035775.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -3.185874663877448,
+                    55.954004451287986
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"NT27SE310",
+                "name":"INNER RING ROAD 298",
+                "grid_ref":"NT 26021 74141",
+                "easting":326021.0,
+                "northing":674141.0,
+                "precision":"\u00b1 10 METRES",
+                "length":18.0,
+                "year_known":"1968",
+                "sitereport":null,
+                "held_at":"MH",
+                "id":1035776.0,
+                "length_scan_cat":"2_Y",
+                "bgs_id":1035776.0,
+                "date_updated":"2013-01-22T18:01:02",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/1035776",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":1035776.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -3.1863565692669837,
+                    55.954574881523996
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"NT27SE311",
+                "name":"INNER RING ROAD 299",
+                "grid_ref":"NT 26055 74056",
+                "easting":326055.0,
+                "northing":674056.0,
+                "precision":"\u00b1 10 METRES",
+                "length":27.0,
+                "year_known":"1968",
+                "sitereport":null,
+                "held_at":"MH",
+                "id":1035777.0,
+                "length_scan_cat":"2_Y",
+                "bgs_id":1035777.0,
+                "date_updated":"2013-01-22T18:01:02",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/1035777",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":1035777.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -3.185788841042715,
+                    55.95381658261066
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"NT27SE312",
+                "name":"INNER RING ROAD 301",
+                "grid_ref":"NT 26034 74198",
+                "easting":326034.0,
+                "northing":674198.0,
+                "precision":"\u00b1 10 METRES",
+                "length":14.0,
+                "year_known":"1968",
+                "sitereport":null,
+                "held_at":"MH",
+                "id":1035778.0,
+                "length_scan_cat":"2_Y",
+                "bgs_id":1035778.0,
+                "date_updated":"2013-01-22T18:01:02",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/1035778",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":1035778.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -3.1861640844971157,
+                    55.95508890609518
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"NT27SE313",
+                "name":"INNER RING ROAD 302",
+                "grid_ref":"NT 26039 74078",
+                "easting":326039.0,
+                "northing":674078.0,
+                "precision":"\u00b1 10 METRES",
+                "length":22.0,
+                "year_known":"1969",
+                "sitereport":null,
+                "held_at":"MH",
+                "id":1035779.0,
+                "length_scan_cat":"2_Y",
+                "bgs_id":1035779.0,
+                "date_updated":"2013-01-22T18:01:02",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/1035779",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":1035779.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -3.186051059438687,
+                    55.954011738792516
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"NT27SE314",
+                "name":"INNER RING ROAD 310",
+                "grid_ref":"NT 26118 74316",
+                "easting":326118.0,
+                "northing":674316.0,
+                "precision":"\u00b1 10 METRES",
+                "length":21.0,
+                "year_known":"1968",
+                "sitereport":null,
+                "held_at":"MH",
+                "id":1035780.0,
+                "length_scan_cat":"2_Y",
+                "bgs_id":1035780.0,
+                "date_updated":"2013-01-22T18:01:02",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/1035780",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":1035780.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -3.1848515097321126,
+                    55.95616181981126
+                ]
+            }
+        }
+    ],
+    "numberReturned":60,
+    "numberMatched":470,
+    "links":[
+        {
+            "type":"application/geo+json",
+            "rel":"self",
+            "title":"This document as GeoJSON",
+            "href":"https://ogcapi.bgs.ac.uk/collections/onshoreboreholeindex/items?f=json&bbox=-3.19442,55.94941,-3.18158,55.95659&limit=60"
+        },
+        {
+            "rel":"alternate",
+            "type":"application/ld+json",
+            "title":"This document as RDF (JSON-LD)",
+            "href":"https://ogcapi.bgs.ac.uk/collections/onshoreboreholeindex/items?f=jsonld&bbox=-3.19442,55.94941,-3.18158,55.95659&limit=60"
+        },
+        {
+            "type":"text/html",
+            "rel":"alternate",
+            "title":"This document as HTML",
+            "href":"https://ogcapi.bgs.ac.uk/collections/onshoreboreholeindex/items?f=html&bbox=-3.19442,55.94941,-3.18158,55.95659&limit=60"
+        },
+        {
+            "type":"text/csv; charset=utf-8",
+            "rel":"alternate",
+            "title":"This document as CSV",
+            "href":"https://ogcapi.bgs.ac.uk/collections/onshoreboreholeindex/items?f=csv&bbox=-3.19442,55.94941,-3.18158,55.95659&limit=60"
+        },
+        {
+            "type":"application/geo+json",
+            "rel":"next",
+            "title":"Items (next)",
+            "href":"https://ogcapi.bgs.ac.uk/collections/onshoreboreholeindex/items?f=json&offset=60&bbox=-3.19442,55.94941,-3.18158,55.95659&limit=60"
+        },
+        {
+            "type":"application/json",
+            "title":"Borehole Records",
+            "rel":"collection",
+            "href":"https://ogcapi.bgs.ac.uk/collections/onshoreboreholeindex"
+        }
+    ],
+    "timeStamp":"2026-12-24T03:08:02.205663Z"
+}

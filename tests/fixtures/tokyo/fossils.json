@@ -1,0 +1,14 @@
+{
+"elapsed_time":0.00212,
+"records": [
+{"oid":"occ:764857","cid":"col:81687","tna":"Odobenus rosmarus","rnk":3,"tid":"txn:72267","oei":"Late Pleistocene","eag":0.129,"lag":0.0117,"rid":"ref:27585","lng":"139.682220","lat":"35.678333","phl":"Chordata","cll":"Mammalia","odl":"Carnivora","fml":"Odobenidae","gnl":"Odobenus"},
+{"oid":"occ:911070","cid":"col:102982","idn":"Odobenus sp.","tna":"Odobenus","rnk":5,"tid":"txn:36931","oei":"Middle Pleistocene","eag":0.774,"lag":0.129,"rid":"ref:16986","lng":"139.725555","lat":"35.721668","phl":"Chordata","cll":"Mammalia","odl":"Carnivora","fml":"Odobenidae","gnl":"Odobenus","sfm":"Tokyo"},
+{"oid":"occ:1229422","cid":"col:161800","tna":"Teliocrinus springeri","rnk":3,"tid":"txn:173125","oei":"Middle Miocene","eag":15.98,"lag":11.63,"rid":"ref:52704","lng":"139.766663","lat":"35.683334","phl":"Echinodermata","cll":"Crinoidea","odl":"Isocrinida","fml":"Cainocrinidae","gnl":"Teliocrinus","sfm":"Yamamai"},
+{"oid":"occ:1361400","cid":"col:185111","tna":"Paleoparadoxia tabatai","rnk":3,"tid":"txn:71835","oei":"Late Miocene","eag":11.63,"lag":5.333,"rid":"ref:62104","lng":"139.765213","lat":"35.677692","phl":"Chordata","cll":"Mammalia","odl":"Desmostyloidea","fml":"Paleoparadoxiidae","gnl":"Paleoparadoxia","sfm":"Akikawa","smb":"Kosho mudstone"},
+{"oid":"occ:1464160","cid":"col:204389","tna":"Temnopleurus hardwickii","rnk":3,"tid":"txn:393276","oei":"Pleistocene","eag":2.58,"lag":0.0117,"rid":"ref:61680","lng":"139.741669","lat":"35.626110","phl":"Echinodermata","cll":"Echinoidea","odl":"Camarodonta","fml":"Temnopleuridae","gnl":"Temnopleurus","sfm":"Tokyo"},
+{"oid":"occ:2070326","cid":"col:279925","idn":"Gobius spp.","tna":"Gobius","rnk":5,"tid":"txn:36041","oei":"Middle Pleistocene","eag":0.774,"lag":0.129,"rid":"ref:95724","lng":"139.726639","lat":"35.747959","phl":"Chordata","cll":"Osteichthyes","odl":"Gobiiformes","fml":"Gobiidae","gnl":"Gobius","sfm":"Tokyo"},
+{"oid":"occ:2070327","cid":"col:279925","idn":"Conger spp.","tna":"Conger","rnk":5,"tid":"txn:35353","oei":"Middle Pleistocene","eag":0.774,"lag":0.129,"rid":"ref:95724","lng":"139.726639","lat":"35.747959","phl":"Chordata","cll":"Osteichthyes","odl":"Anguilliformes","fml":"Congridae","gnl":"Conger","sfm":"Tokyo"},
+{"oid":"occ:2070328","cid":"col:279925","idn":"Engraulis cf. japonica","iid":"var:523986","tdf":"misspelling of","tna":"Engraulis japonicus","rnk":3,"tid":"txn:523985","oei":"Middle Pleistocene","eag":0.774,"lag":0.129,"rid":"ref:95724","lng":"139.726639","lat":"35.747959","phl":"Chordata","cll":"Osteichthyes","odl":"Clupeiformes","fml":"Engraulidae","gnl":"Engraulis","sfm":"Tokyo"},
+{"oid":"occ:2070329","cid":"col:279925","idn":"Sillago sp.","tna":"Sillago","rnk":5,"tid":"txn:36199","oei":"Middle Pleistocene","eag":0.774,"lag":0.129,"rid":"ref:95724","lng":"139.726639","lat":"35.747959","phl":"Chordata","cll":"Osteichthyes","odl":"NO_ORDER_SPECIFIED","fml":"Sillaginidae","gnl":"Sillago","sfm":"Tokyo"}
+]
+}

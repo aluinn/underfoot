@@ -1,0 +1,350 @@
+{
+    "type":"FeatureCollection",
+    "features":[
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"SU77NE38",
+                "name":"SONNING MILL SONNING EYE",
+                "grid_ref":"SU 75430 75780",
+                "easting":475430.0,
+                "northing":175780.0,
+                "precision":"\u00b1 10 METRES",
+                "length":27.43,
+                "year_known":null,
+                "sitereport":null,
+                "held_at":"WLKW",
+                "id":427647.0,
+                "length_scan_cat":"2_Y",
+                "bgs_id":427647.0,
+                "date_updated":"2013-01-22T18:20:25",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/427647",
+                "ags_log_url":null,
+                "water_well_ref":"SU77/16",
+                "scan_quality":"not Entered"
+            },
+            "id":427647.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.9152917369161816,
+                    51.47596186586725
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"SU77NE49",
+                "name":"FRENCH HORN HOTEL SONNING",
+                "grid_ref":"SU 75340 75920",
+                "easting":475340.0,
+                "northing":175920.0,
+                "precision":"\u00b1 10 METRES",
+                "length":4.57,
+                "year_known":null,
+                "sitereport":null,
+                "held_at":"WLKW",
+                "id":427658.0,
+                "length_scan_cat":"1_Y",
+                "bgs_id":427658.0,
+                "date_updated":"2013-01-22T18:20:25",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/427658",
+                "ags_log_url":null,
+                "water_well_ref":"SU77/10",
+                "scan_quality":"not Entered"
+            },
+            "id":427658.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.916557564762504,
+                    51.47723242549991
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"SU77NE69",
+                "name":"SONNING NRA 1",
+                "grid_ref":"SU 75510 75680",
+                "easting":475510.0,
+                "northing":175680.0,
+                "precision":"\u00b1 10 METRES",
+                "length":10.0,
+                "year_known":"1989",
+                "sitereport":"10324",
+                "held_at":"KW",
+                "id":427678.0,
+                "length_scan_cat":"1_Y",
+                "bgs_id":427678.0,
+                "date_updated":"2013-01-07T09:28:48",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/427678",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":427678.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.9141613987611051,
+                    51.475052220963335
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"SU77NE70",
+                "name":"SONNING NRA 2",
+                "grid_ref":"SU 75500 75640",
+                "easting":475500.0,
+                "northing":175640.0,
+                "precision":"\u00b1 10 METRES",
+                "length":10.0,
+                "year_known":"1989",
+                "sitereport":"10324",
+                "held_at":"KW",
+                "id":427679.0,
+                "length_scan_cat":"1_Y",
+                "bgs_id":427679.0,
+                "date_updated":"2013-01-07T09:28:48",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/427679",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":427679.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.9143138909728553,
+                    51.47469395808433
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"SU77NE186",
+                "name":"SONNING",
+                "grid_ref":"SU 76000 75930",
+                "easting":476000.0,
+                "northing":175930.0,
+                "precision":"\u00b1 10 METRES",
+                "length":-2.0,
+                "year_known":null,
+                "sitereport":null,
+                "held_at":"WL",
+                "id":427795.0,
+                "length_scan_cat":"-2_Y",
+                "bgs_id":427795.0,
+                "date_updated":"2013-03-20T10:48:37",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/427795",
+                "ags_log_url":null,
+                "water_well_ref":"SU77/162",
+                "scan_quality":"not Entered"
+            },
+            "id":427795.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.9070538131998492,
+                    51.47723417235928
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"SU77NE188",
+                "name":"SONNING",
+                "grid_ref":"SU 75800 75780",
+                "easting":475800.0,
+                "northing":175780.0,
+                "precision":"\u00b1 10 METRES",
+                "length":3.05,
+                "year_known":null,
+                "sitereport":null,
+                "held_at":"WL",
+                "id":427797.0,
+                "length_scan_cat":"1_Y",
+                "bgs_id":427797.0,
+                "date_updated":"2013-03-20T09:37:52",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/427797",
+                "ags_log_url":null,
+                "water_well_ref":"SU77/17",
+                "scan_quality":"not Entered"
+            },
+            "id":427797.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.9099652247723814,
+                    51.475912485624995
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"SU77NE206",
+                "name":"CHARVIL LANE SONNING TP 1",
+                "grid_ref":"SU 76123 75507",
+                "easting":476123.0,
+                "northing":175507.0,
+                "precision":"\u00b1 METRE",
+                "length":2.2,
+                "year_known":"1988",
+                "sitereport":"33236",
+                "held_at":"KW",
+                "id":15613987.0,
+                "length_scan_cat":"1_Y",
+                "bgs_id":15613987.0,
+                "date_updated":"2007-09-27T12:20:56",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/15613987",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":15613987.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.9053740689013478,
+                    51.47341494822948
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"SU77NE207",
+                "name":"CHARVIL LANE SONNING TP 2",
+                "grid_ref":"SU 76081 75554",
+                "easting":476081.0,
+                "northing":175554.0,
+                "precision":"\u00b1 METRE",
+                "length":2.0,
+                "year_known":"1988",
+                "sitereport":"33236",
+                "held_at":"KW",
+                "id":15613990.0,
+                "length_scan_cat":"1_Y",
+                "bgs_id":15613990.0,
+                "date_updated":"2007-09-27T12:20:56",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/15613990",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":15613990.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.9059685599644911,
+                    51.473843112826266
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"SU77NE254",
+                "name":"OLD TUDOR PLACE, POUND LANE, SONNING-ON-THAMES",
+                "grid_ref":"SU 75910 75300",
+                "easting":475910.0,
+                "northing":175300.0,
+                "precision":"\u00b1 10 METRES",
+                "length":40.0,
+                "year_known":"2006",
+                "sitereport":null,
+                "held_at":"WL",
+                "id":17109065.0,
+                "length_scan_cat":"3_Y",
+                "bgs_id":17109065.0,
+                "date_updated":"2013-01-22T18:33:08",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/17109065",
+                "ags_log_url":null,
+                "water_well_ref":"SU77/188",
+                "scan_quality":"not Entered"
+            },
+            "id":17109065.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.9084846418738576,
+                    51.471582620016825
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"SU77NE273",
+                "name":"SONNING MILL THEATRE",
+                "grid_ref":"SU 75408 75774",
+                "easting":475408.0,
+                "northing":175774.0,
+                "precision":"\u00b1 METRE",
+                "length":17.0,
+                "year_known":"2015",
+                "sitereport":null,
+                "held_at":"WL",
+                "id":19905622.0,
+                "length_scan_cat":"2_Y",
+                "bgs_id":19905622.0,
+                "date_updated":"2015-10-28T16:07:11",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/19905622",
+                "ags_log_url":null,
+                "water_well_ref":"SU77/195",
+                "scan_quality":"not Entered"
+            },
+            "id":19905622.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.9156097277118186,
+                    51.47591085503351
+                ]
+            }
+        }
+    ],
+    "numberReturned":10,
+    "numberMatched":10,
+    "links":[
+        {
+            "type":"application/geo+json",
+            "rel":"self",
+            "title":"This document as GeoJSON",
+            "href":"https://ogcapi.bgs.ac.uk/collections/onshoreboreholeindex/items?f=json&bbox=-0.91677,51.47041,-0.90523,51.47759&limit=60"
+        },
+        {
+            "rel":"alternate",
+            "type":"application/ld+json",
+            "title":"This document as RDF (JSON-LD)",
+            "href":"https://ogcapi.bgs.ac.uk/collections/onshoreboreholeindex/items?f=jsonld&bbox=-0.91677,51.47041,-0.90523,51.47759&limit=60"
+        },
+        {
+            "type":"text/html",
+            "rel":"alternate",
+            "title":"This document as HTML",
+            "href":"https://ogcapi.bgs.ac.uk/collections/onshoreboreholeindex/items?f=html&bbox=-0.91677,51.47041,-0.90523,51.47759&limit=60"
+        },
+        {
+            "type":"text/csv; charset=utf-8",
+            "rel":"alternate",
+            "title":"This document as CSV",
+            "href":"https://ogcapi.bgs.ac.uk/collections/onshoreboreholeindex/items?f=csv&bbox=-0.91677,51.47041,-0.90523,51.47759&limit=60"
+        },
+        {
+            "type":"application/json",
+            "title":"Borehole Records",
+            "rel":"collection",
+            "href":"https://ogcapi.bgs.ac.uk/collections/onshoreboreholeindex"
+        }
+    ],
+    "timeStamp":"2026-12-24T03:07:59.448300Z"
+}

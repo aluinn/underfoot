@@ -1,0 +1,1906 @@
+{
+    "type":"FeatureCollection",
+    "features":[
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ28SE716/B",
+                "name":"OSSULSTON ST. 1A",
+                "grid_ref":"TQ 29930 82910",
+                "easting":529930.0,
+                "northing":182910.0,
+                "precision":"\u00b1 10 METRES",
+                "length":23.0,
+                "year_known":null,
+                "sitereport":null,
+                "held_at":"KW",
+                "id":592292.0,
+                "length_scan_cat":"2_Y",
+                "bgs_id":592292.0,
+                "date_updated":"2013-01-07T09:38:20",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/592292",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":592292.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.12829015398445212,
+                    51.53015802928165
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ28SE716/A-D",
+                "name":"SOMERS TOWN OSSULSTON STREET BH1-3,1A",
+                "grid_ref":"TQ 29930 82910",
+                "easting":529930.0,
+                "northing":182910.0,
+                "precision":"\u00b1 10 METRES",
+                "length":25.9,
+                "year_known":null,
+                "sitereport":null,
+                "held_at":"KW",
+                "id":592293.0,
+                "length_scan_cat":"2_N",
+                "bgs_id":592293.0,
+                "date_updated":"2013-01-22T18:09:41",
+                "scan_url":"Not Available",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":592293.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.12829015398445212,
+                    51.53015802928165
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ28SE807",
+                "name":"BRITISH LIBRARY EUSTON ROAD SITE SG11",
+                "grid_ref":"TQ 29900 83000",
+                "easting":529900.0,
+                "northing":183000.0,
+                "precision":"\u00b1 100 METRES",
+                "length":45.0,
+                "year_known":"1975",
+                "sitereport":null,
+                "held_at":"KW",
+                "id":592387.0,
+                "length_scan_cat":"3_Y",
+                "bgs_id":592387.0,
+                "date_updated":"2013-01-07T09:38:20",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/592387",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":592387.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.12868922769277172,
+                    51.53097372090605
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ38SW122",
+                "name":"G.P.O. NO.5 ST PANCRAS",
+                "grid_ref":"TQ 30110 82700",
+                "easting":530110.0,
+                "northing":182700.0,
+                "precision":"\u00b1 10 METRES",
+                "length":36.57,
+                "year_known":null,
+                "sitereport":"3851",
+                "held_at":"KW",
+                "id":1063410.0,
+                "length_scan_cat":"3_Y",
+                "bgs_id":1063410.0,
+                "date_updated":"2015-10-06T12:15:22",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/1063410",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":1063410.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.12577422718689196,
+                    51.52822943268652
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ38SW244",
+                "name":"PERKINS REGENT SQUARE HOLBORN",
+                "grid_ref":"TQ 30400 82600",
+                "easting":530400.0,
+                "northing":182600.0,
+                "precision":"\u00b1 10 METRES",
+                "length":91.44,
+                "year_known":"1897",
+                "sitereport":null,
+                "held_at":"WLKW",
+                "id":1063567.0,
+                "length_scan_cat":"3_Y",
+                "bgs_id":1063567.0,
+                "date_updated":"2013-01-07T09:15:00",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/1063567",
+                "ags_log_url":null,
+                "water_well_ref":"TQ38/166",
+                "scan_quality":"not Entered"
+            },
+            "id":1063567.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.12163309203083914,
+                    51.52726394256218
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ38SW333",
+                "name":"PENTONVILLE PRISON C44 FINSBURY",
+                "grid_ref":"TQ 30630 83020",
+                "easting":530630.0,
+                "northing":183020.0,
+                "precision":"\u00b1 10 METRES",
+                "length":5.74,
+                "year_known":null,
+                "sitereport":null,
+                "held_at":"KW",
+                "id":1063685.0,
+                "length_scan_cat":"1_Y",
+                "bgs_id":1063685.0,
+                "date_updated":"2013-01-07T09:23:53",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/1063685",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":1063685.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.11816385621948391,
+                    51.53098519193069
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ38SW500",
+                "name":"CUBITTS GRAYS INN ROAD ST PANCRAS",
+                "grid_ref":"TQ 30700 82570",
+                "easting":530700.0,
+                "northing":182570.0,
+                "precision":"\u00b1 10 METRES",
+                "length":138.99,
+                "year_known":null,
+                "sitereport":null,
+                "held_at":"WLKW",
+                "id":1063883.0,
+                "length_scan_cat":"3_Y",
+                "bgs_id":1063883.0,
+                "date_updated":"2013-02-01T09:14:46",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/1063883",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":1063883.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.11732212027372524,
+                    51.52692505524051
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ38SW501",
+                "name":"FIAT ST PANCRAS ROAD ST PANCRAS",
+                "grid_ref":"TQ 30180 82950",
+                "easting":530180.0,
+                "northing":182950.0,
+                "precision":"\u00b1 10 METRES",
+                "length":137.16,
+                "year_known":"1910",
+                "sitereport":null,
+                "held_at":"WLKW",
+                "id":1063884.0,
+                "length_scan_cat":"3_Y",
+                "bgs_id":1063884.0,
+                "date_updated":"2016-08-12T11:36:03",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/1063884",
+                "ags_log_url":null,
+                "water_well_ref":"TQ38/152",
+                "scan_quality":"not Entered"
+            },
+            "id":1063884.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.12467339487006289,
+                    51.53045996431968
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ38SW502",
+                "name":"ST PANCRAS STATION HOTEL ST PANCRAS",
+                "grid_ref":"TQ 30070 82860",
+                "easting":530070.0,
+                "northing":182860.0,
+                "precision":"\u00b1 10 METRES",
+                "length":129.84,
+                "year_known":null,
+                "sitereport":null,
+                "held_at":"KW",
+                "id":1063885.0,
+                "length_scan_cat":"3_Y",
+                "bgs_id":1063885.0,
+                "date_updated":"2013-01-07T09:15:00",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/1063885",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":1063885.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.12629148835050716,
+                    51.52967649642584
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ38SW503",
+                "name":"TIMES LAUNDRY ISLINGTON",
+                "grid_ref":"TQ 30340 83070",
+                "easting":530340.0,
+                "northing":183070.0,
+                "precision":"\u00b1 10 METRES",
+                "length":91.44,
+                "year_known":"1900",
+                "sitereport":null,
+                "held_at":"WLKW",
+                "id":1063886.0,
+                "length_scan_cat":"3_Y",
+                "bgs_id":1063886.0,
+                "date_updated":"2013-02-01T09:08:32",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/1063886",
+                "ags_log_url":null,
+                "water_well_ref":"TQ38/153A",
+                "scan_quality":"not Entered"
+            },
+            "id":1063886.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.1223237394858179,
+                    51.53150147749404
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ38SW511",
+                "name":"HUSKISSONS 76 SWINTON ST ST PANCRAS",
+                "grid_ref":"TQ 30600 82800",
+                "easting":530600.0,
+                "northing":182800.0,
+                "precision":"\u00b1 10 METRES",
+                "length":43.58,
+                "year_known":null,
+                "sitereport":null,
+                "held_at":"KW",
+                "id":1063894.0,
+                "length_scan_cat":"3_Y",
+                "bgs_id":1063894.0,
+                "date_updated":"2013-01-22T18:11:59",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/1063894",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":1063894.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.11867760670798644,
+                    51.52901508066542
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ38SW683",
+                "name":"VICTORIA TUBE NO.106 ST PANCRAS",
+                "grid_ref":"TQ 30190 82990",
+                "easting":530190.0,
+                "northing":182990.0,
+                "precision":"\u00b1 10 METRES",
+                "length":27.43,
+                "year_known":null,
+                "sitereport":"3850",
+                "held_at":"KW",
+                "id":1064197.0,
+                "length_scan_cat":"2_Y",
+                "bgs_id":1064197.0,
+                "date_updated":"2013-01-07T09:28:09",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/1064197",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":1064197.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.12451454125285523,
+                    51.530817124679466
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ38SW684",
+                "name":"VICTORIA TUBE NO.107 ST PANCRAS",
+                "grid_ref":"TQ 30350 82940",
+                "easting":530350.0,
+                "northing":182940.0,
+                "precision":"\u00b1 10 METRES",
+                "length":27.43,
+                "year_known":null,
+                "sitereport":"3850",
+                "held_at":"KW",
+                "id":1064198.0,
+                "length_scan_cat":"2_Y",
+                "bgs_id":1064198.0,
+                "date_updated":"2013-01-07T09:28:09",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/1064198",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":1064198.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.12222772885687319,
+                    51.53033091520958
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ38SW685",
+                "name":"VICTORIA TUBE NO.108 FINSBURY",
+                "grid_ref":"TQ 30590 83130",
+                "easting":530590.0,
+                "northing":183130.0,
+                "precision":"\u00b1 10 METRES",
+                "length":24.38,
+                "year_known":null,
+                "sitereport":"3850",
+                "held_at":"KW",
+                "id":1064199.0,
+                "length_scan_cat":"2_Y",
+                "bgs_id":1064199.0,
+                "date_updated":"2013-01-07T09:28:09",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/1064199",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":1064199.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.1186994290940107,
+                    51.531982958272636
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ38SW694",
+                "name":"VICTORIA TUBE NO.16 ST PANCRAS",
+                "grid_ref":"TQ 30050 82840",
+                "easting":530050.0,
+                "northing":182840.0,
+                "precision":"\u00b1 10 METRES",
+                "length":35.05,
+                "year_known":null,
+                "sitereport":"3850",
+                "held_at":"KW",
+                "id":1064208.0,
+                "length_scan_cat":"3_Y",
+                "bgs_id":1064208.0,
+                "date_updated":"2013-01-07T09:28:09",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/1064208",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":1064208.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.12658702270964672,
+                    51.52950136667237
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ38SW767",
+                "name":"PENTONVILLE ROAD ST PANCRAS",
+                "grid_ref":"TQ 30600 83070",
+                "easting":530600.0,
+                "northing":183070.0,
+                "precision":"\u00b1 10 METRES",
+                "length":18.28,
+                "year_known":"1965",
+                "sitereport":null,
+                "held_at":"KW",
+                "id":1064338.0,
+                "length_scan_cat":"2_Y",
+                "bgs_id":1064338.0,
+                "date_updated":"2013-01-07T09:24:22",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/1064338",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":1064338.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.11857757546812615,
+                    51.53144145358037
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ38SW1346",
+                "name":"LUARD STREET ISLINGTON TP.A-C",
+                "grid_ref":"TQ 30700 82790",
+                "easting":530700.0,
+                "northing":182790.0,
+                "precision":"\u00b1 10 METRES",
+                "length":-2.0,
+                "year_known":null,
+                "sitereport":null,
+                "held_at":"KW",
+                "id":1065223.0,
+                "length_scan_cat":"-2_Y",
+                "bgs_id":1065223.0,
+                "date_updated":"2013-01-22T18:12:06",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/1065223",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":1065223.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.11724056178108738,
+                    51.528902099095056
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ38SW1354",
+                "name":"KINGSWAY COLLEGE BH5",
+                "grid_ref":"TQ 30580 82570",
+                "easting":530580.0,
+                "northing":182570.0,
+                "precision":"\u00b1 10 METRES",
+                "length":18.29,
+                "year_known":null,
+                "sitereport":null,
+                "held_at":"KW",
+                "id":1065231.0,
+                "length_scan_cat":"2_Y",
+                "bgs_id":1065231.0,
+                "date_updated":"2013-01-07T09:39:47",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/1065231",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":1065231.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.11905094513037472,
+                    51.52695279022757
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ38SW1355",
+                "name":"KINGSWAY COLLEGE BH6",
+                "grid_ref":"TQ 30610 82560",
+                "easting":530610.0,
+                "northing":182560.0,
+                "precision":"\u00b1 10 METRES",
+                "length":18.29,
+                "year_known":null,
+                "sitereport":null,
+                "held_at":"KW",
+                "id":1065232.0,
+                "length_scan_cat":"2_Y",
+                "bgs_id":1065232.0,
+                "date_updated":"2013-01-07T09:39:47",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/1065232",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":1065232.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.11862244309042513,
+                    51.52685599315361
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ38SW1356",
+                "name":"KINGSWAY COLLEGE GI RD 7",
+                "grid_ref":"TQ 30590 82560",
+                "easting":530590.0,
+                "northing":182560.0,
+                "precision":"\u00b1 10 METRES",
+                "length":18.29,
+                "year_known":null,
+                "sitereport":null,
+                "held_at":"KW",
+                "id":1065233.0,
+                "length_scan_cat":"2_Y",
+                "bgs_id":1065233.0,
+                "date_updated":"2013-01-07T09:39:47",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/1065233",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":1065233.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.11891058015357935,
+                    51.526860614221995
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ38SW1357",
+                "name":"KINGSWAY COLLEGE BH8",
+                "grid_ref":"TQ 30570 82550",
+                "easting":530570.0,
+                "northing":182550.0,
+                "precision":"\u00b1 10 METRES",
+                "length":18.28,
+                "year_known":"1967",
+                "sitereport":null,
+                "held_at":"KW",
+                "id":1065234.0,
+                "length_scan_cat":"2_Y",
+                "bgs_id":1065234.0,
+                "date_updated":"2013-01-07T09:39:47",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/1065234",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":1065234.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.11920242057461594,
+                    51.52677536883744
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ38SW1358",
+                "name":"KINGSWAY COLLEGE GI RD BH9",
+                "grid_ref":"TQ 30610 82560",
+                "easting":530610.0,
+                "northing":182560.0,
+                "precision":"\u00b1 10 METRES",
+                "length":18.29,
+                "year_known":null,
+                "sitereport":null,
+                "held_at":"KW",
+                "id":1065235.0,
+                "length_scan_cat":"2_Y",
+                "bgs_id":1065235.0,
+                "date_updated":"2013-01-07T09:39:47",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/1065235",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":1065235.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.11862244309042513,
+                    51.52685599315361
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ38SW1359",
+                "name":"KINGSWAY COLLEGE GI RD 10",
+                "grid_ref":"TQ 30590 82530",
+                "easting":530590.0,
+                "northing":182530.0,
+                "precision":"\u00b1 10 METRES",
+                "length":18.29,
+                "year_known":null,
+                "sitereport":null,
+                "held_at":"KW",
+                "id":1065236.0,
+                "length_scan_cat":"2_Y",
+                "bgs_id":1065236.0,
+                "date_updated":"2013-01-07T09:39:47",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/1065236",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":1065236.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.1189216916390387,
+                    51.52659101702481
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ38SW1360",
+                "name":"KINGSWAY COLLEGE BH11",
+                "grid_ref":"TQ 30580 82520",
+                "easting":530580.0,
+                "northing":182520.0,
+                "precision":"\u00b1 10 METRES",
+                "length":18.29,
+                "year_known":"1967",
+                "sitereport":null,
+                "held_at":"KW",
+                "id":1065237.0,
+                "length_scan_cat":"2_Y",
+                "bgs_id":1065237.0,
+                "date_updated":"2013-01-07T09:39:47",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/1065237",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":1065237.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.11906946285630463,
+                    51.526503461528655
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ38SW1361",
+                "name":"KINGSWAY COLLEGE BH12",
+                "grid_ref":"TQ 30570 82510",
+                "easting":530570.0,
+                "northing":182510.0,
+                "precision":"\u00b1 10 METRES",
+                "length":18.29,
+                "year_known":"1967",
+                "sitereport":null,
+                "held_at":"KW",
+                "id":1065238.0,
+                "length_scan_cat":"2_Y",
+                "bgs_id":1065238.0,
+                "date_updated":"2013-01-07T09:39:47",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/1065238",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":1065238.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.11921723350697719,
+                    51.526415905839286
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ38SW1569",
+                "name":"CARTWRIGHT GARDENS BH1",
+                "grid_ref":"TQ 30060 82610",
+                "easting":530060.0,
+                "northing":182610.0,
+                "precision":"\u00b1 10 METRES",
+                "length":21.33,
+                "year_known":"1963",
+                "sitereport":null,
+                "held_at":"KW",
+                "id":1065471.0,
+                "length_scan_cat":"2_Y",
+                "bgs_id":1065471.0,
+                "date_updated":"2013-01-07T09:15:10",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/1065471",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":1065471.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.12652779582534496,
+                    51.52743214538324
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ38SW1570",
+                "name":"CARTWRIGHT GARDENS BH2",
+                "grid_ref":"TQ 30030 82620",
+                "easting":530030.0,
+                "northing":182620.0,
+                "precision":"\u00b1 10 METRES",
+                "length":6.1,
+                "year_known":null,
+                "sitereport":null,
+                "held_at":"KW",
+                "id":1065472.0,
+                "length_scan_cat":"1_Y",
+                "bgs_id":1065472.0,
+                "date_updated":"2013-01-07T09:15:10",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/1065472",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":1065472.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.1269563207627453,
+                    51.52752891378766
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ38SW1571",
+                "name":"CARTWRIGHT GARDENS BH3",
+                "grid_ref":"TQ 30060 82580",
+                "easting":530060.0,
+                "northing":182580.0,
+                "precision":"\u00b1 10 METRES",
+                "length":10.66,
+                "year_known":"1963",
+                "sitereport":null,
+                "held_at":"KW",
+                "id":1065473.0,
+                "length_scan_cat":"2_Y",
+                "bgs_id":1065473.0,
+                "date_updated":"2013-01-07T09:15:10",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/1065473",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":1065473.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.12653886255232236,
+                    51.52716254703666
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ38SW2011/A",
+                "name":"COLLIER ST, KINGS CROSS 1",
+                "grid_ref":"TQ 30680 83150",
+                "easting":530680.0,
+                "northing":183150.0,
+                "precision":"\u00b1 10 METRES",
+                "length":15.7,
+                "year_known":null,
+                "sitereport":null,
+                "held_at":"KW",
+                "id":1066053.0,
+                "length_scan_cat":"2_Y",
+                "bgs_id":1066053.0,
+                "date_updated":"2013-01-07T09:38:46",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/1066053",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":1066053.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.11739525251624806,
+                    51.532141885244556
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ38SW2011/B",
+                "name":"COLLIER ST, KINGS CROSS 2",
+                "grid_ref":"TQ 30680 83130",
+                "easting":530680.0,
+                "northing":183130.0,
+                "precision":"\u00b1 10 METRES",
+                "length":10.89,
+                "year_known":null,
+                "sitereport":null,
+                "held_at":"KW",
+                "id":1066054.0,
+                "length_scan_cat":"2_Y",
+                "bgs_id":1066054.0,
+                "date_updated":"2013-01-07T09:38:46",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/1066054",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":1066054.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.11740266755941589,
+                    51.531962154100505
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ38SW2011/C",
+                "name":"COLLIER ST, KINGS CROSS 3",
+                "grid_ref":"TQ 30650 83140",
+                "easting":530650.0,
+                "northing":183140.0,
+                "precision":"\u00b1 10 METRES",
+                "length":11.1,
+                "year_known":null,
+                "sitereport":null,
+                "held_at":"KW",
+                "id":1066055.0,
+                "length_scan_cat":"2_Y",
+                "bgs_id":1066055.0,
+                "date_updated":"2013-01-07T09:38:46",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/1066055",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":1066055.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.11783121456953304,
+                    51.53205895601134
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ38SW2011/D",
+                "name":"COLLIER ST, KINGS CROSS 4",
+                "grid_ref":"TQ 30630 83130",
+                "easting":530630.0,
+                "northing":183130.0,
+                "precision":"\u00b1 10 METRES",
+                "length":10.5,
+                "year_known":null,
+                "sitereport":null,
+                "held_at":"KW",
+                "id":1066056.0,
+                "length_scan_cat":"2_Y",
+                "bgs_id":1066056.0,
+                "date_updated":"2013-01-07T09:38:46",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/1066056",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":1066056.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.11812309044205359,
+                    51.531973713742545
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ38SW2011/E",
+                "name":"COLLIER ST, KINGS CROSS 5",
+                "grid_ref":"TQ 30640 83140",
+                "easting":530640.0,
+                "northing":183140.0,
+                "precision":"\u00b1 10 METRES",
+                "length":10.5,
+                "year_known":null,
+                "sitereport":null,
+                "held_at":"KW",
+                "id":1066057.0,
+                "length_scan_cat":"2_Y",
+                "bgs_id":1066057.0,
+                "date_updated":"2013-01-07T09:38:46",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/1066057",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":1066057.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.11797529944866374,
+                    51.532061267770274
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ38SW2011",
+                "name":"COLLIER ST KINGS CROSS BH1-5",
+                "grid_ref":"TQ 30660 83130",
+                "easting":530660.0,
+                "northing":183130.0,
+                "precision":"\u00b1 10 METRES",
+                "length":15.0,
+                "year_known":null,
+                "sitereport":null,
+                "held_at":"KW",
+                "id":1066058.0,
+                "length_scan_cat":"2_N",
+                "bgs_id":1066058.0,
+                "date_updated":"2013-01-22T18:12:19",
+                "scan_url":"Not Available",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":1066058.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.11769083665481907,
+                    51.53196677848792
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ38SW2027/A",
+                "name":"PENTONVILLE RD 1",
+                "grid_ref":"TQ 30632 83094",
+                "easting":530632.0,
+                "northing":183094.0,
+                "precision":"\u00b1 METRE",
+                "length":12.0,
+                "year_known":null,
+                "sitereport":null,
+                "held_at":"KW",
+                "id":1066098.0,
+                "length_scan_cat":"2_Y",
+                "bgs_id":1066098.0,
+                "date_updated":"2013-01-07T09:38:46",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/1066098",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":1066098.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.11810761550463068,
+                    51.53164973523876
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ38SW2027/B",
+                "name":"PENTONVILLE RD 2",
+                "grid_ref":"TQ 30659 83095",
+                "easting":530659.0,
+                "northing":183095.0,
+                "precision":"\u00b1 METRE",
+                "length":12.0,
+                "year_known":null,
+                "sitereport":null,
+                "held_at":"KW",
+                "id":1066099.0,
+                "length_scan_cat":"2_Y",
+                "bgs_id":1066099.0,
+                "date_updated":"2013-01-07T09:38:46",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/1066099",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":1066099.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.11771821916929191,
+                    51.53165248011708
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ38SW2027/C",
+                "name":"PENTONVILLE RD 3",
+                "grid_ref":"TQ 30692 83102",
+                "easting":530692.0,
+                "northing":183102.0,
+                "precision":"\u00b1 METRE",
+                "length":12.0,
+                "year_known":null,
+                "sitereport":null,
+                "held_at":"KW",
+                "id":1066100.0,
+                "length_scan_cat":"2_Y",
+                "bgs_id":1066100.0,
+                "date_updated":"2013-01-07T09:38:46",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/1066100",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":1066100.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.11724014802251585,
+                    51.53170775554108
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ38SW2027/D",
+                "name":"PENTONVILLE RD 4",
+                "grid_ref":"TQ 30648 83056",
+                "easting":530648.0,
+                "northing":183056.0,
+                "precision":"\u00b1 METRE",
+                "length":39.5,
+                "year_known":null,
+                "sitereport":null,
+                "held_at":"KW",
+                "id":1066101.0,
+                "length_scan_cat":"3_Y",
+                "bgs_id":1066101.0,
+                "date_updated":"2013-01-07T09:38:46",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/1066101",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":1066101.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.11789116642976413,
+                    51.531304547317795
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ38SW2027/E",
+                "name":"PENTONVILLE RD 6",
+                "grid_ref":"TQ 30681 83058",
+                "easting":530681.0,
+                "northing":183058.0,
+                "precision":"\u00b1 METRE",
+                "length":12.0,
+                "year_known":null,
+                "sitereport":null,
+                "held_at":"KW",
+                "id":1066102.0,
+                "length_scan_cat":"2_Y",
+                "bgs_id":1066102.0,
+                "date_updated":"2013-01-07T09:38:46",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/1066102",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":1066102.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.11741495282952345,
+                    51.53131489069711
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ38SW2027",
+                "name":"PENTONVILLE ROAD BH1-6",
+                "grid_ref":"TQ 30670 83070",
+                "easting":530670.0,
+                "northing":183070.0,
+                "precision":"\u00b1 10 METRES",
+                "length":39.0,
+                "year_known":null,
+                "sitereport":null,
+                "held_at":"KW",
+                "id":1066103.0,
+                "length_scan_cat":"3_N",
+                "bgs_id":1066103.0,
+                "date_updated":"2013-01-22T18:12:20",
+                "scan_url":"Not Available",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":1066103.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.11756899506543783,
+                    51.531425272868276
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ38SW2231",
+                "name":"ST PANCRAS/KINGS CROSS SR3729R",
+                "grid_ref":"TQ 30048 82971",
+                "easting":530048.0,
+                "northing":182971.0,
+                "precision":"\u00b1 METRE",
+                "length":51.0,
+                "year_known":null,
+                "sitereport":"33075",
+                "held_at":"KW",
+                "id":1066404.0,
+                "length_scan_cat":"3_Y",
+                "bgs_id":1066404.0,
+                "date_updated":"2013-01-07T09:38:47",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/1066404",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":1066404.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.12656751018132054,
+                    51.53067907246029
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ38SW2440",
+                "name":"BALFE ST/NORTHDOWN ST 1",
+                "grid_ref":"TQ 30450 83260",
+                "easting":530450.0,
+                "northing":183260.0,
+                "precision":"\u00b1 10 METRES",
+                "length":15.0,
+                "year_known":null,
+                "sitereport":null,
+                "held_at":"KW",
+                "id":1066613.0,
+                "length_scan_cat":"2_Y",
+                "bgs_id":1066613.0,
+                "date_updated":"2013-01-07T09:38:48",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/1066613",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":1066613.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.12066850237588511,
+                    51.533183546376804
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ38SW2441",
+                "name":"BALFE STREET/NORTHDOWN STREET 2",
+                "grid_ref":"TQ 30480 83250",
+                "easting":530480.0,
+                "northing":183250.0,
+                "precision":"\u00b1 10 METRES",
+                "length":15.0,
+                "year_known":null,
+                "sitereport":null,
+                "held_at":"KW",
+                "id":1066614.0,
+                "length_scan_cat":"2_Y",
+                "bgs_id":1066614.0,
+                "date_updated":"2013-01-07T09:40:01",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/1066614",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":1066614.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.12023993857377034,
+                    51.53308675468305
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ38SW2450",
+                "name":"KINGS CROSS PROJECT 24",
+                "grid_ref":"TQ 30320 83098",
+                "easting":530320.0,
+                "northing":183098.0,
+                "precision":"\u00b1 METRE",
+                "length":45.9,
+                "year_known":null,
+                "sitereport":null,
+                "held_at":"KW",
+                "id":1066623.0,
+                "length_scan_cat":"3_Y",
+                "bgs_id":1066623.0,
+                "date_updated":"2013-01-22T18:12:29",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/1066623",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":1066623.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.12260155429151029,
+                    51.53175771413718
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ38SW2573",
+                "name":"HARRISON ST KINES BH1",
+                "grid_ref":"TQ 30400 82600",
+                "easting":530400.0,
+                "northing":182600.0,
+                "precision":"\u00b1 10 METRES",
+                "length":14.0,
+                "year_known":"1971",
+                "sitereport":"12603",
+                "held_at":"KW",
+                "id":1066747.0,
+                "length_scan_cat":"2_Y",
+                "bgs_id":1066747.0,
+                "date_updated":"2013-01-07T09:38:48",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/1066747",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":1066747.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.12163309203083914,
+                    51.52726394256218
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ38SW2574",
+                "name":"HARRISON ST KINES BH2",
+                "grid_ref":"TQ 30440 82620",
+                "easting":530440.0,
+                "northing":182620.0,
+                "precision":"\u00b1 10 METRES",
+                "length":14.0,
+                "year_known":"1971",
+                "sitereport":"12603",
+                "held_at":"KW",
+                "id":1066748.0,
+                "length_scan_cat":"2_Y",
+                "bgs_id":1066748.0,
+                "date_updated":"2013-01-07T09:38:48",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/1066748",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":1066748.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.12104941258281514,
+                    51.527434444705285
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ38SW2575",
+                "name":"HARRISON ST KINES BH3",
+                "grid_ref":"TQ 30460 82620",
+                "easting":530460.0,
+                "northing":182620.0,
+                "precision":"\u00b1 10 METRES",
+                "length":30.0,
+                "year_known":"1971",
+                "sitereport":"12603",
+                "held_at":"KW",
+                "id":1066749.0,
+                "length_scan_cat":"2_Y",
+                "bgs_id":1066749.0,
+                "date_updated":"2013-01-07T09:38:48",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/1066749",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":1066749.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.12076127154424321,
+                    51.527429828853315
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ38SW2576",
+                "name":"HARRISON ST KINES BH4",
+                "grid_ref":"TQ 30410 82590",
+                "easting":530410.0,
+                "northing":182590.0,
+                "precision":"\u00b1 10 METRES",
+                "length":30.0,
+                "year_known":"1971",
+                "sitereport":"12603",
+                "held_at":"KW",
+                "id":1066750.0,
+                "length_scan_cat":"2_Y",
+                "bgs_id":1066750.0,
+                "date_updated":"2013-01-07T09:38:48",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/1066750",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":1066750.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.12149272081680891,
+                    51.52717176958925
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ38SW2577",
+                "name":"HARRISON ST KINES BH5",
+                "grid_ref":"TQ 30490 82580",
+                "easting":530490.0,
+                "northing":182580.0,
+                "precision":"\u00b1 10 METRES",
+                "length":14.0,
+                "year_known":"1971",
+                "sitereport":"12603",
+                "held_at":"KW",
+                "id":1066751.0,
+                "length_scan_cat":"2_Y",
+                "bgs_id":1066751.0,
+                "date_updated":"2013-01-07T09:38:48",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/1066751",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":1066751.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.12034386453423378,
+                    51.52706344055857
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ38SW2578",
+                "name":"HARRISON ST KINES TP1",
+                "grid_ref":"TQ 30470 82620",
+                "easting":530470.0,
+                "northing":182620.0,
+                "precision":"\u00b1 10 METRES",
+                "length":4.0,
+                "year_known":"1971",
+                "sitereport":"12603",
+                "held_at":"KW",
+                "id":1066752.0,
+                "length_scan_cat":"1_Y",
+                "bgs_id":1066752.0,
+                "date_updated":"2013-01-22T18:12:30",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/1066752",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":1066752.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.12061720105372979,
+                    51.52742752066205
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ38SW2579",
+                "name":"HARRISON ST KINES TP2",
+                "grid_ref":"TQ 30400 82600",
+                "easting":530400.0,
+                "northing":182600.0,
+                "precision":"\u00b1 10 METRES",
+                "length":1.0,
+                "year_known":"1971",
+                "sitereport":"12603",
+                "held_at":"KW",
+                "id":1066753.0,
+                "length_scan_cat":"1_Y",
+                "bgs_id":1066753.0,
+                "date_updated":"2013-01-22T18:12:30",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/1066753",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":1066753.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.12163309203083914,
+                    51.52726394256218
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ38SW2580",
+                "name":"HARRISON ST KINES TP3",
+                "grid_ref":"TQ 30440 82600",
+                "easting":530440.0,
+                "northing":182600.0,
+                "precision":"\u00b1 10 METRES",
+                "length":2.0,
+                "year_known":"1971",
+                "sitereport":"12603",
+                "held_at":"KW",
+                "id":1066754.0,
+                "length_scan_cat":"1_Y",
+                "bgs_id":1066754.0,
+                "date_updated":"2013-01-22T18:12:30",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/1066754",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":1066754.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.12105681199006171,
+                    51.52725471303935
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ38SW3082",
+                "name":"YORK ROAD, KING'S CROSS",
+                "grid_ref":"TQ 30280 83070",
+                "easting":530280.0,
+                "northing":183070.0,
+                "precision":"\u00b1 10 METRES",
+                "length":121.92,
+                "year_known":"1912",
+                "sitereport":null,
+                "held_at":"WL",
+                "id":1067256.0,
+                "length_scan_cat":"3_Y",
+                "bgs_id":1067256.0,
+                "date_updated":"2013-01-22T18:29:28",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/1067256",
+                "ags_log_url":null,
+                "water_well_ref":"TQ38/153B",
+                "scan_quality":"not Entered"
+            },
+            "id":1067256.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.12318824071576902,
+                    51.53151531218752
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ38SW3083",
+                "name":"YORK ROAD, KING'S CROSS",
+                "grid_ref":"TQ 30270 83050",
+                "easting":530270.0,
+                "northing":183050.0,
+                "precision":"\u00b1 10 METRES",
+                "length":167.64,
+                "year_known":"1936",
+                "sitereport":null,
+                "held_at":"WL",
+                "id":1067257.0,
+                "length_scan_cat":"3_Y",
+                "bgs_id":1067257.0,
+                "date_updated":"2013-01-22T18:29:28",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/1067257",
+                "ags_log_url":null,
+                "water_well_ref":"TQ38/153C",
+                "scan_quality":"not Entered"
+            },
+            "id":1067257.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.1233397158198621,
+                    51.53133788557568
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ38SW3389",
+                "name":"BRITISH LIBRARY",
+                "grid_ref":"TQ 30000 82800",
+                "easting":530000.0,
+                "northing":182800.0,
+                "precision":"\u00b1 100 METRES",
+                "length":-2.0,
+                "year_known":null,
+                "sitereport":null,
+                "held_at":"WL",
+                "id":1067563.0,
+                "length_scan_cat":"-2_Y",
+                "bgs_id":1067563.0,
+                "date_updated":"2013-01-22T18:29:28",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/1067563",
+                "ags_log_url":null,
+                "water_well_ref":"TQ38/513",
+                "scan_quality":"not Entered"
+            },
+            "id":1067563.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.12732216109886096,
+                    51.529153405036695
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ38SW3455",
+                "name":"ST PANCRAS CHAMBERS",
+                "grid_ref":"TQ 30090 82920",
+                "easting":530090.0,
+                "northing":182920.0,
+                "precision":"\u00b1 10 METRES",
+                "length":129.84,
+                "year_known":"1871",
+                "sitereport":null,
+                "held_at":"WL",
+                "id":1067629.0,
+                "length_scan_cat":"3_Y",
+                "bgs_id":1067629.0,
+                "date_updated":"2013-01-22T18:29:43",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/1067629",
+                "ags_log_url":null,
+                "water_well_ref":"TQ38/476",
+                "scan_quality":"not Entered"
+            },
+            "id":1067629.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.1259811903550548,
+                    51.53021108958831
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ38SW3681",
+                "name":"CAMDEN TOWN HALL EXTENSION 1",
+                "grid_ref":"TQ 30185 82829",
+                "easting":530185.0,
+                "northing":182829.0,
+                "precision":"\u00b1 METRE",
+                "length":18.44,
+                "year_known":"1970",
+                "sitereport":null,
+                "held_at":"KW",
+                "id":1067855.0,
+                "length_scan_cat":"2_Y",
+                "bgs_id":1067855.0,
+                "date_updated":"2013-01-22T18:32:12",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/1067855",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":1067855.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.12464604015053643,
+                    51.52937143427787
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ38SW3682",
+                "name":"CAMDEN TOWN HALL EXTENSION 2",
+                "grid_ref":"TQ 30203 82838",
+                "easting":530203.0,
+                "northing":182838.0,
+                "precision":"\u00b1 METRE",
+                "length":18.74,
+                "year_known":"1970",
+                "sitereport":null,
+                "held_at":"KW",
+                "id":1067856.0,
+                "length_scan_cat":"2_Y",
+                "bgs_id":1067856.0,
+                "date_updated":"2013-01-22T18:32:12",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/1067856",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":1067856.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.1243833775986261,
+                    51.5294481672579
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ38SW3683",
+                "name":"CAMDEN TOWN HALL EXTENSION 3",
+                "grid_ref":"TQ 30201 82819",
+                "easting":530201.0,
+                "northing":182819.0,
+                "precision":"\u00b1 METRE",
+                "length":24.38,
+                "year_known":"1970",
+                "sitereport":null,
+                "held_at":"KW",
+                "id":1067857.0,
+                "length_scan_cat":"2_Y",
+                "bgs_id":1067857.0,
+                "date_updated":"2013-01-22T18:32:12",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/1067857",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":1067857.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.12441921039927913,
+                    51.529277882645836
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ38SW3684",
+                "name":"CAMDEN TOWN HALL EXTENSION 4",
+                "grid_ref":"TQ 30218 82813",
+                "easting":530218.0,
+                "northing":182813.0,
+                "precision":"\u00b1 METRE",
+                "length":12.34,
+                "year_known":"1970",
+                "sitereport":null,
+                "held_at":"KW",
+                "id":1067858.0,
+                "length_scan_cat":"2_Y",
+                "bgs_id":1067858.0,
+                "date_updated":"2013-01-22T18:32:12",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/1067858",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":1067858.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.12417649643304787,
+                    51.52922004657371
+                ]
+            }
+        }
+    ],
+    "numberReturned":60,
+    "numberMatched":193,
+    "links":[
+        {
+            "type":"application/geo+json",
+            "rel":"self",
+            "title":"This document as GeoJSON",
+            "href":"https://ogcapi.bgs.ac.uk/collections/onshoreboreholeindex/items?f=json&bbox=-0.12878,51.52641,-0.11722,51.53359&limit=60"
+        },
+        {
+            "rel":"alternate",
+            "type":"application/ld+json",
+            "title":"This document as RDF (JSON-LD)",
+            "href":"https://ogcapi.bgs.ac.uk/collections/onshoreboreholeindex/items?f=jsonld&bbox=-0.12878,51.52641,-0.11722,51.53359&limit=60"
+        },
+        {
+            "type":"text/html",
+            "rel":"alternate",
+            "title":"This document as HTML",
+            "href":"https://ogcapi.bgs.ac.uk/collections/onshoreboreholeindex/items?f=html&bbox=-0.12878,51.52641,-0.11722,51.53359&limit=60"
+        },
+        {
+            "type":"text/csv; charset=utf-8",
+            "rel":"alternate",
+            "title":"This document as CSV",
+            "href":"https://ogcapi.bgs.ac.uk/collections/onshoreboreholeindex/items?f=csv&bbox=-0.12878,51.52641,-0.11722,51.53359&limit=60"
+        },
+        {
+            "type":"application/geo+json",
+            "rel":"next",
+            "title":"Items (next)",
+            "href":"https://ogcapi.bgs.ac.uk/collections/onshoreboreholeindex/items?f=json&offset=60&bbox=-0.12878,51.52641,-0.11722,51.53359&limit=60"
+        },
+        {
+            "type":"application/json",
+            "title":"Borehole Records",
+            "rel":"collection",
+            "href":"https://ogcapi.bgs.ac.uk/collections/onshoreboreholeindex"
+        }
+    ],
+    "timeStamp":"2026-12-24T03:07:55.391417Z"
+}

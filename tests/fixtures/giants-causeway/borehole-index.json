@@ -1,0 +1,39 @@
+{
+    "type":"FeatureCollection",
+    "features":[],
+    "numberReturned":0,
+    "numberMatched":0,
+    "links":[
+        {
+            "type":"application/geo+json",
+            "rel":"self",
+            "title":"This document as GeoJSON",
+            "href":"https://ogcapi.bgs.ac.uk/collections/onshoreboreholeindex/items?f=json&bbox=-6.51830,55.23741,-6.50570,55.24459&limit=60"
+        },
+        {
+            "rel":"alternate",
+            "type":"application/ld+json",
+            "title":"This document as RDF (JSON-LD)",
+            "href":"https://ogcapi.bgs.ac.uk/collections/onshoreboreholeindex/items?f=jsonld&bbox=-6.51830,55.23741,-6.50570,55.24459&limit=60"
+        },
+        {
+            "type":"text/html",
+            "rel":"alternate",
+            "title":"This document as HTML",
+            "href":"https://ogcapi.bgs.ac.uk/collections/onshoreboreholeindex/items?f=html&bbox=-6.51830,55.23741,-6.50570,55.24459&limit=60"
+        },
+        {
+            "type":"text/csv; charset=utf-8",
+            "rel":"alternate",
+            "title":"This document as CSV",
+            "href":"https://ogcapi.bgs.ac.uk/collections/onshoreboreholeindex/items?f=csv&bbox=-6.51830,55.23741,-6.50570,55.24459&limit=60"
+        },
+        {
+            "type":"application/json",
+            "title":"Borehole Records",
+            "rel":"collection",
+            "href":"https://ogcapi.bgs.ac.uk/collections/onshoreboreholeindex"
+        }
+    ],
+    "timeStamp":"2026-12-24T03:08:02.355010Z"
+}

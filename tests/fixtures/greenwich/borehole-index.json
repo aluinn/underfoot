@@ -1,0 +1,505 @@
+{
+    "type":"FeatureCollection",
+    "features":[
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ37NE88",
+                "name":"IN GREENWICH OBSERVATORY GROUNDS L162",
+                "grid_ref":"TQ 38640 77520",
+                "easting":538640.0,
+                "northing":177520.0,
+                "precision":"\u00b1 10 METRES",
+                "length":14.17,
+                "year_known":null,
+                "sitereport":null,
+                "held_at":"KW",
+                "id":599790.0,
+                "length_scan_cat":"2_Y",
+                "bgs_id":599790.0,
+                "date_updated":"2013-01-07T09:29:00",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/599790",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":599790.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.004920823517555874,
+                    51.47965404547748
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ37NE91",
+                "name":"FLAMSTEEDS WELL OBSERVATORY GREENWICH",
+                "grid_ref":"TQ 38900 77320",
+                "easting":538900.0,
+                "northing":177320.0,
+                "precision":"\u00b1 10 METRES",
+                "length":24.38,
+                "year_known":null,
+                "sitereport":null,
+                "held_at":"WLKW",
+                "id":599793.0,
+                "length_scan_cat":"2_Y",
+                "bgs_id":599793.0,
+                "date_updated":"2013-01-30T09:09:00",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/599793",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":599793.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.0012577435858115093,
+                    51.47779311430888
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ37NE118",
+                "name":"RECORD MISSING",
+                "grid_ref":"TQ 39100 76860",
+                "easting":539100.0,
+                "northing":176860.0,
+                "precision":"\u00b1 10 METRES",
+                "length":-2.0,
+                "year_known":null,
+                "sitereport":null,
+                "held_at":"KW",
+                "id":599820.0,
+                "length_scan_cat":"-2_Y",
+                "bgs_id":599820.0,
+                "date_updated":"2013-01-22T18:10:26",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/599820",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":599820.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    0.0014393784883483653,
+                    51.47361045050331
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ37NE831",
+                "name":"GRENWICH PARK TH.2",
+                "grid_ref":"TQ 38830 77290",
+                "easting":538830.0,
+                "northing":177290.0,
+                "precision":"\u00b1 10 METRES",
+                "length":1.0,
+                "year_known":null,
+                "sitereport":"14973",
+                "held_at":"KW",
+                "id":600718.0,
+                "length_scan_cat":"1_Y",
+                "bgs_id":600718.0,
+                "date_updated":"2013-01-22T18:10:35",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/600718",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":600718.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.0022768510211583115,
+                    51.47754070131985
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ37NE832",
+                "name":"GRENWICH PARK TH.3",
+                "grid_ref":"TQ 38840 77300",
+                "easting":538840.0,
+                "northing":177300.0,
+                "precision":"\u00b1 10 METRES",
+                "length":2.0,
+                "year_known":null,
+                "sitereport":null,
+                "held_at":"KW",
+                "id":600719.0,
+                "length_scan_cat":"1_Y",
+                "bgs_id":600719.0,
+                "date_updated":"2013-01-22T18:10:35",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/600719",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":600719.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.0021290210270446513,
+                    51.47762810960103
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ37NE833",
+                "name":"GRENWICH PARK TH.4",
+                "grid_ref":"TQ 38840 77310",
+                "easting":538840.0,
+                "northing":177310.0,
+                "precision":"\u00b1 10 METRES",
+                "length":2.0,
+                "year_known":null,
+                "sitereport":null,
+                "held_at":"KW",
+                "id":600720.0,
+                "length_scan_cat":"1_Y",
+                "bgs_id":600720.0,
+                "date_updated":"2013-01-22T18:10:35",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/600720",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":600720.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.0021250941964707543,
+                    51.47771796988117
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ37NE834",
+                "name":"GRENWICH PARK TH.1",
+                "grid_ref":"TQ 38820 77280",
+                "easting":538820.0,
+                "northing":177280.0,
+                "precision":"\u00b1 10 METRES",
+                "length":1.0,
+                "year_known":null,
+                "sitereport":null,
+                "held_at":"KW",
+                "id":600721.0,
+                "length_scan_cat":"1_N",
+                "bgs_id":600721.0,
+                "date_updated":"2013-01-22T18:10:35",
+                "scan_url":"Not Available",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":600721.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.0024246804504319368,
+                    51.477453292844906
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ37NE1300",
+                "name":"GREENWICH PARK GIANT STEPS BH1",
+                "grid_ref":"TQ 38908 77358",
+                "easting":538908.0,
+                "northing":177358.0,
+                "precision":"\u00b1 METRE",
+                "length":4.2,
+                "year_known":"1965",
+                "sitereport":null,
+                "held_at":"KW",
+                "id":601187.0,
+                "length_scan_cat":"1_Y",
+                "bgs_id":601187.0,
+                "date_updated":"2013-01-07T09:15:08",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/601187",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":601187.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.0011276909563487758,
+                    51.47813262055652
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ37NE1301",
+                "name":"GREENWICH PARK GIANT STEPS BH2",
+                "grid_ref":"TQ 38868 77398",
+                "easting":538868.0,
+                "northing":177398.0,
+                "precision":"\u00b1 METRE",
+                "length":6.4,
+                "year_known":null,
+                "sitereport":null,
+                "held_at":"KW",
+                "id":601188.0,
+                "length_scan_cat":"1_Y",
+                "bgs_id":601188.0,
+                "date_updated":"2013-01-07T09:15:08",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/601188",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":601188.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.0016875998632505558,
+                    51.47850187349968
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ37NE1302",
+                "name":"GREENWICH PARK GIANT STEPS BH3",
+                "grid_ref":"TQ 38892 77411",
+                "easting":538892.0,
+                "northing":177411.0,
+                "precision":"\u00b1 METRE",
+                "length":9.44,
+                "year_known":null,
+                "sitereport":null,
+                "held_at":"KW",
+                "id":601189.0,
+                "length_scan_cat":"1_Y",
+                "bgs_id":601189.0,
+                "date_updated":"2013-01-22T18:10:37",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/601189",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":601189.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.0013371180690149658,
+                    51.47861280487935
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ37NE1303",
+                "name":"GREENWICH PARK GIANT STEPS BH4",
+                "grid_ref":"TQ 38881 77366",
+                "easting":538881.0,
+                "northing":177366.0,
+                "precision":"\u00b1 METRE",
+                "length":2.74,
+                "year_known":null,
+                "sitereport":null,
+                "held_at":"KW",
+                "id":601190.0,
+                "length_scan_cat":"1_Y",
+                "bgs_id":601190.0,
+                "date_updated":"2013-01-22T18:10:37",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/601190",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":601190.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.001513091927809478,
+                    51.478211132128465
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ37NE1304",
+                "name":"GREENWICH PARK GIANT STEPS BH5",
+                "grid_ref":"TQ 38865 77351",
+                "easting":538865.0,
+                "northing":177351.0,
+                "precision":"\u00b1 METRE",
+                "length":2.13,
+                "year_known":null,
+                "sitereport":null,
+                "held_at":"KW",
+                "id":601191.0,
+                "length_scan_cat":"1_Y",
+                "bgs_id":601191.0,
+                "date_updated":"2013-01-22T18:10:37",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/601191",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":601191.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.001749231800817691,
+                    51.47808026611985
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ37NE2089",
+                "name":"FLAMSTEEDS WELL, ROYAL OBSERATORY, GREENWICH",
+                "grid_ref":"TQ 38890 77280",
+                "easting":538890.0,
+                "northing":177280.0,
+                "precision":"\u00b1 10 METRES",
+                "length":36.57,
+                "year_known":null,
+                "sitereport":null,
+                "held_at":"WL",
+                "id":602008.0,
+                "length_scan_cat":"3_Y",
+                "bgs_id":602008.0,
+                "date_updated":"2013-01-22T18:29:27",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/602008",
+                "ags_log_url":null,
+                "water_well_ref":"TQ37/195B",
+                "scan_quality":"not Entered"
+            },
+            "id":602008.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.0014173604249611662,
+                    51.47743612642505
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ37NE3693",
+                "name":"THE MANOR HOUSE, CROOMS HILL, GREENWICH",
+                "grid_ref":"TQ 38600 77100",
+                "easting":538600.0,
+                "northing":177100.0,
+                "precision":"\u00b1 100 METRES",
+                "length":70.0,
+                "year_known":"2007",
+                "sitereport":null,
+                "held_at":"WL",
+                "id":17498563.0,
+                "length_scan_cat":"3_Y",
+                "bgs_id":17498563.0,
+                "date_updated":"2013-01-07T09:24:34",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/17498563",
+                "ags_log_url":null,
+                "water_well_ref":"TQ37/308",
+                "scan_quality":"not Entered"
+            },
+            "id":17498563.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.0056611066125141435,
+                    51.475889699391345
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ37NE4184",
+                "name":"London Power Tunnels - Phase 2 BHNH05",
+                "grid_ref":"TQ 39027 77113",
+                "easting":539027.0,
+                "northing":177113.0,
+                "precision":"NOT AVAILABLE",
+                "length":-1.0,
+                "year_known":null,
+                "sitereport":null,
+                "held_at":"-",
+                "id":20675225.0,
+                "length_scan_cat":"0_N",
+                "bgs_id":20675225.0,
+                "date_updated":"2019-04-16T16:10:21",
+                "scan_url":"Not Available",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":20675225.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    0.000488443304500703,
+                    51.47590183974614
+                ]
+            }
+        }
+    ],
+    "numberReturned":15,
+    "numberMatched":15,
+    "links":[
+        {
+            "type":"application/geo+json",
+            "rel":"self",
+            "title":"This document as GeoJSON",
+            "href":"https://ogcapi.bgs.ac.uk/collections/onshoreboreholeindex/items?f=json&bbox=-0.00577,51.47341,0.00577,51.48059&limit=60"
+        },
+        {
+            "rel":"alternate",
+            "type":"application/ld+json",
+            "title":"This document as RDF (JSON-LD)",
+            "href":"https://ogcapi.bgs.ac.uk/collections/onshoreboreholeindex/items?f=jsonld&bbox=-0.00577,51.47341,0.00577,51.48059&limit=60"
+        },
+        {
+            "type":"text/html",
+            "rel":"alternate",
+            "title":"This document as HTML",
+            "href":"https://ogcapi.bgs.ac.uk/collections/onshoreboreholeindex/items?f=html&bbox=-0.00577,51.47341,0.00577,51.48059&limit=60"
+        },
+        {
+            "type":"text/csv; charset=utf-8",
+            "rel":"alternate",
+            "title":"This document as CSV",
+            "href":"https://ogcapi.bgs.ac.uk/collections/onshoreboreholeindex/items?f=csv&bbox=-0.00577,51.47341,0.00577,51.48059&limit=60"
+        },
+        {
+            "type":"application/json",
+            "title":"Borehole Records",
+            "rel":"collection",
+            "href":"https://ogcapi.bgs.ac.uk/collections/onshoreboreholeindex"
+        }
+    ],
+    "timeStamp":"2026-12-24T03:07:59.516101Z"
+}

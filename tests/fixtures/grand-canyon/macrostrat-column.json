@@ -1,0 +1,3948 @@
+{
+  "success": {
+    "v": 2,
+    "license": "CC-BY 4.0",
+    "data": [
+      {
+        "unit_id": 15057,
+        "section_id": 4005,
+        "col_id": 491,
+        "project_id": 1,
+        "col_area": 56023.535,
+        "unit_name": "Unnamed",
+        "strat_name_id": null,
+        "Mbr": "",
+        "Fm": "",
+        "Gp": "",
+        "SGp": "",
+        "t_age": 0,
+        "b_age": 0.6538,
+        "max_thick": 0,
+        "min_thick": 0,
+        "outcrop": "surface",
+        "pbdb_collections": 0,
+        "pbdb_occurrences": 0,
+        "lith": [
+          {
+            "lith_id": 3,
+            "name": "sand",
+            "type": "siliciclastic",
+            "class": "sedimentary",
+            "prop": 1,
+            "atts": []
+          }
+        ],
+        "environ": [
+          {
+            "environ_id": 45,
+            "name": "fluvial indet.",
+            "type": "fluvial",
+            "class": "non-marine"
+          }
+        ],
+        "econ": [],
+        "measure": [],
+        "notes": "Alluvium",
+        "color": "#A57B54",
+        "text_color": "#000000",
+        "t_int_id": 3,
+        "t_int_name": "Holocene",
+        "t_int_age": 0,
+        "t_prop": 1,
+        "units_above": [
+          0
+        ],
+        "b_int_id": 4,
+        "b_int_name": "Pleistocene",
+        "b_int_age": 2.58,
+        "b_prop": 0.74999,
+        "units_below": [
+          0
+        ],
+        "strat_name_long": null,
+        "refs": [
+          1
+        ],
+        "clat": 36.03,
+        "clng": -112.18,
+        "t_plat": 36.03,
+        "t_plng": -112.18,
+        "b_plat": 36.209,
+        "b_plng": -111.961
+      },
+      {
+        "unit_id": 15056,
+        "section_id": 4004,
+        "col_id": 491,
+        "project_id": 1,
+        "col_area": 56023.535,
+        "unit_name": "Brian Head Fm",
+        "strat_name_id": 240,
+        "Mbr": "",
+        "Fm": "Brian Head",
+        "Gp": "",
+        "SGp": "",
+        "t_age": 2.58,
+        "b_age": 32.25,
+        "max_thick": 0,
+        "min_thick": 0,
+        "outcrop": "both",
+        "pbdb_collections": 0,
+        "pbdb_occurrences": 0,
+        "lith": [
+          {
+            "lith_id": 49,
+            "name": "volcaniclastic",
+            "type": "siliciclastic",
+            "class": "sedimentary",
+            "prop": 1,
+            "atts": []
+          }
+        ],
+        "environ": [
+          {
+            "environ_id": 88,
+            "name": "non-marine",
+            "type": "",
+            "class": "non-marine"
+          }
+        ],
+        "econ": [],
+        "measure": [],
+        "notes": "",
+        "color": "#A57B54",
+        "text_color": "#000000",
+        "t_int_id": 11,
+        "t_int_name": "Piacenzian",
+        "t_int_age": 2.58,
+        "t_prop": 1,
+        "units_above": [
+          0
+        ],
+        "b_int_id": 23,
+        "b_int_name": "Rupelian",
+        "b_int_age": 33.9,
+        "b_prop": 0.25,
+        "units_below": [
+          0
+        ],
+        "strat_name_long": "Brian Head Formation",
+        "refs": [
+          1
+        ],
+        "clat": 36.03,
+        "clng": -112.18,
+        "t_plat": 36.732,
+        "t_plng": -111.308,
+        "b_plat": 42.502,
+        "b_plng": -99.038
+      },
+      {
+        "unit_id": 15050,
+        "section_id": 4003,
+        "col_id": 491,
+        "project_id": 1,
+        "col_area": 56023.535,
+        "unit_name": "Wasatch Fm",
+        "strat_name_id": 2242,
+        "Mbr": "",
+        "Fm": "Wasatch",
+        "Gp": "Black Rock coal",
+        "SGp": "",
+        "t_age": 48.07,
+        "b_age": 66,
+        "max_thick": 300,
+        "min_thick": 0,
+        "outcrop": "both",
+        "pbdb_collections": 0,
+        "pbdb_occurrences": 0,
+        "lith": [
+          {
+            "lith_id": 7,
+            "name": "mudstone",
+            "type": "siliciclastic",
+            "class": "sedimentary",
+            "prop": 0.125,
+            "atts": [
+              "red"
+            ]
+          },
+          {
+            "lith_id": 10,
+            "name": "sandstone",
+            "type": "siliciclastic",
+            "class": "sedimentary",
+            "prop": 0.625,
+            "atts": []
+          },
+          {
+            "lith_id": 8,
+            "name": "shale",
+            "type": "siliciclastic",
+            "class": "sedimentary",
+            "prop": 0.125,
+            "atts": [
+              "carbonaceous"
+            ]
+          },
+          {
+            "lith_id": 10,
+            "name": "sandstone",
+            "type": "siliciclastic",
+            "class": "sedimentary",
+            "prop": 0.125,
+            "atts": [
+              "arkosic"
+            ]
+          }
+        ],
+        "environ": [
+          {
+            "environ_id": 88,
+            "name": "non-marine",
+            "type": "",
+            "class": "non-marine"
+          },
+          {
+            "environ_id": 45,
+            "name": "fluvial indet.",
+            "type": "fluvial",
+            "class": "non-marine"
+          }
+        ],
+        "econ": [],
+        "measure": [
+          {
+            "measure_class": "geochemical",
+            "measure_type": "major elements"
+          }
+        ],
+        "notes": "environ- Lorenz & Nadon 2002",
+        "color": "#FCF768",
+        "text_color": "#000000",
+        "t_int_id": 28,
+        "t_int_name": "Ypresian",
+        "t_int_age": 48.07,
+        "t_prop": 1,
+        "units_above": [
+          0
+        ],
+        "b_int_id": 31,
+        "b_int_name": "Danian",
+        "b_int_age": 66,
+        "b_prop": 0,
+        "units_below": [
+          15051
+        ],
+        "strat_name_long": "Wasatch Formation",
+        "refs": [
+          1
+        ],
+        "clat": 36.03,
+        "clng": -112.18,
+        "t_plat": 44.052,
+        "t_plng": -90.982,
+        "b_plat": 48.535,
+        "b_plng": -80.087
+      },
+      {
+        "unit_id": 15051,
+        "section_id": 4003,
+        "col_id": 491,
+        "project_id": 1,
+        "col_area": 56023.535,
+        "unit_name": "Kaiparowits Fm",
+        "strat_name_id": 1003,
+        "Mbr": "",
+        "Fm": "Kaiparowits",
+        "Gp": "",
+        "SGp": "",
+        "t_age": 66,
+        "b_age": 84.125,
+        "max_thick": 350,
+        "min_thick": 0,
+        "outcrop": "both",
+        "pbdb_collections": 16,
+        "pbdb_occurrences": 84,
+        "lith": [
+          {
+            "lith_id": 8,
+            "name": "shale",
+            "type": "siliciclastic",
+            "class": "sedimentary",
+            "prop": 0.1667,
+            "atts": []
+          },
+          {
+            "lith_id": 10,
+            "name": "sandstone",
+            "type": "siliciclastic",
+            "class": "sedimentary",
+            "prop": 0.8333,
+            "atts": []
+          }
+        ],
+        "environ": [
+          {
+            "environ_id": 45,
+            "name": "fluvial indet.",
+            "type": "fluvial",
+            "class": "non-marine"
+          },
+          {
+            "environ_id": 68,
+            "name": "lacustrine indet.",
+            "type": "lacustrine",
+            "class": "non-marine"
+          },
+          {
+            "environ_id": 71,
+            "name": "pond",
+            "type": "lacustrine",
+            "class": "non-marine"
+          }
+        ],
+        "econ": [],
+        "measure": [],
+        "notes": "environ- Lessentine 1965",
+        "color": "#FCF768",
+        "text_color": "#000000",
+        "t_int_id": 32,
+        "t_int_name": "Mesozoic",
+        "t_int_age": 66,
+        "t_prop": 1,
+        "units_above": [
+          15050
+        ],
+        "b_int_id": 37,
+        "b_int_name": "Santonian",
+        "b_int_age": 85.7,
+        "b_prop": 0.75,
+        "units_below": [
+          15052
+        ],
+        "strat_name_long": "Kaiparowits Formation",
+        "refs": [
+          1
+        ],
+        "clat": 36.03,
+        "clng": -112.18,
+        "t_plat": 48.535,
+        "t_plng": -80.087,
+        "b_plat": 45.549,
+        "b_plng": -73.875
+      },
+      {
+        "unit_id": 15052,
+        "section_id": 4003,
+        "col_id": 491,
+        "project_id": 1,
+        "col_area": 56023.535,
+        "unit_name": "Wahweap Sandstone",
+        "strat_name_id": 3452,
+        "Mbr": "",
+        "Fm": "Wahweap Sandstone",
+        "Gp": "",
+        "SGp": "",
+        "t_age": 84.125,
+        "b_age": 86.725,
+        "max_thick": 350,
+        "min_thick": 0,
+        "outcrop": "both",
+        "pbdb_collections": 18,
+        "pbdb_occurrences": 141,
+        "lith": [
+          {
+            "lith_id": 10,
+            "name": "sandstone",
+            "type": "siliciclastic",
+            "class": "sedimentary",
+            "prop": 0.8333,
+            "atts": []
+          },
+          {
+            "lith_id": 8,
+            "name": "shale",
+            "type": "siliciclastic",
+            "class": "sedimentary",
+            "prop": 0.1667,
+            "atts": []
+          }
+        ],
+        "environ": [
+          {
+            "environ_id": 52,
+            "name": "floodplain",
+            "type": "fluvial",
+            "class": "non-marine"
+          },
+          {
+            "environ_id": 45,
+            "name": "fluvial indet.",
+            "type": "fluvial",
+            "class": "non-marine"
+          },
+          {
+            "environ_id": 68,
+            "name": "lacustrine indet.",
+            "type": "lacustrine",
+            "class": "non-marine"
+          }
+        ],
+        "econ": [],
+        "measure": [
+          {
+            "measure_class": "geochemical",
+            "measure_type": "geochronological"
+          },
+          {
+            "measure_class": "sedimentological",
+            "measure_type": "environmental"
+          }
+        ],
+        "notes": "environ- Larsen 2007 (thesis)",
+        "color": "#FCF768",
+        "text_color": "#000000",
+        "t_int_id": 37,
+        "t_int_name": "Santonian",
+        "t_int_age": 83.6,
+        "t_prop": 0.75,
+        "units_above": [
+          15051
+        ],
+        "b_int_id": 38,
+        "b_int_name": "Coniacian",
+        "b_int_age": 89.8,
+        "b_prop": 0.75,
+        "units_below": [
+          15053
+        ],
+        "strat_name_long": "Wahweap Sandstone",
+        "refs": [
+          1
+        ],
+        "clat": 36.03,
+        "clng": -112.18,
+        "t_plat": 45.549,
+        "t_plng": -73.875,
+        "b_plat": 44.839,
+        "b_plng": -73.063
+      },
+      {
+        "unit_id": 15053,
+        "section_id": 4003,
+        "col_id": 491,
+        "project_id": 1,
+        "col_area": 56023.535,
+        "unit_name": "Straight Cliffs Sandstone",
+        "strat_name_id": 3426,
+        "Mbr": "",
+        "Fm": "Straight Cliffs Sandstone",
+        "Gp": "",
+        "SGp": "",
+        "t_age": 86.725,
+        "b_age": 95.55,
+        "max_thick": 380,
+        "min_thick": 275,
+        "outcrop": "both",
+        "pbdb_collections": 14,
+        "pbdb_occurrences": 121,
+        "lith": [
+          {
+            "lith_id": 8,
+            "name": "shale",
+            "type": "siliciclastic",
+            "class": "sedimentary",
+            "prop": 0.1667,
+            "atts": []
+          },
+          {
+            "lith_id": 10,
+            "name": "sandstone",
+            "type": "siliciclastic",
+            "class": "sedimentary",
+            "prop": 0.8333,
+            "atts": []
+          }
+        ],
+        "environ": [
+          {
+            "environ_id": 23,
+            "name": "coastal indet.",
+            "type": "siliciclastic",
+            "class": "marine"
+          },
+          {
+            "environ_id": 29,
+            "name": "deltaic indet.",
+            "type": "siliciclastic",
+            "class": "marine"
+          }
+        ],
+        "econ": [],
+        "measure": [
+          {
+            "measure_class": "geochemical",
+            "measure_type": "geochronological"
+          },
+          {
+            "measure_class": "geochemical",
+            "measure_type": "minor elements"
+          },
+          {
+            "measure_class": "sedimentological",
+            "measure_type": "environmental"
+          }
+        ],
+        "notes": "environ- Leithold 1994",
+        "color": "#FCF768",
+        "text_color": "#000000",
+        "t_int_id": 38,
+        "t_int_name": "Coniacian",
+        "t_int_age": 85.7,
+        "t_prop": 0.75,
+        "units_above": [
+          15052
+        ],
+        "b_int_id": 40,
+        "b_int_name": "Cenomanian",
+        "b_int_age": 100.5,
+        "b_prop": 0.75,
+        "units_below": [
+          15055
+        ],
+        "strat_name_long": "Straight Cliffs Sandstone",
+        "refs": [
+          1
+        ],
+        "clat": 36.03,
+        "clng": -112.18,
+        "t_plat": 44.839,
+        "t_plng": -73.063,
+        "b_plat": 43.542,
+        "b_plng": -71.413
+      },
+      {
+        "unit_id": 15054,
+        "section_id": 4003,
+        "col_id": 491,
+        "project_id": 1,
+        "col_area": 56023.535,
+        "unit_name": "Tropic Shale",
+        "strat_name_id": 4251,
+        "Mbr": "",
+        "Fm": "Tropic Shale",
+        "Gp": "",
+        "SGp": "",
+        "t_age": 93.9,
+        "b_age": 95.55,
+        "max_thick": 300,
+        "min_thick": 0,
+        "outcrop": "both",
+        "pbdb_collections": 46,
+        "pbdb_occurrences": 409,
+        "lith": [
+          {
+            "lith_id": 10,
+            "name": "sandstone",
+            "type": "siliciclastic",
+            "class": "sedimentary",
+            "prop": 0.1667,
+            "atts": []
+          },
+          {
+            "lith_id": 8,
+            "name": "shale",
+            "type": "siliciclastic",
+            "class": "sedimentary",
+            "prop": 0.8333,
+            "atts": []
+          }
+        ],
+        "environ": [
+          {
+            "environ_id": 28,
+            "name": "offshore",
+            "type": "siliciclastic",
+            "class": "marine"
+          }
+        ],
+        "econ": [],
+        "measure": [
+          {
+            "measure_class": "geochemical",
+            "measure_type": "major elements"
+          }
+        ],
+        "notes": "environ- Chronic & Chronic 2004 and Pederson & Dehlre 2005",
+        "color": "#999999",
+        "text_color": "#000000",
+        "t_int_id": 40,
+        "t_int_name": "Cenomanian",
+        "t_int_age": 93.9,
+        "t_prop": 1,
+        "units_above": [
+          0
+        ],
+        "b_int_id": 40,
+        "b_int_name": "Cenomanian",
+        "b_int_age": 100.5,
+        "b_prop": 0.75,
+        "units_below": [
+          15055
+        ],
+        "strat_name_long": "Tropic Shale",
+        "refs": [
+          1
+        ],
+        "clat": 36.03,
+        "clng": -112.18,
+        "t_plat": 43.799,
+        "t_plng": -71.863,
+        "b_plat": 43.542,
+        "b_plng": -71.413
+      },
+      {
+        "unit_id": 15055,
+        "section_id": 4003,
+        "col_id": 491,
+        "project_id": 1,
+        "col_area": 56023.535,
+        "unit_name": "Dakota Fm",
+        "strat_name_id": 490,
+        "Mbr": "",
+        "Fm": "Dakota",
+        "Gp": "",
+        "SGp": "",
+        "t_age": 95.55,
+        "b_age": 100.5,
+        "max_thick": 25,
+        "min_thick": 0,
+        "outcrop": "both",
+        "pbdb_collections": 7,
+        "pbdb_occurrences": 216,
+        "lith": [
+          {
+            "lith_id": 6,
+            "name": "claystone",
+            "type": "siliciclastic",
+            "class": "sedimentary",
+            "prop": 0.1111,
+            "atts": [
+              "red"
+            ]
+          },
+          {
+            "lith_id": 93,
+            "name": "clay",
+            "type": "siliciclastic",
+            "class": "sedimentary",
+            "prop": 0.1111,
+            "atts": [
+              "calcareous"
+            ]
+          },
+          {
+            "lith_id": 10,
+            "name": "sandstone",
+            "type": "siliciclastic",
+            "class": "sedimentary",
+            "prop": 0.5556,
+            "atts": []
+          },
+          {
+            "lith_id": 93,
+            "name": "clay",
+            "type": "siliciclastic",
+            "class": "sedimentary",
+            "prop": 0.1111,
+            "atts": [
+              "calcareous"
+            ]
+          },
+          {
+            "lith_id": 8,
+            "name": "shale",
+            "type": "siliciclastic",
+            "class": "sedimentary",
+            "prop": 0.1111,
+            "atts": []
+          }
+        ],
+        "environ": [
+          {
+            "environ_id": 23,
+            "name": "coastal indet.",
+            "type": "siliciclastic",
+            "class": "marine"
+          },
+          {
+            "environ_id": 22,
+            "name": "lagoonal",
+            "type": "siliciclastic",
+            "class": "marine"
+          },
+          {
+            "environ_id": 52,
+            "name": "floodplain",
+            "type": "fluvial",
+            "class": "non-marine"
+          },
+          {
+            "environ_id": 45,
+            "name": "fluvial indet.",
+            "type": "fluvial",
+            "class": "non-marine"
+          },
+          {
+            "environ_id": 84,
+            "name": "mire/swamp",
+            "type": "landscape",
+            "class": "non-marine"
+          }
+        ],
+        "econ": [],
+        "measure": [
+          {
+            "measure_class": "geochemical",
+            "measure_type": "geochronological"
+          }
+        ],
+        "notes": "environ- Young 1960",
+        "color": "#FCF768",
+        "text_color": "#000000",
+        "t_int_id": 40,
+        "t_int_name": "Cenomanian",
+        "t_int_age": 93.9,
+        "t_prop": 0.75,
+        "units_above": [
+          15053,
+          15054
+        ],
+        "b_int_id": 40,
+        "b_int_name": "Cenomanian",
+        "b_int_age": 100.5,
+        "b_prop": 0,
+        "units_below": [
+          0
+        ],
+        "strat_name_long": "Dakota Formation",
+        "refs": [
+          1
+        ],
+        "clat": 36.03,
+        "clng": -112.18,
+        "t_plat": 43.542,
+        "t_plng": -71.413,
+        "b_plat": 42.932,
+        "b_plng": -69.759
+      },
+      {
+        "unit_id": 15039,
+        "section_id": 4002,
+        "col_id": 491,
+        "project_id": 1,
+        "col_area": 56023.535,
+        "unit_name": "Morrison Fm",
+        "strat_name_id": 1351,
+        "Mbr": "",
+        "Fm": "Morrison",
+        "Gp": "",
+        "SGp": "",
+        "t_age": 143.1,
+        "b_age": 149.2,
+        "max_thick": 100,
+        "min_thick": 0,
+        "outcrop": "both",
+        "pbdb_collections": 0,
+        "pbdb_occurrences": 0,
+        "lith": [
+          {
+            "lith_id": 8,
+            "name": "shale",
+            "type": "siliciclastic",
+            "class": "sedimentary",
+            "prop": 0.125,
+            "atts": []
+          },
+          {
+            "lith_id": 10,
+            "name": "sandstone",
+            "type": "siliciclastic",
+            "class": "sedimentary",
+            "prop": 0.625,
+            "atts": []
+          },
+          {
+            "lith_id": 10,
+            "name": "sandstone",
+            "type": "siliciclastic",
+            "class": "sedimentary",
+            "prop": 0.125,
+            "atts": [
+              "glauconitic"
+            ]
+          },
+          {
+            "lith_id": 8,
+            "name": "shale",
+            "type": "siliciclastic",
+            "class": "sedimentary",
+            "prop": 0.125,
+            "atts": [
+              "red"
+            ]
+          }
+        ],
+        "environ": [
+          {
+            "environ_id": 52,
+            "name": "floodplain",
+            "type": "fluvial",
+            "class": "non-marine"
+          },
+          {
+            "environ_id": 45,
+            "name": "fluvial indet.",
+            "type": "fluvial",
+            "class": "non-marine"
+          },
+          {
+            "environ_id": 68,
+            "name": "lacustrine indet.",
+            "type": "lacustrine",
+            "class": "non-marine"
+          }
+        ],
+        "econ": [],
+        "measure": [
+          {
+            "measure_class": "geochemical",
+            "measure_type": "major elements"
+          },
+          {
+            "measure_class": "geochemical",
+            "measure_type": "minor elements"
+          }
+        ],
+        "notes": "environ- Demko et al 2004",
+        "color": "#FCF768",
+        "text_color": "#000000",
+        "t_int_id": 50,
+        "t_int_name": "Tithonian",
+        "t_int_age": 143.1,
+        "t_prop": 1,
+        "units_above": [
+          0
+        ],
+        "b_int_id": 50,
+        "b_int_name": "Tithonian",
+        "b_int_age": 149.2,
+        "b_prop": 0,
+        "units_below": [
+          15040
+        ],
+        "strat_name_long": "Morrison Formation",
+        "refs": [
+          1
+        ],
+        "clat": 36.03,
+        "clng": -112.18,
+        "t_plat": 28.128,
+        "t_plng": -47.813,
+        "b_plat": 24.485,
+        "b_plng": -47.137
+      },
+      {
+        "unit_id": 15040,
+        "section_id": 4002,
+        "col_id": 491,
+        "project_id": 1,
+        "col_area": 56023.535,
+        "unit_name": "Cow Springs Sandstone",
+        "strat_name_id": 3277,
+        "Mbr": "",
+        "Fm": "Cow Springs Sandstone",
+        "Gp": "",
+        "SGp": "",
+        "t_age": 149.2,
+        "b_age": 154.8,
+        "max_thick": 100,
+        "min_thick": 0,
+        "outcrop": "",
+        "pbdb_collections": 0,
+        "pbdb_occurrences": 0,
+        "lith": [
+          {
+            "lith_id": 169,
+            "name": "quartz arenite",
+            "type": "siliciclastic",
+            "class": "sedimentary",
+            "prop": 1,
+            "atts": []
+          }
+        ],
+        "environ": [
+          {
+            "environ_id": 41,
+            "name": "eolian indet.",
+            "type": "eolian",
+            "class": "non-marine"
+          }
+        ],
+        "econ": [],
+        "measure": [
+          {
+            "measure_class": "sedimentological",
+            "measure_type": "environmental"
+          }
+        ],
+        "notes": "environ- NPS\r\nS.S. Desc: Harshbarger 1949",
+        "color": "#FCF768",
+        "text_color": "#000000",
+        "t_int_id": 51,
+        "t_int_name": "Kimmeridgian",
+        "t_int_age": 149.2,
+        "t_prop": 1,
+        "units_above": [
+          15039
+        ],
+        "b_int_id": 51,
+        "b_int_name": "Kimmeridgian",
+        "b_int_age": 154.8,
+        "b_prop": 0,
+        "units_below": [
+          15041
+        ],
+        "strat_name_long": "Cow Springs Sandstone",
+        "refs": [
+          1
+        ],
+        "clat": 36.03,
+        "clng": -112.18,
+        "t_plat": 24.485,
+        "t_plng": -47.137,
+        "b_plat": 24.565,
+        "b_plng": -45.061
+      },
+      {
+        "unit_id": 15041,
+        "section_id": 4002,
+        "col_id": 491,
+        "project_id": 1,
+        "col_area": 56023.535,
+        "unit_name": "Entrada Fm",
+        "strat_name_id": 618,
+        "Mbr": "",
+        "Fm": "Entrada Sandstone",
+        "Gp": "San Rafael",
+        "SGp": "",
+        "t_age": 154.8,
+        "b_age": 161.5,
+        "max_thick": 50,
+        "min_thick": 0,
+        "outcrop": "",
+        "pbdb_collections": 0,
+        "pbdb_occurrences": 0,
+        "lith": [
+          {
+            "lith_id": 169,
+            "name": "quartz arenite",
+            "type": "siliciclastic",
+            "class": "sedimentary",
+            "prop": 1,
+            "atts": []
+          }
+        ],
+        "environ": [
+          {
+            "environ_id": 88,
+            "name": "non-marine",
+            "type": "",
+            "class": "non-marine"
+          },
+          {
+            "environ_id": 23,
+            "name": "coastal indet.",
+            "type": "siliciclastic",
+            "class": "marine"
+          },
+          {
+            "environ_id": 42,
+            "name": "dune",
+            "type": "eolian",
+            "class": "non-marine"
+          },
+          {
+            "environ_id": 41,
+            "name": "eolian indet.",
+            "type": "eolian",
+            "class": "non-marine"
+          }
+        ],
+        "econ": [],
+        "measure": [
+          {
+            "measure_class": "sedimentological",
+            "measure_type": "environmental"
+          }
+        ],
+        "notes": "environ- BLM and UND\r\nS.S. Desc: Harshbarger 1949",
+        "color": "#FCF768",
+        "text_color": "#000000",
+        "t_int_id": 52,
+        "t_int_name": "Oxfordian",
+        "t_int_age": 154.8,
+        "t_prop": 1,
+        "units_above": [
+          15040
+        ],
+        "b_int_id": 52,
+        "b_int_name": "Oxfordian",
+        "b_int_age": 161.5,
+        "b_prop": 0,
+        "units_below": [
+          15042
+        ],
+        "strat_name_long": "Entrada Sandstone",
+        "refs": [
+          1
+        ],
+        "clat": 36.03,
+        "clng": -112.18,
+        "t_plat": 24.565,
+        "t_plng": -45.061,
+        "b_plat": 24.831,
+        "b_plng": -42.214
+      },
+      {
+        "unit_id": 15042,
+        "section_id": 4002,
+        "col_id": 491,
+        "project_id": 1,
+        "col_area": 56023.535,
+        "unit_name": "Carmel Fm",
+        "strat_name_id": 320,
+        "Mbr": "",
+        "Fm": "Carmel",
+        "Gp": "San Rafael",
+        "SGp": "",
+        "t_age": 161.5,
+        "b_age": 170.9,
+        "max_thick": 215,
+        "min_thick": 135,
+        "outcrop": "both",
+        "pbdb_collections": 0,
+        "pbdb_occurrences": 0,
+        "lith": [
+          {
+            "lith_id": 10,
+            "name": "sandstone",
+            "type": "siliciclastic",
+            "class": "sedimentary",
+            "prop": 0.1667,
+            "atts": []
+          },
+          {
+            "lith_id": 30,
+            "name": "limestone",
+            "type": "carbonate",
+            "class": "sedimentary",
+            "prop": 0.8333,
+            "atts": []
+          }
+        ],
+        "environ": [
+          {
+            "environ_id": 4,
+            "name": "lagoonal/restricted shallow subtidal",
+            "type": "carbonate",
+            "class": "marine"
+          },
+          {
+            "environ_id": 2,
+            "name": "shallow subtidal",
+            "type": "carbonate",
+            "class": "marine"
+          },
+          {
+            "environ_id": 45,
+            "name": "fluvial indet.",
+            "type": "fluvial",
+            "class": "non-marine"
+          },
+          {
+            "environ_id": 41,
+            "name": "eolian indet.",
+            "type": "eolian",
+            "class": "non-marine"
+          }
+        ],
+        "econ": [],
+        "measure": [
+          {
+            "measure_class": "geochemical",
+            "measure_type": "major elements"
+          },
+          {
+            "measure_class": "geochemical",
+            "measure_type": "minor elements"
+          },
+          {
+            "measure_class": "sedimentological",
+            "measure_type": "environmental"
+          }
+        ],
+        "notes": "environ- Blakey et al 1996",
+        "color": "#4D52E7",
+        "text_color": "#E0E0E0",
+        "t_int_id": 54,
+        "t_int_name": "Callovian",
+        "t_int_age": 161.5,
+        "t_prop": 1,
+        "units_above": [
+          15041
+        ],
+        "b_int_id": 56,
+        "b_int_name": "Bajocian",
+        "b_int_age": 170.9,
+        "b_prop": 0,
+        "units_below": [
+          15044
+        ],
+        "strat_name_long": "Carmel Formation",
+        "refs": [
+          1
+        ],
+        "clat": 36.03,
+        "clng": -112.18,
+        "t_plat": 24.831,
+        "t_plng": -42.214,
+        "b_plat": 25.401,
+        "b_plng": -38.948
+      },
+      {
+        "unit_id": 15044,
+        "section_id": 4002,
+        "col_id": 491,
+        "project_id": 1,
+        "col_area": 56023.535,
+        "unit_name": "Navajo Sandstone",
+        "strat_name_id": 3361,
+        "Mbr": "",
+        "Fm": "Navajo Sandstone",
+        "Gp": "Glen Canyon",
+        "SGp": "",
+        "t_age": 170.9,
+        "b_age": 194.55,
+        "max_thick": 670,
+        "min_thick": 580,
+        "outcrop": "",
+        "pbdb_collections": 5,
+        "pbdb_occurrences": 11,
+        "lith": [
+          {
+            "lith_id": 169,
+            "name": "quartz arenite",
+            "type": "siliciclastic",
+            "class": "sedimentary",
+            "prop": 1,
+            "atts": [
+              "feldspathic"
+            ]
+          }
+        ],
+        "environ": [
+          {
+            "environ_id": 42,
+            "name": "dune",
+            "type": "eolian",
+            "class": "non-marine"
+          }
+        ],
+        "econ": [],
+        "measure": [],
+        "notes": "S.S. Desc: Harshbarger 1949, Freeman & Visher 1975",
+        "color": "#FCF768",
+        "text_color": "#000000",
+        "t_int_id": 57,
+        "t_int_name": "Aalenian",
+        "t_int_age": 170.9,
+        "t_prop": 1,
+        "units_above": [
+          15042
+        ],
+        "b_int_id": 61,
+        "b_int_name": "Sinemurian",
+        "b_int_age": 199.5,
+        "b_prop": 0.75,
+        "units_below": [
+          15045
+        ],
+        "strat_name_long": "Navajo Sandstone",
+        "refs": [
+          1
+        ],
+        "clat": 36.03,
+        "clng": -112.18,
+        "t_plat": 25.401,
+        "t_plng": -38.948,
+        "b_plat": 14.594,
+        "b_plng": -40.592
+      },
+      {
+        "unit_id": 15045,
+        "section_id": 4002,
+        "col_id": 491,
+        "project_id": 1,
+        "col_area": 56023.535,
+        "unit_name": "Kayenta Fm",
+        "strat_name_id": 1014,
+        "Mbr": "",
+        "Fm": "Kayenta",
+        "Gp": "Glen Canyon",
+        "SGp": "",
+        "t_age": 194.55,
+        "b_age": 199.975,
+        "max_thick": 50,
+        "min_thick": 10,
+        "outcrop": "both",
+        "pbdb_collections": 26,
+        "pbdb_occurrences": 92,
+        "lith": [
+          {
+            "lith_id": 10,
+            "name": "sandstone",
+            "type": "siliciclastic",
+            "class": "sedimentary",
+            "prop": 1,
+            "atts": []
+          }
+        ],
+        "environ": [
+          {
+            "environ_id": 46,
+            "name": "fluvial braided",
+            "type": "fluvial",
+            "class": "non-marine"
+          }
+        ],
+        "econ": [],
+        "measure": [
+          {
+            "measure_class": "geochemical",
+            "measure_type": "minor elements"
+          }
+        ],
+        "notes": "",
+        "color": "#FCF768",
+        "text_color": "#000000",
+        "t_int_id": 61,
+        "t_int_name": "Sinemurian",
+        "t_int_age": 192.9,
+        "t_prop": 0.75,
+        "units_above": [
+          15044
+        ],
+        "b_int_id": 62,
+        "b_int_name": "Hettangian",
+        "b_int_age": 201.4,
+        "b_prop": 0.75,
+        "units_below": [
+          15046
+        ],
+        "strat_name_long": "Kayenta Formation",
+        "refs": [
+          1
+        ],
+        "clat": 36.03,
+        "clng": -112.18,
+        "t_plat": 14.594,
+        "t_plng": -40.592,
+        "b_plat": 12.048,
+        "b_plng": -40.756
+      },
+      {
+        "unit_id": 15046,
+        "section_id": 4002,
+        "col_id": 491,
+        "project_id": 1,
+        "col_area": 56023.535,
+        "unit_name": "Moenave Fm",
+        "strat_name_id": 1317,
+        "Mbr": "",
+        "Fm": "Moenave",
+        "Gp": "Glen Canyon",
+        "SGp": "",
+        "t_age": 199.975,
+        "b_age": 201.4,
+        "max_thick": 120,
+        "min_thick": 0,
+        "outcrop": "",
+        "pbdb_collections": 9,
+        "pbdb_occurrences": 15,
+        "lith": [
+          {
+            "lith_id": 10,
+            "name": "sandstone",
+            "type": "siliciclastic",
+            "class": "sedimentary",
+            "prop": 0.8333,
+            "atts": [
+              "red"
+            ]
+          },
+          {
+            "lith_id": 8,
+            "name": "shale",
+            "type": "siliciclastic",
+            "class": "sedimentary",
+            "prop": 0.1667,
+            "atts": []
+          }
+        ],
+        "environ": [
+          {
+            "environ_id": 89,
+            "name": "fluvial-lacustrine indet.",
+            "type": "fluvial",
+            "class": "non-marine"
+          }
+        ],
+        "econ": [],
+        "measure": [
+          {
+            "measure_class": "sedimentological",
+            "measure_type": "environmental"
+          }
+        ],
+        "notes": "S.S. Desc: Tanner & Lucas 2007",
+        "color": "#FCF768",
+        "text_color": "#000000",
+        "t_int_id": 62,
+        "t_int_name": "Hettangian",
+        "t_int_age": 199.5,
+        "t_prop": 0.75,
+        "units_above": [
+          15045
+        ],
+        "b_int_id": 62,
+        "b_int_name": "Hettangian",
+        "b_int_age": 201.4,
+        "b_prop": 0,
+        "units_below": [
+          15048
+        ],
+        "strat_name_long": "Moenave Formation",
+        "refs": [
+          1
+        ],
+        "clat": 36.03,
+        "clng": -112.18,
+        "t_plat": 12.048,
+        "t_plng": -40.756,
+        "b_plat": 11.493,
+        "b_plng": -40.801
+      },
+      {
+        "unit_id": 15048,
+        "section_id": 4002,
+        "col_id": 491,
+        "project_id": 1,
+        "col_area": 56023.535,
+        "unit_name": "Chinle Fm",
+        "strat_name_id": 380,
+        "Mbr": "",
+        "Fm": "Chinle",
+        "Gp": "Dockum",
+        "SGp": "",
+        "t_age": 201.4,
+        "b_age": 232.15,
+        "max_thick": 420,
+        "min_thick": 90,
+        "outcrop": "both",
+        "pbdb_collections": 18,
+        "pbdb_occurrences": 110,
+        "lith": [
+          {
+            "lith_id": 9,
+            "name": "siltstone",
+            "type": "siliciclastic",
+            "class": "sedimentary",
+            "prop": 0.125,
+            "atts": [
+              "red"
+            ]
+          },
+          {
+            "lith_id": 8,
+            "name": "shale",
+            "type": "siliciclastic",
+            "class": "sedimentary",
+            "prop": 0.125,
+            "atts": [
+              "red"
+            ]
+          },
+          {
+            "lith_id": 8,
+            "name": "shale",
+            "type": "siliciclastic",
+            "class": "sedimentary",
+            "prop": 0.125,
+            "atts": []
+          },
+          {
+            "lith_id": 10,
+            "name": "sandstone",
+            "type": "siliciclastic",
+            "class": "sedimentary",
+            "prop": 0.625,
+            "atts": []
+          }
+        ],
+        "environ": [
+          {
+            "environ_id": 52,
+            "name": "floodplain",
+            "type": "fluvial",
+            "class": "non-marine"
+          }
+        ],
+        "econ": [],
+        "measure": [
+          {
+            "measure_class": "geochemical",
+            "measure_type": "geochronological"
+          },
+          {
+            "measure_class": "geochemical",
+            "measure_type": "major elements"
+          },
+          {
+            "measure_class": "geochemical",
+            "measure_type": "minor elements"
+          }
+        ],
+        "notes": "",
+        "color": "#A57B54",
+        "text_color": "#000000",
+        "t_int_id": 63,
+        "t_int_name": "Triassic",
+        "t_int_age": 201.4,
+        "t_prop": 1,
+        "units_above": [
+          15046
+        ],
+        "b_int_id": 67,
+        "b_int_name": "Carnian",
+        "b_int_age": 237,
+        "b_prop": 0.5,
+        "units_below": [
+          15049
+        ],
+        "strat_name_long": "Chinle Formation",
+        "refs": [
+          1
+        ],
+        "clat": 36.03,
+        "clng": -112.18,
+        "t_plat": 11.493,
+        "t_plng": -40.801,
+        "b_plat": 16.116,
+        "b_plng": -37.155
+      },
+      {
+        "unit_id": 15049,
+        "section_id": 4002,
+        "col_id": 491,
+        "project_id": 1,
+        "col_area": 56023.535,
+        "unit_name": "Shinarump Conglomerate",
+        "strat_name_id": 4546,
+        "Mbr": "",
+        "Fm": "Shinarump Conglomerate",
+        "Gp": "",
+        "SGp": "",
+        "t_age": 232.15,
+        "b_age": 237,
+        "max_thick": 60,
+        "min_thick": 10,
+        "outcrop": "both",
+        "pbdb_collections": 1,
+        "pbdb_occurrences": 1,
+        "lith": [
+          {
+            "lith_id": 14,
+            "name": "conglomerate",
+            "type": "siliciclastic",
+            "class": "sedimentary",
+            "prop": 0.8333,
+            "atts": []
+          },
+          {
+            "lith_id": 10,
+            "name": "sandstone",
+            "type": "siliciclastic",
+            "class": "sedimentary",
+            "prop": 0.1667,
+            "atts": []
+          }
+        ],
+        "environ": [
+          {
+            "environ_id": 45,
+            "name": "fluvial indet.",
+            "type": "fluvial",
+            "class": "non-marine"
+          }
+        ],
+        "econ": [],
+        "measure": [
+          {
+            "measure_class": "geochemical",
+            "measure_type": "major elements"
+          },
+          {
+            "measure_class": "geochemical",
+            "measure_type": "minor elements"
+          }
+        ],
+        "notes": "",
+        "color": "#F58D2C",
+        "text_color": "#000000",
+        "t_int_id": 67,
+        "t_int_name": "Carnian",
+        "t_int_age": 227.3,
+        "t_prop": 0.5,
+        "units_above": [
+          15048
+        ],
+        "b_int_id": 67,
+        "b_int_name": "Carnian",
+        "b_int_age": 237,
+        "b_prop": 0,
+        "units_below": [
+          0
+        ],
+        "strat_name_long": "Shinarump Conglomerate",
+        "refs": [
+          1
+        ],
+        "clat": 36.03,
+        "clng": -112.18,
+        "t_plat": 16.116,
+        "t_plng": -37.155,
+        "b_plat": 17.55,
+        "b_plng": -36.485
+      },
+      {
+        "unit_id": 15038,
+        "section_id": 4001,
+        "col_id": 491,
+        "project_id": 1,
+        "col_area": 56023.535,
+        "unit_name": "Moenkopi Fm",
+        "strat_name_id": 1318,
+        "Mbr": "",
+        "Fm": "Moenkopi",
+        "Gp": "",
+        "SGp": "",
+        "t_age": 246.7,
+        "b_age": 251.902,
+        "max_thick": 600,
+        "min_thick": 500,
+        "outcrop": "both",
+        "pbdb_collections": 8,
+        "pbdb_occurrences": 14,
+        "lith": [
+          {
+            "lith_id": 8,
+            "name": "shale",
+            "type": "siliciclastic",
+            "class": "sedimentary",
+            "prop": 0.7143,
+            "atts": []
+          },
+          {
+            "lith_id": 9,
+            "name": "siltstone",
+            "type": "siliciclastic",
+            "class": "sedimentary",
+            "prop": 0.1429,
+            "atts": []
+          },
+          {
+            "lith_id": 10,
+            "name": "sandstone",
+            "type": "siliciclastic",
+            "class": "sedimentary",
+            "prop": 0.1429,
+            "atts": [
+              "red"
+            ]
+          }
+        ],
+        "environ": [
+          {
+            "environ_id": 23,
+            "name": "coastal indet.",
+            "type": "siliciclastic",
+            "class": "marine"
+          },
+          {
+            "environ_id": 24,
+            "name": "foreshore",
+            "type": "siliciclastic",
+            "class": "marine"
+          },
+          {
+            "environ_id": 92,
+            "name": "tidal flat",
+            "type": "siliciclastic",
+            "class": "marine"
+          },
+          {
+            "environ_id": 48,
+            "name": "channel",
+            "type": "fluvial",
+            "class": "non-marine"
+          },
+          {
+            "environ_id": 52,
+            "name": "floodplain",
+            "type": "fluvial",
+            "class": "non-marine"
+          }
+        ],
+        "econ": [],
+        "measure": [
+          {
+            "measure_class": "geochemical",
+            "measure_type": "major elements"
+          },
+          {
+            "measure_class": "geochemical",
+            "measure_type": "minor elements"
+          }
+        ],
+        "notes": "environ- Baldwin 1973",
+        "color": "#999999",
+        "text_color": "#000000",
+        "t_int_id": 71,
+        "t_int_name": "Scythian",
+        "t_int_age": 246.7,
+        "t_prop": 1,
+        "units_above": [
+          0
+        ],
+        "b_int_id": 71,
+        "b_int_name": "Scythian",
+        "b_int_age": 251.902,
+        "b_prop": 0,
+        "units_below": [
+          0
+        ],
+        "strat_name_long": "Moenkopi Formation",
+        "refs": [
+          1
+        ],
+        "clat": 36.03,
+        "clng": -112.18,
+        "t_plat": 19.689,
+        "t_plng": -35.013,
+        "b_plat": 20.063,
+        "b_plng": -34.348
+      },
+      {
+        "unit_id": 15033,
+        "section_id": 4000,
+        "col_id": 491,
+        "project_id": 1,
+        "col_area": 56023.535,
+        "unit_name": "Kaibab Limestone",
+        "strat_name_id": 3656,
+        "Mbr": "",
+        "Fm": "Kaibab Limestone",
+        "Gp": "",
+        "SGp": "",
+        "t_age": 263.2325,
+        "b_age": 270.6775,
+        "max_thick": 250,
+        "min_thick": 100,
+        "outcrop": "both",
+        "pbdb_collections": 132,
+        "pbdb_occurrences": 509,
+        "lith": [
+          {
+            "lith_id": 30,
+            "name": "limestone",
+            "type": "carbonate",
+            "class": "sedimentary",
+            "prop": 1,
+            "atts": []
+          }
+        ],
+        "environ": [
+          {
+            "environ_id": 38,
+            "name": "marine",
+            "type": "",
+            "class": "marine"
+          }
+        ],
+        "econ": [
+          {
+            "econ_id": 9,
+            "name": "oil indet.",
+            "type": "hydrocarbon",
+            "class": "energy"
+          }
+        ],
+        "measure": [
+          {
+            "measure_class": "geochemical",
+            "measure_type": "geochronological"
+          },
+          {
+            "measure_class": "geochemical",
+            "measure_type": "major elements"
+          },
+          {
+            "measure_class": "geochemical",
+            "measure_type": "minor elements"
+          },
+          {
+            "measure_class": "sedimentological",
+            "measure_type": "environmental"
+          }
+        ],
+        "notes": "",
+        "color": "#4D52E7",
+        "text_color": "#E0E0E0",
+        "t_int_id": 134,
+        "t_int_name": "Guadalupian",
+        "t_int_age": 259.51,
+        "t_prop": 0.75,
+        "units_above": [
+          0
+        ],
+        "b_int_id": 134,
+        "b_int_name": "Guadalupian",
+        "b_int_age": 274.4,
+        "b_prop": 0.25,
+        "units_below": [
+          15034
+        ],
+        "strat_name_long": "Kaibab Limestone",
+        "refs": [
+          1
+        ],
+        "clat": 36.03,
+        "clng": -112.18,
+        "t_plat": 17.138,
+        "t_plng": -33.866,
+        "b_plat": 13.755,
+        "b_plng": -34.677
+      },
+      {
+        "unit_id": 15034,
+        "section_id": 4000,
+        "col_id": 491,
+        "project_id": 1,
+        "col_area": 56023.535,
+        "unit_name": "Toroweap Fm",
+        "strat_name_id": 2116,
+        "Mbr": "",
+        "Fm": "Toroweap",
+        "Gp": "",
+        "SGp": "",
+        "t_age": 270.6775,
+        "b_age": 276.3,
+        "max_thick": 100,
+        "min_thick": 0,
+        "outcrop": "both",
+        "pbdb_collections": 17,
+        "pbdb_occurrences": 27,
+        "lith": [
+          {
+            "lith_id": 10,
+            "name": "sandstone",
+            "type": "siliciclastic",
+            "class": "sedimentary",
+            "prop": 0.1667,
+            "atts": []
+          },
+          {
+            "lith_id": 30,
+            "name": "limestone",
+            "type": "carbonate",
+            "class": "sedimentary",
+            "prop": 0.8333,
+            "atts": []
+          }
+        ],
+        "environ": [
+          {
+            "environ_id": 38,
+            "name": "marine",
+            "type": "",
+            "class": "marine"
+          }
+        ],
+        "econ": [],
+        "measure": [
+          {
+            "measure_class": "geochemical",
+            "measure_type": "geochronological"
+          },
+          {
+            "measure_class": "geochemical",
+            "measure_type": "major elements"
+          },
+          {
+            "measure_class": "geochemical",
+            "measure_type": "minor elements"
+          },
+          {
+            "measure_class": "sedimentological",
+            "measure_type": "environmental"
+          }
+        ],
+        "notes": "",
+        "color": "#4D52E7",
+        "text_color": "#E0E0E0",
+        "t_int_id": 134,
+        "t_int_name": "Guadalupian",
+        "t_int_age": 259.51,
+        "t_prop": 0.25,
+        "units_above": [
+          15033
+        ],
+        "b_int_id": 135,
+        "b_int_name": "Leonardian",
+        "b_int_age": 282,
+        "b_prop": 0.75,
+        "units_below": [
+          15035
+        ],
+        "strat_name_long": "Toroweap Formation",
+        "refs": [
+          1
+        ],
+        "clat": 36.03,
+        "clng": -112.18,
+        "t_plat": 13.755,
+        "t_plng": -34.677,
+        "b_plat": 10.693,
+        "b_plng": -35.98
+      },
+      {
+        "unit_id": 15035,
+        "section_id": 4000,
+        "col_id": 491,
+        "project_id": 1,
+        "col_area": 56023.535,
+        "unit_name": "Coconino Sandstone",
+        "strat_name_id": 3273,
+        "Mbr": "",
+        "Fm": "Coconino Sandstone",
+        "Gp": "",
+        "SGp": "",
+        "t_age": 276.3,
+        "b_age": 280.1,
+        "max_thick": 260,
+        "min_thick": 30,
+        "outcrop": "both",
+        "pbdb_collections": 0,
+        "pbdb_occurrences": 0,
+        "lith": [
+          {
+            "lith_id": 10,
+            "name": "sandstone",
+            "type": "siliciclastic",
+            "class": "sedimentary",
+            "prop": 1,
+            "atts": []
+          }
+        ],
+        "environ": [
+          {
+            "environ_id": 41,
+            "name": "eolian indet.",
+            "type": "eolian",
+            "class": "non-marine"
+          }
+        ],
+        "econ": [],
+        "measure": [
+          {
+            "measure_class": "geochemical",
+            "measure_type": "geochronological"
+          },
+          {
+            "measure_class": "geochemical",
+            "measure_type": "major elements"
+          },
+          {
+            "measure_class": "geochemical",
+            "measure_type": "minor elements"
+          },
+          {
+            "measure_class": "sedimentological",
+            "measure_type": "environmental"
+          }
+        ],
+        "notes": "",
+        "color": "#FCF768",
+        "text_color": "#000000",
+        "t_int_id": 135,
+        "t_int_name": "Leonardian",
+        "t_int_age": 274.4,
+        "t_prop": 0.75,
+        "units_above": [
+          15034
+        ],
+        "b_int_id": 135,
+        "b_int_name": "Leonardian",
+        "b_int_age": 282,
+        "b_prop": 0.25,
+        "units_below": [
+          15036
+        ],
+        "strat_name_long": "Coconino Sandstone",
+        "refs": [
+          1
+        ],
+        "clat": 36.03,
+        "clng": -112.18,
+        "t_plat": 10.693,
+        "t_plng": -35.98,
+        "b_plat": 8.34,
+        "b_plng": -37.115
+      },
+      {
+        "unit_id": 15036,
+        "section_id": 4000,
+        "col_id": 491,
+        "project_id": 1,
+        "col_area": 56023.535,
+        "unit_name": "Hermit Shale",
+        "strat_name_id": 4108,
+        "Mbr": "",
+        "Fm": "Hermit Shale",
+        "Gp": "",
+        "SGp": "",
+        "t_age": 280.1,
+        "b_age": 282,
+        "max_thick": 275,
+        "min_thick": 170,
+        "outcrop": "both",
+        "pbdb_collections": 3,
+        "pbdb_occurrences": 100,
+        "lith": [
+          {
+            "lith_id": 8,
+            "name": "shale",
+            "type": "siliciclastic",
+            "class": "sedimentary",
+            "prop": 1,
+            "atts": []
+          }
+        ],
+        "environ": [
+          {
+            "environ_id": 45,
+            "name": "fluvial indet.",
+            "type": "fluvial",
+            "class": "non-marine"
+          }
+        ],
+        "econ": [],
+        "measure": [
+          {
+            "measure_class": "geochemical",
+            "measure_type": "geochronological"
+          },
+          {
+            "measure_class": "geochemical",
+            "measure_type": "major elements"
+          },
+          {
+            "measure_class": "geochemical",
+            "measure_type": "minor elements"
+          },
+          {
+            "measure_class": "sedimentological",
+            "measure_type": "environmental"
+          }
+        ],
+        "notes": "",
+        "color": "#999999",
+        "text_color": "#000000",
+        "t_int_id": 135,
+        "t_int_name": "Leonardian",
+        "t_int_age": 274.4,
+        "t_prop": 0.25,
+        "units_above": [
+          15035
+        ],
+        "b_int_id": 135,
+        "b_int_name": "Leonardian",
+        "b_int_age": 282,
+        "b_prop": 0,
+        "units_below": [
+          15037
+        ],
+        "strat_name_long": "Hermit Shale",
+        "refs": [
+          1
+        ],
+        "clat": 36.03,
+        "clng": -112.18,
+        "t_plat": 8.34,
+        "t_plng": -37.115,
+        "b_plat": 7.171,
+        "b_plng": -37.711
+      },
+      {
+        "unit_id": 15037,
+        "section_id": 4000,
+        "col_id": 491,
+        "project_id": 1,
+        "col_area": 56023.535,
+        "unit_name": "Supai Fm",
+        "strat_name_id": 2030,
+        "Mbr": "",
+        "Fm": "Supai",
+        "Gp": "",
+        "SGp": "",
+        "t_age": 282,
+        "b_age": 313.75,
+        "max_thick": 250,
+        "min_thick": 0,
+        "outcrop": "both",
+        "pbdb_collections": 36,
+        "pbdb_occurrences": 269,
+        "lith": [
+          {
+            "lith_id": 10,
+            "name": "sandstone",
+            "type": "siliciclastic",
+            "class": "sedimentary",
+            "prop": 0.8333,
+            "atts": []
+          },
+          {
+            "lith_id": 8,
+            "name": "shale",
+            "type": "siliciclastic",
+            "class": "sedimentary",
+            "prop": 0.1667,
+            "atts": []
+          }
+        ],
+        "environ": [
+          {
+            "environ_id": 83,
+            "name": "alluvial fan",
+            "type": "landscape",
+            "class": "non-marine"
+          }
+        ],
+        "econ": [],
+        "measure": [
+          {
+            "measure_class": "geochemical",
+            "measure_type": "geochronological"
+          },
+          {
+            "measure_class": "geochemical",
+            "measure_type": "major elements"
+          },
+          {
+            "measure_class": "geochemical",
+            "measure_type": "minor elements"
+          },
+          {
+            "measure_class": "sedimentological",
+            "measure_type": "environmental"
+          }
+        ],
+        "notes": "",
+        "color": "#FCF768",
+        "text_color": "#000000",
+        "t_int_id": 136,
+        "t_int_name": "Wolfcampian",
+        "t_int_age": 282,
+        "t_prop": 1,
+        "units_above": [
+          15036
+        ],
+        "b_int_id": 140,
+        "b_int_name": "Atokan",
+        "b_int_age": 319,
+        "b_prop": 0.75,
+        "units_below": [
+          0
+        ],
+        "strat_name_long": "Supai Formation",
+        "refs": [
+          1
+        ],
+        "clat": 36.03,
+        "clng": -112.18,
+        "t_plat": 7.171,
+        "t_plng": -37.711,
+        "b_plat": 1.057,
+        "b_plng": -42.092
+      },
+      {
+        "unit_id": 15032,
+        "section_id": 3999,
+        "col_id": 491,
+        "project_id": 1,
+        "col_area": 56023.535,
+        "unit_name": "Redwall Limestone",
+        "strat_name_id": 3779,
+        "Mbr": "",
+        "Fm": "Redwall Limestone",
+        "Gp": "",
+        "SGp": "",
+        "t_age": 337.125,
+        "b_age": 353.34,
+        "max_thick": 250,
+        "min_thick": 125,
+        "outcrop": "both",
+        "pbdb_collections": 1,
+        "pbdb_occurrences": 6,
+        "lith": [
+          {
+            "lith_id": 30,
+            "name": "limestone",
+            "type": "carbonate",
+            "class": "sedimentary",
+            "prop": 1,
+            "atts": []
+          }
+        ],
+        "environ": [
+          {
+            "environ_id": 93,
+            "name": "inferred marine",
+            "type": "",
+            "class": "marine"
+          }
+        ],
+        "econ": [],
+        "measure": [
+          {
+            "measure_class": "geochemical",
+            "measure_type": "major elements"
+          },
+          {
+            "measure_class": "geochemical",
+            "measure_type": "minor elements"
+          }
+        ],
+        "notes": "",
+        "color": "#4D52E7",
+        "text_color": "#E0E0E0",
+        "t_int_id": 143,
+        "t_int_name": "Meramecian",
+        "t_int_age": 335,
+        "t_prop": 0.75,
+        "units_above": [
+          0
+        ],
+        "b_int_id": 145,
+        "b_int_name": "Kinderhookian",
+        "b_int_age": 358.86,
+        "b_prop": 0.75,
+        "units_below": [
+          0
+        ],
+        "strat_name_long": "Redwall Limestone",
+        "refs": [
+          1
+        ],
+        "clat": 36.03,
+        "clng": -112.18,
+        "t_plat": -11.186,
+        "t_plng": -57.547,
+        "b_plat": -14.964,
+        "b_plng": -64.339
+      },
+      {
+        "unit_id": 15031,
+        "section_id": 3998,
+        "col_id": 491,
+        "project_id": 1,
+        "col_area": 56023.535,
+        "unit_name": "Temple Butte Limestone",
+        "strat_name_id": 3837,
+        "Mbr": "",
+        "Fm": "Temple Butte Limestone",
+        "Gp": "",
+        "SGp": "",
+        "t_age": 358.86,
+        "b_age": 379.8275,
+        "max_thick": 30,
+        "min_thick": 0,
+        "outcrop": "surface",
+        "pbdb_collections": 0,
+        "pbdb_occurrences": 0,
+        "lith": [
+          {
+            "lith_id": 30,
+            "name": "limestone",
+            "type": "carbonate",
+            "class": "sedimentary",
+            "prop": 0.8333,
+            "atts": []
+          },
+          {
+            "lith_id": 10,
+            "name": "sandstone",
+            "type": "siliciclastic",
+            "class": "sedimentary",
+            "prop": 0.1667,
+            "atts": []
+          }
+        ],
+        "environ": [
+          {
+            "environ_id": 93,
+            "name": "inferred marine",
+            "type": "",
+            "class": "marine"
+          }
+        ],
+        "econ": [],
+        "measure": [
+          {
+            "measure_class": "geochemical",
+            "measure_type": "geochronological"
+          },
+          {
+            "measure_class": "geochemical",
+            "measure_type": "major elements"
+          }
+        ],
+        "notes": "",
+        "color": "#4D52E7",
+        "text_color": "#E0E0E0",
+        "t_int_id": 146,
+        "t_int_name": "Conewangan",
+        "t_int_age": 358.86,
+        "t_prop": 1,
+        "units_above": [
+          0
+        ],
+        "b_int_id": 151,
+        "b_int_name": "Fingerlakesian",
+        "b_int_age": 382.31,
+        "b_prop": 0.75,
+        "units_below": [
+          0
+        ],
+        "strat_name_long": "Temple Butte Limestone",
+        "refs": [
+          1
+        ],
+        "clat": 36.03,
+        "clng": -112.18,
+        "t_plat": -16.639,
+        "t_plng": -65.962,
+        "b_plat": -21.023,
+        "b_plng": -72.589
+      },
+      {
+        "unit_id": 15027,
+        "section_id": 3997,
+        "col_id": 491,
+        "project_id": 1,
+        "col_area": 56023.535,
+        "unit_name": "Muav Limestone",
+        "strat_name_id": 3722,
+        "Mbr": "",
+        "Fm": "Muav Limestone",
+        "Gp": "Tonto",
+        "SGp": "",
+        "t_age": 498.75,
+        "b_age": 498.925,
+        "max_thick": 125,
+        "min_thick": 90,
+        "outcrop": "",
+        "pbdb_collections": 14,
+        "pbdb_occurrences": 32,
+        "lith": [
+          {
+            "lith_id": 30,
+            "name": "limestone",
+            "type": "carbonate",
+            "class": "sedimentary",
+            "prop": 0.8333,
+            "atts": []
+          },
+          {
+            "lith_id": 10,
+            "name": "sandstone",
+            "type": "siliciclastic",
+            "class": "sedimentary",
+            "prop": 0.1667,
+            "atts": []
+          }
+        ],
+        "environ": [
+          {
+            "environ_id": 93,
+            "name": "inferred marine",
+            "type": "",
+            "class": "marine"
+          }
+        ],
+        "econ": [],
+        "measure": [
+          {
+            "measure_class": "geochemical",
+            "measure_type": "major elements"
+          },
+          {
+            "measure_class": "geochemical",
+            "measure_type": "minor elements"
+          }
+        ],
+        "notes": "age of this Sauk II sequence updated from Karlstrom et al. 2018 DZ ages",
+        "color": "#4D52E7",
+        "text_color": "#E0E0E0",
+        "t_int_id": 250,
+        "t_int_name": "Guzhangian",
+        "t_int_age": 497,
+        "t_prop": 0.5,
+        "units_above": [
+          0
+        ],
+        "b_int_id": 250,
+        "b_int_name": "Guzhangian",
+        "b_int_age": 500.5,
+        "b_prop": 0.45,
+        "units_below": [
+          15028
+        ],
+        "strat_name_long": "Muav Limestone",
+        "refs": [
+          1
+        ],
+        "clat": 36.03,
+        "clng": -112.18,
+        "t_plat": 29.017,
+        "t_plng": -123.618,
+        "b_plat": 29.507,
+        "b_plng": -126.541
+      },
+      {
+        "unit_id": 15028,
+        "section_id": 3997,
+        "col_id": 491,
+        "project_id": 1,
+        "col_area": 56023.535,
+        "unit_name": "Bright Angel Shale",
+        "strat_name_id": 4052,
+        "Mbr": "",
+        "Fm": "Bright Angel Shale",
+        "Gp": "Tonto",
+        "SGp": "",
+        "t_age": 498.925,
+        "b_age": 505.5,
+        "max_thick": 125,
+        "min_thick": 90,
+        "outcrop": "",
+        "pbdb_collections": 0,
+        "pbdb_occurrences": 0,
+        "lith": [
+          {
+            "lith_id": 10,
+            "name": "sandstone",
+            "type": "siliciclastic",
+            "class": "sedimentary",
+            "prop": 0.1429,
+            "atts": [
+              "glauconitic"
+            ]
+          },
+          {
+            "lith_id": 31,
+            "name": "dolomite",
+            "type": "carbonate",
+            "class": "sedimentary",
+            "prop": 0.1429,
+            "atts": []
+          },
+          {
+            "lith_id": 8,
+            "name": "shale",
+            "type": "siliciclastic",
+            "class": "sedimentary",
+            "prop": 0.7143,
+            "atts": []
+          }
+        ],
+        "environ": [
+          {
+            "environ_id": 38,
+            "name": "marine",
+            "type": "",
+            "class": "marine"
+          }
+        ],
+        "econ": [],
+        "measure": [
+          {
+            "measure_class": "geochemical",
+            "measure_type": "geochronological"
+          },
+          {
+            "measure_class": "geochemical",
+            "measure_type": "major elements"
+          },
+          {
+            "measure_class": "geochemical",
+            "measure_type": "minor elements"
+          },
+          {
+            "measure_class": "sedimentological",
+            "measure_type": "environmental"
+          }
+        ],
+        "notes": "",
+        "color": "#999999",
+        "text_color": "#000000",
+        "t_int_id": 250,
+        "t_int_name": "Guzhangian",
+        "t_int_age": 497,
+        "t_prop": 0.45,
+        "units_above": [
+          15027
+        ],
+        "b_int_id": 252,
+        "b_int_name": "Wuliuan",
+        "b_int_age": 506.5,
+        "b_prop": 0.5,
+        "units_below": [
+          15029
+        ],
+        "strat_name_long": "Bright Angel Shale",
+        "refs": [
+          1
+        ],
+        "clat": 36.03,
+        "clng": -112.18,
+        "t_plat": 29.507,
+        "t_plng": -126.541,
+        "b_plat": 29.381,
+        "b_plng": -130.601
+      },
+      {
+        "unit_id": 15029,
+        "section_id": 3997,
+        "col_id": 491,
+        "project_id": 1,
+        "col_area": 56023.535,
+        "unit_name": "Tapeats Sandstone",
+        "strat_name_id": 3431,
+        "Mbr": "",
+        "Fm": "Tapeats Sandstone",
+        "Gp": "Tonto",
+        "SGp": "",
+        "t_age": 505.5,
+        "b_age": 506.4,
+        "max_thick": 90,
+        "min_thick": 0,
+        "outcrop": "",
+        "pbdb_collections": 0,
+        "pbdb_occurrences": 0,
+        "lith": [
+          {
+            "lith_id": 14,
+            "name": "conglomerate",
+            "type": "siliciclastic",
+            "class": "sedimentary",
+            "prop": 0.1667,
+            "atts": []
+          },
+          {
+            "lith_id": 10,
+            "name": "sandstone",
+            "type": "siliciclastic",
+            "class": "sedimentary",
+            "prop": 0.8333,
+            "atts": []
+          }
+        ],
+        "environ": [
+          {
+            "environ_id": 38,
+            "name": "marine",
+            "type": "",
+            "class": "marine"
+          }
+        ],
+        "econ": [],
+        "measure": [
+          {
+            "measure_class": "geochemical",
+            "measure_type": "geochronological"
+          },
+          {
+            "measure_class": "geochemical",
+            "measure_type": "major elements"
+          },
+          {
+            "measure_class": "geochemical",
+            "measure_type": "minor elements"
+          },
+          {
+            "measure_class": "sedimentological",
+            "measure_type": "environmental"
+          }
+        ],
+        "notes": "",
+        "color": "#FCF768",
+        "text_color": "#000000",
+        "t_int_id": 252,
+        "t_int_name": "Wuliuan",
+        "t_int_age": 504.5,
+        "t_prop": 0.5,
+        "units_above": [
+          15028
+        ],
+        "b_int_id": 252,
+        "b_int_name": "Wuliuan",
+        "b_int_age": 506.5,
+        "b_prop": 0.05,
+        "units_below": [
+          0
+        ],
+        "strat_name_long": "Tapeats Sandstone",
+        "refs": [
+          1
+        ],
+        "clat": 36.03,
+        "clng": -112.18,
+        "t_plat": 29.381,
+        "t_plng": -130.601,
+        "b_plat": 28.107,
+        "b_plng": -138.974
+      },
+      {
+        "unit_id": 15026,
+        "section_id": 9432,
+        "col_id": 491,
+        "project_id": 1,
+        "col_area": 56023.535,
+        "unit_name": "Sixtymile Fm",
+        "strat_name_id": 9991,
+        "Mbr": "",
+        "Fm": "Sixtymile",
+        "Gp": "",
+        "SGp": "Grand Canyon",
+        "t_age": 506.48,
+        "b_age": 538.8,
+        "max_thick": 65,
+        "min_thick": 0,
+        "outcrop": "",
+        "pbdb_collections": 0,
+        "pbdb_occurrences": 0,
+        "lith": [
+          {
+            "lith_id": 10,
+            "name": "sandstone",
+            "type": "siliciclastic",
+            "class": "sedimentary",
+            "prop": 0.4167,
+            "atts": []
+          },
+          {
+            "lith_id": 9,
+            "name": "siltstone",
+            "type": "siliciclastic",
+            "class": "sedimentary",
+            "prop": 0.4167,
+            "atts": []
+          },
+          {
+            "lith_id": 15,
+            "name": "breccia",
+            "type": "siliciclastic",
+            "class": "sedimentary",
+            "prop": 0.0833,
+            "atts": []
+          },
+          {
+            "lith_id": 14,
+            "name": "conglomerate",
+            "type": "siliciclastic",
+            "class": "sedimentary",
+            "prop": 0.0833,
+            "atts": []
+          }
+        ],
+        "environ": [
+          {
+            "environ_id": 68,
+            "name": "lacustrine indet.",
+            "type": "lacustrine",
+            "class": "non-marine"
+          },
+          {
+            "environ_id": 83,
+            "name": "alluvial fan",
+            "type": "landscape",
+            "class": "non-marine"
+          }
+        ],
+        "econ": [],
+        "measure": [
+          {
+            "measure_class": "geochemical",
+            "measure_type": "geochronological"
+          },
+          {
+            "measure_class": "geochemical",
+            "measure_type": "major elements"
+          }
+        ],
+        "notes": "age of this unit update from Karlstrom et al. DZ ages",
+        "color": "#A57B54",
+        "text_color": "#000000",
+        "t_int_id": 252,
+        "t_int_name": "Wuliuan",
+        "t_int_age": 504.5,
+        "t_prop": 0.01,
+        "units_above": [
+          0
+        ],
+        "b_int_id": 256,
+        "b_int_name": "Fortunian",
+        "b_int_age": 538.8,
+        "b_prop": 0,
+        "units_below": [
+          0
+        ],
+        "strat_name_long": "Sixtymile Formation",
+        "refs": [
+          1
+        ],
+        "clat": 36.03,
+        "clng": -112.18,
+        "t_plat": 0,
+        "t_plng": 0,
+        "b_plat": 0,
+        "b_plng": 0
+      },
+      {
+        "unit_id": 36850,
+        "section_id": 9433,
+        "col_id": 491,
+        "project_id": 1,
+        "col_area": 56023.535,
+        "unit_name": "Walcott Member",
+        "strat_name_id": 74271,
+        "Mbr": "Walcott",
+        "Fm": "Kwagunt",
+        "Gp": "Chuar",
+        "SGp": "Grand Canyon",
+        "t_age": 725.6,
+        "b_age": 731.2,
+        "max_thick": 250,
+        "min_thick": 250,
+        "outcrop": "",
+        "pbdb_collections": 0,
+        "pbdb_occurrences": 0,
+        "lith": [
+          {
+            "lith_id": 7,
+            "name": "mudstone",
+            "type": "siliciclastic",
+            "class": "sedimentary",
+            "prop": 0.5,
+            "atts": []
+          },
+          {
+            "lith_id": 31,
+            "name": "dolomite",
+            "type": "carbonate",
+            "class": "sedimentary",
+            "prop": 0.5,
+            "atts": []
+          }
+        ],
+        "environ": [
+          {
+            "environ_id": 93,
+            "name": "inferred marine",
+            "type": "",
+            "class": "marine"
+          }
+        ],
+        "econ": [],
+        "measure": [],
+        "notes": "",
+        "color": "#999999",
+        "text_color": "#000000",
+        "t_int_id": 265,
+        "t_int_name": "Tonian",
+        "t_int_age": 720,
+        "t_prop": 0.98,
+        "units_above": [
+          0
+        ],
+        "b_int_id": 265,
+        "b_int_name": "Tonian",
+        "b_int_age": 1000,
+        "b_prop": 0.96,
+        "units_below": [
+          36851
+        ],
+        "strat_name_long": "Walcott Member",
+        "refs": [
+          1
+        ],
+        "clat": 36.03,
+        "clng": -112.18,
+        "t_plat": 0,
+        "t_plng": 0,
+        "b_plat": 0,
+        "b_plng": 0
+      },
+      {
+        "unit_id": 36851,
+        "section_id": 9433,
+        "col_id": 491,
+        "project_id": 1,
+        "col_area": 56023.535,
+        "unit_name": "Awutabi Member",
+        "strat_name_id": 66709,
+        "Mbr": "Awatubi",
+        "Fm": "Kwagunt",
+        "Gp": "Chuar",
+        "SGp": "Grand Canyon",
+        "t_age": 731.2,
+        "b_age": 736.8,
+        "max_thick": 344,
+        "min_thick": 200,
+        "outcrop": "",
+        "pbdb_collections": 0,
+        "pbdb_occurrences": 0,
+        "lith": [
+          {
+            "lith_id": 7,
+            "name": "mudstone",
+            "type": "siliciclastic",
+            "class": "sedimentary",
+            "prop": 0.4545,
+            "atts": []
+          },
+          {
+            "lith_id": 10,
+            "name": "sandstone",
+            "type": "siliciclastic",
+            "class": "sedimentary",
+            "prop": 0.4545,
+            "atts": []
+          },
+          {
+            "lith_id": 31,
+            "name": "dolomite",
+            "type": "carbonate",
+            "class": "sedimentary",
+            "prop": 0.0909,
+            "atts": []
+          }
+        ],
+        "environ": [
+          {
+            "environ_id": 93,
+            "name": "inferred marine",
+            "type": "",
+            "class": "marine"
+          }
+        ],
+        "econ": [],
+        "measure": [],
+        "notes": "",
+        "color": "#999999",
+        "text_color": "#000000",
+        "t_int_id": 265,
+        "t_int_name": "Tonian",
+        "t_int_age": 720,
+        "t_prop": 0.96,
+        "units_above": [
+          36850
+        ],
+        "b_int_id": 265,
+        "b_int_name": "Tonian",
+        "b_int_age": 1000,
+        "b_prop": 0.94,
+        "units_below": [
+          36852
+        ],
+        "strat_name_long": "Awatubi Member",
+        "refs": [
+          1
+        ],
+        "clat": 36.03,
+        "clng": -112.18,
+        "t_plat": 0,
+        "t_plng": 0,
+        "b_plat": 0,
+        "b_plng": 0
+      },
+      {
+        "unit_id": 36852,
+        "section_id": 9433,
+        "col_id": 491,
+        "project_id": 1,
+        "col_area": 56023.535,
+        "unit_name": "Carbon Butte Member",
+        "strat_name_id": 9997,
+        "Mbr": "Carbon Butte",
+        "Fm": "Kwagunt",
+        "Gp": "Chuar",
+        "SGp": "Grand Canyon",
+        "t_age": 736.8,
+        "b_age": 742.4,
+        "max_thick": 70,
+        "min_thick": 45,
+        "outcrop": "",
+        "pbdb_collections": 0,
+        "pbdb_occurrences": 0,
+        "lith": [
+          {
+            "lith_id": 7,
+            "name": "mudstone",
+            "type": "siliciclastic",
+            "class": "sedimentary",
+            "prop": 0.5,
+            "atts": []
+          },
+          {
+            "lith_id": 10,
+            "name": "sandstone",
+            "type": "siliciclastic",
+            "class": "sedimentary",
+            "prop": 0.5,
+            "atts": [
+              "red",
+              "quartz"
+            ]
+          }
+        ],
+        "environ": [
+          {
+            "environ_id": 93,
+            "name": "inferred marine",
+            "type": "",
+            "class": "marine"
+          }
+        ],
+        "econ": [],
+        "measure": [
+          {
+            "measure_class": "geochemical",
+            "measure_type": "geochronological"
+          }
+        ],
+        "notes": "S.S. Desc: https://pubs.geoscienceworld.org/gsa/gsabulletin/article-abstract/84/4/1243/201350",
+        "color": "#999999",
+        "text_color": "#000000",
+        "t_int_id": 265,
+        "t_int_name": "Tonian",
+        "t_int_age": 720,
+        "t_prop": 0.94,
+        "units_above": [
+          36851
+        ],
+        "b_int_id": 265,
+        "b_int_name": "Tonian",
+        "b_int_age": 1000,
+        "b_prop": 0.92,
+        "units_below": [
+          36853
+        ],
+        "strat_name_long": "Carbon Butte Member",
+        "refs": [
+          1
+        ],
+        "clat": 36.03,
+        "clng": -112.18,
+        "t_plat": 0,
+        "t_plng": 0,
+        "b_plat": 0,
+        "b_plng": 0
+      },
+      {
+        "unit_id": 36853,
+        "section_id": 9433,
+        "col_id": 491,
+        "project_id": 1,
+        "col_area": 56023.535,
+        "unit_name": "Duppa Member",
+        "strat_name_id": 9998,
+        "Mbr": "Duppa",
+        "Fm": "Galeros",
+        "Gp": "Chuar",
+        "SGp": "Grand Canyon",
+        "t_age": 742.4,
+        "b_age": 748,
+        "max_thick": 180,
+        "min_thick": 30,
+        "outcrop": "",
+        "pbdb_collections": 0,
+        "pbdb_occurrences": 0,
+        "lith": [
+          {
+            "lith_id": 7,
+            "name": "mudstone",
+            "type": "siliciclastic",
+            "class": "sedimentary",
+            "prop": 0.4545,
+            "atts": []
+          },
+          {
+            "lith_id": 31,
+            "name": "dolomite",
+            "type": "carbonate",
+            "class": "sedimentary",
+            "prop": 0.0909,
+            "atts": []
+          },
+          {
+            "lith_id": 10,
+            "name": "sandstone",
+            "type": "siliciclastic",
+            "class": "sedimentary",
+            "prop": 0.4545,
+            "atts": []
+          }
+        ],
+        "environ": [
+          {
+            "environ_id": 93,
+            "name": "inferred marine",
+            "type": "",
+            "class": "marine"
+          }
+        ],
+        "econ": [],
+        "measure": [],
+        "notes": "",
+        "color": "#999999",
+        "text_color": "#000000",
+        "t_int_id": 265,
+        "t_int_name": "Tonian",
+        "t_int_age": 720,
+        "t_prop": 0.92,
+        "units_above": [
+          36852
+        ],
+        "b_int_id": 265,
+        "b_int_name": "Tonian",
+        "b_int_age": 1000,
+        "b_prop": 0.9,
+        "units_below": [
+          36854
+        ],
+        "strat_name_long": "Duppa Member",
+        "refs": [
+          1
+        ],
+        "clat": 36.03,
+        "clng": -112.18,
+        "t_plat": 0,
+        "t_plng": 0,
+        "b_plat": 0,
+        "b_plng": 0
+      },
+      {
+        "unit_id": 36854,
+        "section_id": 9433,
+        "col_id": 491,
+        "project_id": 1,
+        "col_area": 56023.535,
+        "unit_name": "Carbon Canyon Member",
+        "strat_name_id": 10000,
+        "Mbr": "Carbon Canyon",
+        "Fm": "Galeros",
+        "Gp": "Chuar",
+        "SGp": "Grand Canyon",
+        "t_age": 748,
+        "b_age": 753.6,
+        "max_thick": 350,
+        "min_thick": 350,
+        "outcrop": "",
+        "pbdb_collections": 0,
+        "pbdb_occurrences": 0,
+        "lith": [
+          {
+            "lith_id": 7,
+            "name": "mudstone",
+            "type": "siliciclastic",
+            "class": "sedimentary",
+            "prop": 0.4545,
+            "atts": []
+          },
+          {
+            "lith_id": 31,
+            "name": "dolomite",
+            "type": "carbonate",
+            "class": "sedimentary",
+            "prop": 0.0909,
+            "atts": []
+          },
+          {
+            "lith_id": 10,
+            "name": "sandstone",
+            "type": "siliciclastic",
+            "class": "sedimentary",
+            "prop": 0.4545,
+            "atts": [
+              "argillaceous",
+              "green"
+            ]
+          }
+        ],
+        "environ": [
+          {
+            "environ_id": 93,
+            "name": "inferred marine",
+            "type": "",
+            "class": "marine"
+          }
+        ],
+        "econ": [],
+        "measure": [
+          {
+            "measure_class": "geochemical",
+            "measure_type": "geochronological"
+          }
+        ],
+        "notes": "S.S. Desc: https://pubs.geoscienceworld.org/gsa/gsabulletin/article-abstract/84/4/1243/201350",
+        "color": "#A57B54",
+        "text_color": "#000000",
+        "t_int_id": 265,
+        "t_int_name": "Tonian",
+        "t_int_age": 720,
+        "t_prop": 0.9,
+        "units_above": [
+          36853
+        ],
+        "b_int_id": 265,
+        "b_int_name": "Tonian",
+        "b_int_age": 1000,
+        "b_prop": 0.88,
+        "units_below": [
+          36855
+        ],
+        "strat_name_long": "Carbon Canyon Member",
+        "refs": [
+          1
+        ],
+        "clat": 36.03,
+        "clng": -112.18,
+        "t_plat": 0,
+        "t_plng": 0,
+        "b_plat": 0,
+        "b_plng": 0
+      },
+      {
+        "unit_id": 36855,
+        "section_id": 9433,
+        "col_id": 491,
+        "project_id": 1,
+        "col_area": 56023.535,
+        "unit_name": "Jupiter Member",
+        "strat_name_id": 10001,
+        "Mbr": "Jupiter",
+        "Fm": "Galeros",
+        "Gp": "Chuar",
+        "SGp": "Grand Canyon",
+        "t_age": 753.6,
+        "b_age": 759.2,
+        "max_thick": 400,
+        "min_thick": 400,
+        "outcrop": "",
+        "pbdb_collections": 0,
+        "pbdb_occurrences": 0,
+        "lith": [
+          {
+            "lith_id": 7,
+            "name": "mudstone",
+            "type": "siliciclastic",
+            "class": "sedimentary",
+            "prop": 0.5,
+            "atts": []
+          },
+          {
+            "lith_id": 10,
+            "name": "sandstone",
+            "type": "siliciclastic",
+            "class": "sedimentary",
+            "prop": 0.5,
+            "atts": []
+          }
+        ],
+        "environ": [
+          {
+            "environ_id": 93,
+            "name": "inferred marine",
+            "type": "",
+            "class": "marine"
+          }
+        ],
+        "econ": [],
+        "measure": [],
+        "notes": "",
+        "color": "#999999",
+        "text_color": "#000000",
+        "t_int_id": 265,
+        "t_int_name": "Tonian",
+        "t_int_age": 720,
+        "t_prop": 0.88,
+        "units_above": [
+          36854
+        ],
+        "b_int_id": 265,
+        "b_int_name": "Tonian",
+        "b_int_age": 1000,
+        "b_prop": 0.86,
+        "units_below": [
+          36856
+        ],
+        "strat_name_long": "Jupiter Member",
+        "refs": [
+          1
+        ],
+        "clat": 36.03,
+        "clng": -112.18,
+        "t_plat": 0,
+        "t_plng": 0,
+        "b_plat": 0,
+        "b_plng": 0
+      },
+      {
+        "unit_id": 36856,
+        "section_id": 9433,
+        "col_id": 491,
+        "project_id": 1,
+        "col_area": 56023.535,
+        "unit_name": "Tanner Member",
+        "strat_name_id": 10002,
+        "Mbr": "Tanner",
+        "Fm": "Galeros",
+        "Gp": "Chuar",
+        "SGp": "Grand Canyon",
+        "t_age": 759.2,
+        "b_age": 764.8,
+        "max_thick": 185,
+        "min_thick": 185,
+        "outcrop": "",
+        "pbdb_collections": 0,
+        "pbdb_occurrences": 0,
+        "lith": [
+          {
+            "lith_id": 31,
+            "name": "dolomite",
+            "type": "carbonate",
+            "class": "sedimentary",
+            "prop": 0.0909,
+            "atts": []
+          },
+          {
+            "lith_id": 10,
+            "name": "sandstone",
+            "type": "siliciclastic",
+            "class": "sedimentary",
+            "prop": 0.4545,
+            "atts": []
+          },
+          {
+            "lith_id": 7,
+            "name": "mudstone",
+            "type": "siliciclastic",
+            "class": "sedimentary",
+            "prop": 0.4545,
+            "atts": []
+          }
+        ],
+        "environ": [
+          {
+            "environ_id": 93,
+            "name": "inferred marine",
+            "type": "",
+            "class": "marine"
+          }
+        ],
+        "econ": [],
+        "measure": [],
+        "notes": "base approximately 770 Myr",
+        "color": "#999999",
+        "text_color": "#000000",
+        "t_int_id": 265,
+        "t_int_name": "Tonian",
+        "t_int_age": 720,
+        "t_prop": 0.86,
+        "units_above": [
+          36855
+        ],
+        "b_int_id": 265,
+        "b_int_name": "Tonian",
+        "b_int_age": 1000,
+        "b_prop": 0.84,
+        "units_below": [
+          0
+        ],
+        "strat_name_long": "Tanner Member",
+        "refs": [
+          1
+        ],
+        "clat": 36.03,
+        "clng": -112.18,
+        "t_plat": 0,
+        "t_plng": 0,
+        "b_plat": 0,
+        "b_plng": 0
+      },
+      {
+        "unit_id": 36857,
+        "section_id": 9434,
+        "col_id": 491,
+        "project_id": 1,
+        "col_area": 56023.535,
+        "unit_name": "Nankoweap Fm",
+        "strat_name_id": 10003,
+        "Mbr": "",
+        "Fm": "Nankoweap",
+        "Gp": "",
+        "SGp": "Grand Canyon",
+        "t_age": 767.6,
+        "b_age": 770.4,
+        "max_thick": 100,
+        "min_thick": 0,
+        "outcrop": "",
+        "pbdb_collections": 0,
+        "pbdb_occurrences": 0,
+        "lith": [
+          {
+            "lith_id": 7,
+            "name": "mudstone",
+            "type": "siliciclastic",
+            "class": "sedimentary",
+            "prop": 0.5,
+            "atts": [
+              "red"
+            ]
+          },
+          {
+            "lith_id": 10,
+            "name": "sandstone",
+            "type": "siliciclastic",
+            "class": "sedimentary",
+            "prop": 0.5,
+            "atts": [
+              "tan",
+              "reddish brown"
+            ]
+          }
+        ],
+        "environ": [
+          {
+            "environ_id": 38,
+            "name": "marine",
+            "type": "",
+            "class": "marine"
+          }
+        ],
+        "econ": [],
+        "measure": [
+          {
+            "measure_class": "geochemical",
+            "measure_type": "geochronological"
+          },
+          {
+            "measure_class": "geochemical",
+            "measure_type": "major elements"
+          },
+          {
+            "measure_class": "sedimentological",
+            "measure_type": "environmental"
+          }
+        ],
+        "notes": "",
+        "color": "#888888",
+        "text_color": "#000000",
+        "t_int_id": 265,
+        "t_int_name": "Tonian",
+        "t_int_age": 720,
+        "t_prop": 0.83,
+        "units_above": [
+          0
+        ],
+        "b_int_id": 265,
+        "b_int_name": "Tonian",
+        "b_int_age": 1000,
+        "b_prop": 0.82,
+        "units_below": [
+          0
+        ],
+        "strat_name_long": "Nankoweap Formation",
+        "refs": [
+          1
+        ],
+        "clat": 36.03,
+        "clng": -112.18,
+        "t_plat": 0,
+        "t_plng": 0,
+        "b_plat": 0,
+        "b_plng": 0
+      },
+      {
+        "unit_id": 36858,
+        "section_id": 3996,
+        "col_id": 491,
+        "project_id": 1,
+        "col_area": 56023.535,
+        "unit_name": "Cardenas lavas",
+        "strat_name_id": 10004,
+        "Mbr": "",
+        "Fm": "Cardenas Lavas",
+        "Gp": "Unkar",
+        "SGp": "Grand Canyon",
+        "t_age": 1100,
+        "b_age": 1108,
+        "max_thick": 300,
+        "min_thick": 240,
+        "outcrop": "",
+        "pbdb_collections": 0,
+        "pbdb_occurrences": 0,
+        "lith": [
+          {
+            "lith_id": 70,
+            "name": "basalt",
+            "type": "volcanic",
+            "class": "igneous",
+            "prop": 1,
+            "atts": []
+          }
+        ],
+        "environ": [],
+        "econ": [],
+        "measure": [
+          {
+            "measure_class": "geochemical",
+            "measure_type": "geochronological"
+          },
+          {
+            "measure_class": "geochemical",
+            "measure_type": "major elements"
+          }
+        ],
+        "notes": "",
+        "color": "#438A47",
+        "text_color": "#000000",
+        "t_int_id": 266,
+        "t_int_name": "Stenian",
+        "t_int_age": 1000,
+        "t_prop": 0.5,
+        "units_above": [
+          0
+        ],
+        "b_int_id": 266,
+        "b_int_name": "Stenian",
+        "b_int_age": 1200,
+        "b_prop": 0.46,
+        "units_below": [
+          36859
+        ],
+        "strat_name_long": "Cardenas Lavas Formation",
+        "refs": [
+          1
+        ],
+        "clat": 36.03,
+        "clng": -112.18,
+        "t_plat": 0,
+        "t_plng": 0,
+        "b_plat": 0,
+        "b_plng": 0
+      },
+      {
+        "unit_id": 36859,
+        "section_id": 3996,
+        "col_id": 491,
+        "project_id": 1,
+        "col_area": 56023.535,
+        "unit_name": "Dox Sandstone",
+        "strat_name_id": 10006,
+        "Mbr": "",
+        "Fm": "Dox",
+        "Gp": "Unkar",
+        "SGp": "Grand Canyon",
+        "t_age": 1108,
+        "b_age": 1140,
+        "max_thick": 410,
+        "min_thick": 350,
+        "outcrop": "",
+        "pbdb_collections": 0,
+        "pbdb_occurrences": 0,
+        "lith": [
+          {
+            "lith_id": 7,
+            "name": "mudstone",
+            "type": "siliciclastic",
+            "class": "sedimentary",
+            "prop": 0.1429,
+            "atts": [
+              "red"
+            ]
+          },
+          {
+            "lith_id": 10,
+            "name": "sandstone",
+            "type": "siliciclastic",
+            "class": "sedimentary",
+            "prop": 0.7143,
+            "atts": []
+          },
+          {
+            "lith_id": 9,
+            "name": "siltstone",
+            "type": "siliciclastic",
+            "class": "sedimentary",
+            "prop": 0.1429,
+            "atts": [
+              "red"
+            ]
+          }
+        ],
+        "environ": [
+          {
+            "environ_id": 38,
+            "name": "marine",
+            "type": "",
+            "class": "marine"
+          },
+          {
+            "environ_id": 23,
+            "name": "coastal indet.",
+            "type": "siliciclastic",
+            "class": "marine"
+          },
+          {
+            "environ_id": 57,
+            "name": "fluvial-deltaic indet.",
+            "type": "fluvial",
+            "class": "non-marine"
+          }
+        ],
+        "econ": [],
+        "measure": [
+          {
+            "measure_class": "geochemical",
+            "measure_type": "geochronological"
+          },
+          {
+            "measure_class": "geochemical",
+            "measure_type": "major elements"
+          },
+          {
+            "measure_class": "sedimentological",
+            "measure_type": "environmental"
+          }
+        ],
+        "notes": "",
+        "color": "#FCF768",
+        "text_color": "#000000",
+        "t_int_id": 266,
+        "t_int_name": "Stenian",
+        "t_int_age": 1000,
+        "t_prop": 0.46,
+        "units_above": [
+          36858
+        ],
+        "b_int_id": 266,
+        "b_int_name": "Stenian",
+        "b_int_age": 1200,
+        "b_prop": 0.3,
+        "units_below": [
+          36860
+        ],
+        "strat_name_long": "Dox Formation",
+        "refs": [
+          1
+        ],
+        "clat": 36.03,
+        "clng": -112.18,
+        "t_plat": 0,
+        "t_plng": 0,
+        "b_plat": 0,
+        "b_plng": 0
+      },
+      {
+        "unit_id": 36860,
+        "section_id": 3996,
+        "col_id": 491,
+        "project_id": 1,
+        "col_area": 56023.535,
+        "unit_name": "Shinumo Quartzite",
+        "strat_name_id": 10007,
+        "Mbr": "",
+        "Fm": "Shinumo Quartzite",
+        "Gp": "Unkar",
+        "SGp": "Grand Canyon",
+        "t_age": 1140,
+        "b_age": 1180,
+        "max_thick": 410,
+        "min_thick": 351,
+        "outcrop": "",
+        "pbdb_collections": 0,
+        "pbdb_occurrences": 0,
+        "lith": [
+          {
+            "lith_id": 85,
+            "name": "quartzite",
+            "type": "metasedimentary",
+            "class": "metamorphic",
+            "prop": 0.5,
+            "atts": []
+          },
+          {
+            "lith_id": 10,
+            "name": "sandstone",
+            "type": "siliciclastic",
+            "class": "sedimentary",
+            "prop": 0.5,
+            "atts": []
+          }
+        ],
+        "environ": [
+          {
+            "environ_id": 38,
+            "name": "marine",
+            "type": "",
+            "class": "marine"
+          },
+          {
+            "environ_id": 92,
+            "name": "tidal flat",
+            "type": "siliciclastic",
+            "class": "marine"
+          },
+          {
+            "environ_id": 45,
+            "name": "fluvial indet.",
+            "type": "fluvial",
+            "class": "non-marine"
+          }
+        ],
+        "econ": [],
+        "measure": [
+          {
+            "measure_class": "geochemical",
+            "measure_type": "geochronological"
+          },
+          {
+            "measure_class": "geochemical",
+            "measure_type": "major elements"
+          },
+          {
+            "measure_class": "sedimentological",
+            "measure_type": "environmental"
+          }
+        ],
+        "notes": "",
+        "color": "#FCF768",
+        "text_color": "#000000",
+        "t_int_id": 266,
+        "t_int_name": "Stenian",
+        "t_int_age": 1000,
+        "t_prop": 0.3,
+        "units_above": [
+          36859
+        ],
+        "b_int_id": 266,
+        "b_int_name": "Stenian",
+        "b_int_age": 1200,
+        "b_prop": 0.1,
+        "units_below": [
+          36861
+        ],
+        "strat_name_long": "Shinumo Quartzite",
+        "refs": [
+          1
+        ],
+        "clat": 36.03,
+        "clng": -112.18,
+        "t_plat": 0,
+        "t_plng": 0,
+        "b_plat": 0,
+        "b_plng": 0
+      },
+      {
+        "unit_id": 36861,
+        "section_id": 3996,
+        "col_id": 491,
+        "project_id": 1,
+        "col_area": 56023.535,
+        "unit_name": "Hakatai Shale",
+        "strat_name_id": 10008,
+        "Mbr": "",
+        "Fm": "Hakatai Shale",
+        "Gp": "Unkar",
+        "SGp": "Grand Canyon",
+        "t_age": 1180,
+        "b_age": 1244,
+        "max_thick": 300,
+        "min_thick": 135,
+        "outcrop": "",
+        "pbdb_collections": 0,
+        "pbdb_occurrences": 0,
+        "lith": [
+          {
+            "lith_id": 10,
+            "name": "sandstone",
+            "type": "siliciclastic",
+            "class": "sedimentary",
+            "prop": 0.1429,
+            "atts": []
+          },
+          {
+            "lith_id": 8,
+            "name": "shale",
+            "type": "siliciclastic",
+            "class": "sedimentary",
+            "prop": 0.7143,
+            "atts": [
+              "purple",
+              "red"
+            ]
+          },
+          {
+            "lith_id": 7,
+            "name": "mudstone",
+            "type": "siliciclastic",
+            "class": "sedimentary",
+            "prop": 0.1429,
+            "atts": [
+              "red"
+            ]
+          }
+        ],
+        "environ": [
+          {
+            "environ_id": 38,
+            "name": "marine",
+            "type": "",
+            "class": "marine"
+          },
+          {
+            "environ_id": 30,
+            "name": "delta plain",
+            "type": "siliciclastic",
+            "class": "marine"
+          }
+        ],
+        "econ": [],
+        "measure": [
+          {
+            "measure_class": "geochemical",
+            "measure_type": "geochronological"
+          },
+          {
+            "measure_class": "geochemical",
+            "measure_type": "major elements"
+          },
+          {
+            "measure_class": "sedimentological",
+            "measure_type": "environmental"
+          }
+        ],
+        "notes": "",
+        "color": "#999999",
+        "text_color": "#000000",
+        "t_int_id": 266,
+        "t_int_name": "Stenian",
+        "t_int_age": 1000,
+        "t_prop": 0.1,
+        "units_above": [
+          36860
+        ],
+        "b_int_id": 267,
+        "b_int_name": "Ectasian",
+        "b_int_age": 1400,
+        "b_prop": 0.78,
+        "units_below": [
+          36862
+        ],
+        "strat_name_long": "Hakatai Shale",
+        "refs": [
+          1
+        ],
+        "clat": 36.03,
+        "clng": -112.18,
+        "t_plat": 0,
+        "t_plng": 0,
+        "b_plat": 0,
+        "b_plng": 0
+      },
+      {
+        "unit_id": 36862,
+        "section_id": 3996,
+        "col_id": 491,
+        "project_id": 1,
+        "col_area": 56023.535,
+        "unit_name": "Bass Limestone",
+        "strat_name_id": 10009,
+        "Mbr": "",
+        "Fm": "Bass Limestone",
+        "Gp": "Unkar",
+        "SGp": "Grand Canyon",
+        "t_age": 1244,
+        "b_age": 1250,
+        "max_thick": 104,
+        "min_thick": 37,
+        "outcrop": "",
+        "pbdb_collections": 0,
+        "pbdb_occurrences": 0,
+        "lith": [
+          {
+            "lith_id": 31,
+            "name": "dolomite",
+            "type": "carbonate",
+            "class": "sedimentary",
+            "prop": 0.125,
+            "atts": []
+          },
+          {
+            "lith_id": 11,
+            "name": "arkose",
+            "type": "siliciclastic",
+            "class": "sedimentary",
+            "prop": 0.125,
+            "atts": []
+          },
+          {
+            "lith_id": 91,
+            "name": "argillite",
+            "type": "siliciclastic",
+            "class": "sedimentary",
+            "prop": 0.125,
+            "atts": []
+          },
+          {
+            "lith_id": 30,
+            "name": "limestone",
+            "type": "carbonate",
+            "class": "sedimentary",
+            "prop": 0.625,
+            "atts": []
+          }
+        ],
+        "environ": [
+          {
+            "environ_id": 38,
+            "name": "marine",
+            "type": "",
+            "class": "marine"
+          }
+        ],
+        "econ": [],
+        "measure": [
+          {
+            "measure_class": "geochemical",
+            "measure_type": "geochronological"
+          },
+          {
+            "measure_class": "sedimentological",
+            "measure_type": "environmental"
+          }
+        ],
+        "notes": "",
+        "color": "#4D52E7",
+        "text_color": "#E0E0E0",
+        "t_int_id": 267,
+        "t_int_name": "Ectasian",
+        "t_int_age": 1200,
+        "t_prop": 0.78,
+        "units_above": [
+          36861
+        ],
+        "b_int_id": 267,
+        "b_int_name": "Ectasian",
+        "b_int_age": 1400,
+        "b_prop": 0.75,
+        "units_below": [
+          36863
+        ],
+        "strat_name_long": "Bass Limestone",
+        "refs": [
+          1
+        ],
+        "clat": 36.03,
+        "clng": -112.18,
+        "t_plat": 0,
+        "t_plng": 0,
+        "b_plat": 0,
+        "b_plng": 0
+      },
+      {
+        "unit_id": 36863,
+        "section_id": 3996,
+        "col_id": 491,
+        "project_id": 1,
+        "col_area": 56023.535,
+        "unit_name": "Hotauta Conglomerate",
+        "strat_name_id": 10010,
+        "Mbr": "",
+        "Fm": "Hotauta Conglomerate",
+        "Gp": "Unkar",
+        "SGp": "Grand Canyon",
+        "t_age": 1250,
+        "b_age": 1254,
+        "max_thick": 100,
+        "min_thick": 0,
+        "outcrop": "",
+        "pbdb_collections": 0,
+        "pbdb_occurrences": 0,
+        "lith": [
+          {
+            "lith_id": 14,
+            "name": "conglomerate",
+            "type": "siliciclastic",
+            "class": "sedimentary",
+            "prop": 1,
+            "atts": []
+          }
+        ],
+        "environ": [
+          {
+            "environ_id": 93,
+            "name": "inferred marine",
+            "type": "",
+            "class": "marine"
+          }
+        ],
+        "econ": [],
+        "measure": [
+          {
+            "measure_class": "geochemical",
+            "measure_type": "geochronological"
+          }
+        ],
+        "notes": "",
+        "color": "#F58D2C",
+        "text_color": "#000000",
+        "t_int_id": 267,
+        "t_int_name": "Ectasian",
+        "t_int_age": 1200,
+        "t_prop": 0.75,
+        "units_above": [
+          36862
+        ],
+        "b_int_id": 267,
+        "b_int_name": "Ectasian",
+        "b_int_age": 1400,
+        "b_prop": 0.73,
+        "units_below": [
+          0
+        ],
+        "strat_name_long": "Hotauta Conglomerate",
+        "refs": [
+          1
+        ],
+        "clat": 36.03,
+        "clng": -112.18,
+        "t_plat": 0,
+        "t_plng": 0,
+        "b_plat": 0,
+        "b_plng": 0
+      },
+      {
+        "unit_id": 15025,
+        "section_id": 3995,
+        "col_id": 491,
+        "project_id": 1,
+        "col_area": 56023.535,
+        "unit_name": "Vishnu Schist",
+        "strat_name_id": 4308,
+        "Mbr": "",
+        "Fm": "Vishnu Schist",
+        "Gp": "",
+        "SGp": "",
+        "t_age": 1690,
+        "b_age": 1887.5,
+        "max_thick": 7000,
+        "min_thick": 0,
+        "outcrop": "",
+        "pbdb_collections": 0,
+        "pbdb_occurrences": 0,
+        "lith": [
+          {
+            "lith_id": 85,
+            "name": "quartzite",
+            "type": "metasedimentary",
+            "class": "metamorphic",
+            "prop": 0.1667,
+            "atts": []
+          },
+          {
+            "lith_id": 84,
+            "name": "schist",
+            "type": "metamorphic",
+            "class": "metamorphic",
+            "prop": 0.8333,
+            "atts": []
+          }
+        ],
+        "environ": [],
+        "econ": [],
+        "measure": [
+          {
+            "measure_class": "geochemical",
+            "measure_type": "geochronological"
+          }
+        ],
+        "notes": "",
+        "color": "#5A4633",
+        "text_color": "#000000",
+        "t_int_id": 269,
+        "t_int_name": "Statherian",
+        "t_int_age": 1600,
+        "t_prop": 0.55,
+        "units_above": [
+          0
+        ],
+        "b_int_id": 270,
+        "b_int_name": "Orosirian",
+        "b_int_age": 2050,
+        "b_prop": 0.65,
+        "units_below": [
+          0
+        ],
+        "strat_name_long": "Vishnu Schist",
+        "refs": [
+          1
+        ],
+        "clat": 36.03,
+        "clng": -112.18,
+        "t_plat": 0,
+        "t_plng": 0,
+        "b_plat": 0,
+        "b_plng": 0
+      }
+    ],
+    "refs": {
+      "1": "Childs, O.E. Correlation of stratigraphic units of North America; COSUNA. AAPG Bulletin 69:173-180. 1985. "
+    }
+  }
+}

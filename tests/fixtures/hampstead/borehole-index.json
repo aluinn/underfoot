@@ -1,0 +1,908 @@
+{
+    "type":"FeatureCollection",
+    "features":[
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ28NE6",
+                "name":"HAMPSTEAD BREWERY HAMPSTEAD",
+                "grid_ref":"TQ 26760 85790",
+                "easting":526760.0,
+                "northing":185790.0,
+                "precision":"\u00b1 10 METRES",
+                "length":182.88,
+                "year_known":"1878",
+                "sitereport":null,
+                "held_at":"KW",
+                "id":590586.0,
+                "length_scan_cat":"3_Y",
+                "bgs_id":590586.0,
+                "date_updated":"2013-01-07T09:39:48",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/590586",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":590586.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.1729279608667689,
+                    51.55675996108245
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ28NE8",
+                "name":"JUNCTION FROGNALL RISE & HOLLY BUSH HILL",
+                "grid_ref":"TQ 26360 85920",
+                "easting":526360.0,
+                "northing":185920.0,
+                "precision":"\u00b1 10 METRES",
+                "length":51.2,
+                "year_known":null,
+                "sitereport":null,
+                "held_at":"KW",
+                "id":590588.0,
+                "length_scan_cat":"3_Y",
+                "bgs_id":590588.0,
+                "date_updated":"2013-01-22T18:09:30",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/590588",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":590588.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.1786479998512211,
+                    51.558017905053816
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ28NE44",
+                "name":"BOROUGH OF HAMPSTEAD FITZJOHNS AVE NW 3",
+                "grid_ref":"TQ 26520 85500",
+                "easting":526520.0,
+                "northing":185500.0,
+                "precision":"\u00b1 10 METRES",
+                "length":12.19,
+                "year_known":null,
+                "sitereport":null,
+                "held_at":"KW",
+                "id":590632.0,
+                "length_scan_cat":"2_Y",
+                "bgs_id":590632.0,
+                "date_updated":"2013-01-22T18:09:30",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/590632",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":590632.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.1764922180865351,
+                    51.55420761071742
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ28NE90",
+                "name":"HAMPSTEAD HEATH 3",
+                "grid_ref":"TQ 26320 86150",
+                "easting":526320.0,
+                "northing":186150.0,
+                "precision":"\u00b1 10 METRES",
+                "length":18.28,
+                "year_known":null,
+                "sitereport":null,
+                "held_at":"KW",
+                "id":590678.0,
+                "length_scan_cat":"2_Y",
+                "bgs_id":590678.0,
+                "date_updated":"2013-01-22T18:09:31",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/590678",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":590678.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.17914213257083894,
+                    51.5600938261717
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ28NE91",
+                "name":"HAMPSTEAD HEATH 4",
+                "grid_ref":"TQ 26380 86090",
+                "easting":526380.0,
+                "northing":186090.0,
+                "precision":"\u00b1 10 METRES",
+                "length":21.33,
+                "year_known":null,
+                "sitereport":null,
+                "held_at":"KW",
+                "id":590679.0,
+                "length_scan_cat":"2_Y",
+                "bgs_id":590679.0,
+                "date_updated":"2013-01-22T18:09:31",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/590679",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":590679.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.17829860948597875,
+                    51.559541189091576
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ28NE92",
+                "name":"HAMPSTEAD HEATH 5",
+                "grid_ref":"TQ 26340 86000",
+                "easting":526340.0,
+                "northing":186000.0,
+                "precision":"\u00b1 10 METRES",
+                "length":18.89,
+                "year_known":null,
+                "sitereport":null,
+                "held_at":"KW",
+                "id":590680.0,
+                "length_scan_cat":"2_Y",
+                "bgs_id":590680.0,
+                "date_updated":"2013-01-22T18:09:31",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/590680",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":590680.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.1789076254296498,
+                    51.558741326925634
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ28NE93",
+                "name":"HAMPSTEAD HEATH 6",
+                "grid_ref":"TQ 26340 85930",
+                "easting":526340.0,
+                "northing":185930.0,
+                "precision":"\u00b1 10 METRES",
+                "length":15.72,
+                "year_known":null,
+                "sitereport":null,
+                "held_at":"KW",
+                "id":590681.0,
+                "length_scan_cat":"2_Y",
+                "bgs_id":590681.0,
+                "date_updated":"2013-01-22T18:09:31",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/590681",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":590681.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.17893275385237845,
+                    51.558112248908245
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ28NE94",
+                "name":"HAMPSTEAD HEATH 7",
+                "grid_ref":"TQ 26410 85840",
+                "easting":526410.0,
+                "northing":185840.0,
+                "precision":"\u00b1 10 METRES",
+                "length":12.19,
+                "year_known":null,
+                "sitereport":null,
+                "held_at":"KW",
+                "id":590682.0,
+                "length_scan_cat":"2_Y",
+                "bgs_id":590682.0,
+                "date_updated":"2013-01-22T18:09:31",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/590682",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":590682.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.1779558737503326,
+                    51.557287767044784
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ28NE95",
+                "name":"HAMPSTEAD HEATH 8",
+                "grid_ref":"TQ 26340 85750",
+                "easting":526340.0,
+                "northing":185750.0,
+                "precision":"\u00b1 10 METRES",
+                "length":12.67,
+                "year_known":null,
+                "sitereport":null,
+                "held_at":"KW",
+                "id":590683.0,
+                "length_scan_cat":"2_Y",
+                "bgs_id":590683.0,
+                "date_updated":"2013-01-07T09:28:27",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/590683",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":590683.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.1789973656072349,
+                    51.55649461936868
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ28NE96",
+                "name":"HAMPSTEAD HEATH 9",
+                "grid_ref":"TQ 26600 86180",
+                "easting":526600.0,
+                "northing":186180.0,
+                "precision":"\u00b1 10 METRES",
+                "length":12.19,
+                "year_known":null,
+                "sitereport":null,
+                "held_at":"KW",
+                "id":590684.0,
+                "length_scan_cat":"2_Y",
+                "bgs_id":590684.0,
+                "date_updated":"2013-01-22T18:09:31",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/590684",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":590684.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.175094351096729,
+                    51.560300713396664
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ28NE97",
+                "name":"HAMPSTEAD HEATH 10",
+                "grid_ref":"TQ 26730 86060",
+                "easting":526730.0,
+                "northing":186060.0,
+                "precision":"\u00b1 10 METRES",
+                "length":12.19,
+                "year_known":null,
+                "sitereport":null,
+                "held_at":"KW",
+                "id":590685.0,
+                "length_scan_cat":"2_Y",
+                "bgs_id":590685.0,
+                "date_updated":"2013-01-22T18:09:31",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/590685",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":590685.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.17326324234060186,
+                    51.55919313151936
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ28NE98",
+                "name":"HAMPSTEAD HEATH 11",
+                "grid_ref":"TQ 26560 86000",
+                "easting":526560.0,
+                "northing":186000.0,
+                "precision":"\u00b1 10 METRES",
+                "length":12.19,
+                "year_known":null,
+                "sitereport":null,
+                "held_at":"KW",
+                "id":590686.0,
+                "length_scan_cat":"2_Y",
+                "bgs_id":590686.0,
+                "date_updated":"2013-01-22T18:09:31",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/590686",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":590686.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.1757357988550885,
+                    51.55869205555426
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ28NE99",
+                "name":"HAMPSTEAD HEATH 12",
+                "grid_ref":"TQ 26340 86170",
+                "easting":526340.0,
+                "northing":186170.0,
+                "precision":"\u00b1 10 METRES",
+                "length":4.87,
+                "year_known":null,
+                "sitereport":null,
+                "held_at":"KW",
+                "id":590687.0,
+                "length_scan_cat":"1_Y",
+                "bgs_id":590687.0,
+                "date_updated":"2013-01-22T18:09:31",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/590687",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":590687.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.17884659546150156,
+                    51.56026908750589
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ28NE100",
+                "name":"HAMPSTEAD HEATH 13",
+                "grid_ref":"TQ 26360 85910",
+                "easting":526360.0,
+                "northing":185910.0,
+                "precision":"\u00b1 10 METRES",
+                "length":6.09,
+                "year_known":null,
+                "sitereport":null,
+                "held_at":"KW",
+                "id":590688.0,
+                "length_scan_cat":"1_Y",
+                "bgs_id":590688.0,
+                "date_updated":"2013-01-22T18:09:31",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/590688",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":590688.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.17865159010049794,
+                    51.557928036772125
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ28NE101",
+                "name":"BRANCH HILL LODGE B/G",
+                "grid_ref":"TQ 26100 86040",
+                "easting":526100.0,
+                "northing":186040.0,
+                "precision":"\u00b1 10 METRES",
+                "length":9.14,
+                "year_known":null,
+                "sitereport":null,
+                "held_at":"KW",
+                "id":590689.0,
+                "length_scan_cat":"1_Y",
+                "bgs_id":590689.0,
+                "date_updated":"2013-01-22T18:09:31",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/590689",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":590689.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.18235347789549308,
+                    51.559154453585585
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ28NE102",
+                "name":"BRANCH HILL LODGE",
+                "grid_ref":"TQ 26050 86080",
+                "easting":526050.0,
+                "northing":186080.0,
+                "precision":"\u00b1 10 METRES",
+                "length":11.27,
+                "year_known":null,
+                "sitereport":null,
+                "held_at":"KW",
+                "id":590690.0,
+                "length_scan_cat":"2_Y",
+                "bgs_id":590690.0,
+                "date_updated":"2013-01-22T18:09:31",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/590690",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":590690.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.18306002986127864,
+                    51.55952509249353
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ28NE103",
+                "name":"BRANCH HILL LODGE B/I",
+                "grid_ref":"TQ 26080 86070",
+                "easting":526080.0,
+                "northing":186070.0,
+                "precision":"\u00b1 10 METRES",
+                "length":36.27,
+                "year_known":null,
+                "sitereport":null,
+                "held_at":"KW",
+                "id":590691.0,
+                "length_scan_cat":"3_Y",
+                "bgs_id":590691.0,
+                "date_updated":"2013-01-22T18:09:31",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/590691",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":590691.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.18263108169211834,
+                    51.55942852549107
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ28NE104",
+                "name":"BRANCH HILL LODGE L",
+                "grid_ref":"TQ 26030 86030",
+                "easting":526030.0,
+                "northing":186030.0,
+                "precision":"\u00b1 10 METRES",
+                "length":21.33,
+                "year_known":null,
+                "sitereport":null,
+                "held_at":"KW",
+                "id":590692.0,
+                "length_scan_cat":"2_Y",
+                "bgs_id":590692.0,
+                "date_updated":"2013-01-22T18:09:31",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/590692",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":590692.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.18336628951047593,
+                    51.55908021482581
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ28NE304",
+                "name":"HIGH STREET, HAMPSTEAD",
+                "grid_ref":"TQ 26640 85660",
+                "easting":526640.0,
+                "northing":185660.0,
+                "precision":"\u00b1 10 METRES",
+                "length":182.88,
+                "year_known":"1878",
+                "sitereport":null,
+                "held_at":"WL",
+                "id":590892.0,
+                "length_scan_cat":"3_Y",
+                "bgs_id":590892.0,
+                "date_updated":"2013-01-22T18:31:21",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/590892",
+                "ags_log_url":null,
+                "water_well_ref":"TQ28/14",
+                "scan_quality":"not Entered"
+            },
+            "id":590892.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.1747047429163971,
+                    51.55561860224259
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ28NE390",
+                "name":"BLUE STAR GARAGE HAMPSTEAD 4",
+                "grid_ref":"TQ 26450 85720",
+                "easting":526450.0,
+                "northing":185720.0,
+                "precision":"\u00b1 10 METRES",
+                "length":-1.0,
+                "year_known":"1981",
+                "sitereport":"43690",
+                "held_at":"KW",
+                "id":17498807.0,
+                "length_scan_cat":"0_Y",
+                "bgs_id":17498807.0,
+                "date_updated":"2007-09-27T12:22:20",
+                "scan_url":"http://shop.bgs.ac.uk/GeoRecords",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":17498807.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.17742230665492922,
+                    51.55620039162877
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ28NE391",
+                "name":"BLUE STAR GARAGE HAMPSTEAD 5",
+                "grid_ref":"TQ 26450 85710",
+                "easting":526450.0,
+                "northing":185710.0,
+                "precision":"\u00b1 10 METRES",
+                "length":-1.0,
+                "year_known":"1981",
+                "sitereport":"43690",
+                "held_at":"KW",
+                "id":17498808.0,
+                "length_scan_cat":"0_Y",
+                "bgs_id":17498808.0,
+                "date_updated":"2007-09-27T12:22:20",
+                "scan_url":"http://shop.bgs.ac.uk/GeoRecords",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":17498808.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.17742589908616438,
+                    51.55611052338027
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ28NE392",
+                "name":"BLUE STAR GARAGE HAMPSTEAD 6",
+                "grid_ref":"TQ 26470 85710",
+                "easting":526470.0,
+                "northing":185710.0,
+                "precision":"\u00b1 10 METRES",
+                "length":-1.0,
+                "year_known":"1981",
+                "sitereport":"43690",
+                "held_at":"KW",
+                "id":17498810.0,
+                "length_scan_cat":"0_Y",
+                "bgs_id":17498810.0,
+                "date_updated":"2007-09-27T12:22:20",
+                "scan_url":"http://shop.bgs.ac.uk/GeoRecords",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":17498810.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.17713756771567582,
+                    51.55610604422637
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ28NE393",
+                "name":"BLUE STAR GARAGE HAMPSTEAD 7",
+                "grid_ref":"TQ 26490 85720",
+                "easting":526490.0,
+                "northing":185720.0,
+                "precision":"\u00b1 10 METRES",
+                "length":-1.0,
+                "year_known":"1981",
+                "sitereport":"43690",
+                "held_at":"KW",
+                "id":17498839.0,
+                "length_scan_cat":"0_Y",
+                "bgs_id":17498839.0,
+                "date_updated":"2007-09-27T12:22:20",
+                "scan_url":"http://shop.bgs.ac.uk/GeoRecords",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":17498839.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.17684564285321933,
+                    51.556191432584136
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ28NE394",
+                "name":"BLUE STAR GARAGE HAMPSTEAD 8",
+                "grid_ref":"TQ 26470 85760",
+                "easting":526470.0,
+                "northing":185760.0,
+                "precision":"\u00b1 10 METRES",
+                "length":-1.0,
+                "year_known":"1981",
+                "sitereport":"43690",
+                "held_at":"KW",
+                "id":17498842.0,
+                "length_scan_cat":"0_Y",
+                "bgs_id":17498842.0,
+                "date_updated":"2007-09-27T12:22:20",
+                "scan_url":"http://shop.bgs.ac.uk/GeoRecords",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":17498842.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.1771196025349463,
+                    51.55655538538154
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ28NE418",
+                "name":"EAST HEATH ROAD HAMPSTEAD 1",
+                "grid_ref":"TQ 26540 86210",
+                "easting":526540.0,
+                "northing":186210.0,
+                "precision":"\u00b1 10 METRES",
+                "length":15.0,
+                "year_known":"2006",
+                "sitereport":"53794",
+                "held_at":"KW",
+                "id":18389585.0,
+                "length_scan_cat":"2_Y",
+                "bgs_id":18389585.0,
+                "date_updated":"2010-05-18T13:44:11",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/18389585",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":18389585.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.17594863638163022,
+                    51.56058376889252
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ28NE419",
+                "name":"EAST HEATH ROAD HAMPSTEAD TP1",
+                "grid_ref":"TQ 26550 86210",
+                "easting":526550.0,
+                "northing":186210.0,
+                "precision":"\u00b1 10 METRES",
+                "length":1.0,
+                "year_known":"2006",
+                "sitereport":"53794",
+                "held_at":"KW",
+                "id":18389597.0,
+                "length_scan_cat":"1_Y",
+                "bgs_id":18389597.0,
+                "date_updated":"2010-05-18T13:44:11",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/18389597",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":18389597.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.17580445666212277,
+                    51.56058152745211
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ28NE420",
+                "name":"EAST HEATH ROAD HAMPSTEAD TP2",
+                "grid_ref":"TQ 26530 86210",
+                "easting":526530.0,
+                "northing":186210.0,
+                "precision":"\u00b1 10 METRES",
+                "length":1.1,
+                "year_known":"2006",
+                "sitereport":"53794",
+                "held_at":"KW",
+                "id":18389601.0,
+                "length_scan_cat":"1_Y",
+                "bgs_id":18389601.0,
+                "date_updated":"2010-05-18T13:44:11",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/18389601",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":18389601.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.17609281611979052,
+                    51.56058601015588
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ28NE449",
+                "name":"22 FROGNAL WAY HAMPSTEAD",
+                "grid_ref":"TQ 26272 85559",
+                "easting":526272.0,
+                "northing":185559.0,
+                "precision":"\u00b1 METRE",
+                "length":135.0,
+                "year_known":"2018",
+                "sitereport":null,
+                "held_at":"WL",
+                "id":20574804.0,
+                "length_scan_cat":"3_Y",
+                "bgs_id":20574804.0,
+                "date_updated":"2018-06-14T14:48:24",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/20574804",
+                "ags_log_url":null,
+                "water_well_ref":"TQ28/269",
+                "scan_quality":"not Entered"
+            },
+            "id":20574804.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.18004621873034776,
+                    51.554793343985466
+                ]
+            }
+        }
+    ],
+    "numberReturned":28,
+    "numberMatched":28,
+    "links":[
+        {
+            "type":"application/geo+json",
+            "rel":"self",
+            "title":"This document as GeoJSON",
+            "href":"https://ogcapi.bgs.ac.uk/collections/onshoreboreholeindex/items?f=json&bbox=-0.18378,51.55341,-0.17222,51.56059&limit=60"
+        },
+        {
+            "rel":"alternate",
+            "type":"application/ld+json",
+            "title":"This document as RDF (JSON-LD)",
+            "href":"https://ogcapi.bgs.ac.uk/collections/onshoreboreholeindex/items?f=jsonld&bbox=-0.18378,51.55341,-0.17222,51.56059&limit=60"
+        },
+        {
+            "type":"text/html",
+            "rel":"alternate",
+            "title":"This document as HTML",
+            "href":"https://ogcapi.bgs.ac.uk/collections/onshoreboreholeindex/items?f=html&bbox=-0.18378,51.55341,-0.17222,51.56059&limit=60"
+        },
+        {
+            "type":"text/csv; charset=utf-8",
+            "rel":"alternate",
+            "title":"This document as CSV",
+            "href":"https://ogcapi.bgs.ac.uk/collections/onshoreboreholeindex/items?f=csv&bbox=-0.18378,51.55341,-0.17222,51.56059&limit=60"
+        },
+        {
+            "type":"application/json",
+            "title":"Borehole Records",
+            "rel":"collection",
+            "href":"https://ogcapi.bgs.ac.uk/collections/onshoreboreholeindex"
+        }
+    ],
+    "timeStamp":"2026-12-24T03:07:55.451628Z"
+}

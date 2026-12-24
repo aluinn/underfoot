@@ -1,0 +1,155 @@
+{
+ "captured": "2026-12-24",
+ "report": {
+  "sonning": {
+   "bgs-map.xml": "ok 1770b 230ms",
+   "elevation.json": "ok 181b 247ms",
+   "macrostrat-column.json": "ok 61b 450ms",
+   "macrostrat-map.json": "ok 2196b 453ms",
+   "fossils.json": "ok 19350b 685ms",
+   "wikipedia.json": "ok 19457b 704ms",
+   "logs.ags": "ok 0b 1063ms",
+   "ancient-100.json": "ok 58b 1160ms",
+   "crust.txt": "ok 11b 1330ms",
+   "borehole-index.json": "ok 12419b 5235ms"
+  },
+  "bank": {
+   "bgs-map.xml": "ok 3360b 329ms",
+   "macrostrat-map.json": "ok 2162b 489ms",
+   "macrostrat-column.json": "ok 61b 491ms",
+   "wikipedia.json": "ok 32209b 637ms",
+   "fossils.json": "ok 53420b 717ms",
+   "elevation.json": "ok 181b 1100ms",
+   "logs.ags": "ok 0b 1107ms",
+   "ancient-100.json": "ok 59b 1310ms",
+   "crust.txt": "ok 11b 1312ms",
+   "borehole-index.json": "ok 67626b 5323ms"
+  },
+  "hampstead": {
+   "bgs-map.xml": "ok 1563b 482ms",
+   "macrostrat-column.json": "ok 61b 559ms",
+   "macrostrat-map.json": "ok 2180b 760ms",
+   "fossils.json": "ok 54637b 762ms",
+   "borehole-index.json": "ok 31905b 1257ms",
+   "ancient-100.json": "ok 59b 1794ms",
+   "wikipedia.json": "ok 30264b 2512ms",
+   "crust.txt": "ok 11b 2804ms",
+   "elevation.json": "ok 182b 3222ms",
+   "logs.ags": "ok 0b 5348ms"
+  },
+  "greenwich": {
+   "bgs-map.xml": "ok 1592b 494ms",
+   "macrostrat-map.json": "ok 2194b 595ms",
+   "macrostrat-column.json": "ok 61b 598ms",
+   "fossils.json": "ok 55225b 741ms",
+   "crust.txt": "ok 11b 1811ms",
+   "ancient-100.json": "ok 59b 2365ms",
+   "wikipedia.json": "ok 32276b 2822ms",
+   "elevation.json": "ok 178b 4255ms",
+   "borehole-index.json": "ok 17838b 5313ms",
+   "logs.ags": "ok 0b 5327ms"
+  },
+  "kings-cross": {
+   "bgs-map.xml": "ok 1663b 496ms",
+   "macrostrat-column.json": "ok 61b 671ms",
+   "macrostrat-map.json": "ok 2126b 674ms",
+   "fossils.json": "ok 54461b 733ms",
+   "wikipedia.json": "ok 32956b 815ms",
+   "borehole-index.json": "ok 67379b 1212ms",
+   "logs.ags": "ok 0b 1286ms",
+   "crust.txt": "ok 11b 1335ms",
+   "ancient-100.json": "ok 59b 1614ms",
+   "elevation.json": "ok 180b 2157ms"
+  },
+  "south-kensington": {
+   "bgs-map.xml": "ok 3341b 60ms",
+   "macrostrat-column.json": "ok 61b 113ms",
+   "macrostrat-map.json": "ok 2162b 114ms",
+   "fossils.json": "ok 53627b 164ms",
+   "ancient-100.json": "ok 59b 496ms",
+   "logs.ags": "ok 9719b 836ms",
+   "wikipedia.json": "ok 33459b 837ms",
+   "crust.txt": "ok 11b 882ms",
+   "borehole-index.json": "ok 67137b 2596ms",
+   "elevation.json": "ok 181b 3142ms"
+  },
+  "edinburgh": {
+   "bgs-map.xml": "ok 3344b 43ms",
+   "macrostrat-column.json": "ok 61b 113ms",
+   "macrostrat-map.json": "ok 2328b 116ms",
+   "fossils.json": "ok 53545b 187ms",
+   "crust.txt": "ok 11b 480ms",
+   "wikipedia.json": "ok 31180b 565ms",
+   "ancient-100.json": "ok 59b 576ms",
+   "elevation.json": "ok 181b 1120ms",
+   "logs.ags": "ok 0b 2686ms",
+   "borehole-index.json": "ok 67049b 3016ms"
+  },
+  "giants-causeway": {
+   "bgs-map.xml": "ok 159b 37ms",
+   "macrostrat-column.json": "ok 61b 320ms",
+   "macrostrat-map.json": "ok 603b 321ms",
+   "fossils.json": "ok 28665b 393ms",
+   "wikipedia.json": "ok 2142b 445ms",
+   "crust.txt": "ok 11b 1161ms",
+   "ancient-100.json": "ok 59b 1226ms",
+   "elevation.json": "ok 180b 2140ms",
+   "logs.ags": "ok 0b 2521ms",
+   "borehole-index.json": "ok 1504b 2841ms"
+  },
+  "tokyo": {
+   "macrostrat-column.json": "ok 61b 134ms",
+   "fossils.json": "ok 2964b 317ms",
+   "macrostrat-map.json": "ok 1413b 333ms",
+   "wikipedia.json": "ok 32287b 436ms",
+   "crust.txt": "ok 11b 827ms",
+   "ancient-100.json": "ok 60b 985ms",
+   "elevation.json": "ok 182b 4181ms"
+  },
+  "grand-canyon": {
+   "wikipedia.json": "ok 17838b 499ms",
+   "macrostrat-map.json": "ok 6898b 371ms",
+   "macrostrat-column.json": "ok 96811b 391ms",
+   "fossils.json": "ok 57287b 418ms",
+   "ancient-100.json": "ok 60b 1101ms",
+   "crust.txt": "ok 11b 1188ms",
+   "elevation.json": "ok 185b 137ms"
+  },
+  "reykjavik": {
+   "macrostrat-map.json": "ok 3316b 228ms",
+   "macrostrat-column.json": "ok 61b 336ms",
+   "fossils.json": "ok 29829b 340ms",
+   "wikipedia.json": "ok 32242b 502ms",
+   "crust.txt": "ok 11b 1222ms",
+   "ancient-100.json": "ok 57b 1448ms",
+   "elevation.json": "ok 181b 5241ms"
+  },
+  "sahara": {
+   "macrostrat-column.json": "ok 61b 113ms",
+   "macrostrat-map.json": "ok 1172b 115ms",
+   "fossils.json": "ok 5247b 117ms",
+   "wikipedia.json": "ok 22b 277ms",
+   "crust.txt": "ok 11b 419ms",
+   "ancient-100.json": "ok 58b 495ms",
+   "elevation.json": "ok 182b 3478ms"
+  },
+  "mid-atlantic": {
+   "macrostrat-map.json": "ok 61b 111ms",
+   "macrostrat-column.json": "ok 61b 113ms",
+   "fossils.json": "ok 44b 137ms",
+   "wikipedia.json": "ok 22b 257ms",
+   "crust.txt": "ok 10b 425ms",
+   "ancient-100.json": "ok 57b 610ms",
+   "elevation.json": "ok 181b 4405ms"
+  },
+  "lexicon": {
+   "SNCK.html": "ok 32301b 149ms",
+   "BGN.html": "ok 41988b 156ms",
+   "LC.html": "ok 46578b 162ms",
+   "TPGR.html": "ok 33771b 166ms",
+   "BGS.html": "ok 41418b 169ms",
+   "HWH.html": "ok 39858b 170ms",
+   "TILLD.html": "ok 31708b 264ms"
+  }
+ }
+}

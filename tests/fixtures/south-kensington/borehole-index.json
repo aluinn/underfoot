@@ -1,0 +1,1906 @@
+{
+    "type":"FeatureCollection",
+    "features":[
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ27NE9",
+                "name":"QUEENS GATE TERRACE WEST H69",
+                "grid_ref":"TQ 26400 79320",
+                "easting":526400.0,
+                "northing":179320.0,
+                "precision":"\u00b1 10 METRES",
+                "length":10.92,
+                "year_known":null,
+                "sitereport":null,
+                "held_at":"KW",
+                "id":587260.0,
+                "length_scan_cat":"2_Y",
+                "bgs_id":587260.0,
+                "date_updated":"2013-01-07T09:39:48",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/587260",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":587260.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.18043758157203765,
+                    51.49869556457734
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ27NE10",
+                "name":"CORNER OF IMPERIAL INSTITUTE RD H70",
+                "grid_ref":"TQ 26480 79220",
+                "easting":526480.0,
+                "northing":179220.0,
+                "precision":"\u00b1 10 METRES",
+                "length":11.66,
+                "year_known":null,
+                "sitereport":null,
+                "held_at":"KW",
+                "id":587261.0,
+                "length_scan_cat":"2_Y",
+                "bgs_id":587261.0,
+                "date_updated":"2013-01-07T09:39:48",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/587261",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":587261.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.17932151724981363,
+                    51.49777899503146
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ27NE11",
+                "name":"QUEENS GATE BY NATURAL HISTORY MUSM H72",
+                "grid_ref":"TQ 26500 79000",
+                "easting":526500.0,
+                "northing":179000.0,
+                "precision":"\u00b1 10 METRES",
+                "length":5.79,
+                "year_known":null,
+                "sitereport":null,
+                "held_at":"KW",
+                "id":587262.0,
+                "length_scan_cat":"1_Y",
+                "bgs_id":587262.0,
+                "date_updated":"2013-01-07T09:39:48",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/587262",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":587262.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.1791123482247421,
+                    51.495797400694435
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ27NE12",
+                "name":"CORNER OF CROMWELL ROAD H73",
+                "grid_ref":"TQ 26860 79000",
+                "easting":526860.0,
+                "northing":179000.0,
+                "precision":"\u00b1 10 METRES",
+                "length":2.69,
+                "year_known":null,
+                "sitereport":null,
+                "held_at":"KW",
+                "id":587263.0,
+                "length_scan_cat":"1_Y",
+                "bgs_id":587263.0,
+                "date_updated":"2013-01-07T09:39:48",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/587263",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":587263.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.1739292422887158,
+                    51.495716808937864
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ27NE13",
+                "name":"PRINCES MEWS KENSINGTON H71",
+                "grid_ref":"TQ 26990 79280",
+                "easting":526990.0,
+                "northing":179280.0,
+                "precision":"\u00b1 10 METRES",
+                "length":12.19,
+                "year_known":null,
+                "sitereport":null,
+                "held_at":"KW",
+                "id":587264.0,
+                "length_scan_cat":"2_Y",
+                "bgs_id":587264.0,
+                "date_updated":"2013-01-07T09:38:16",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/587264",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":587264.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.17195689758430888,
+                    51.49820397902466
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ27NE14",
+                "name":"CROMWELL RD BY S.KENNINGTON MUSM H74",
+                "grid_ref":"TQ 26960 79030",
+                "easting":526960.0,
+                "northing":179030.0,
+                "precision":"\u00b1 10 METRES",
+                "length":8.1,
+                "year_known":null,
+                "sitereport":null,
+                "held_at":"KW",
+                "id":587265.0,
+                "length_scan_cat":"1_Y",
+                "bgs_id":587265.0,
+                "date_updated":"2013-01-07T09:39:48",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/587265",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":587265.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.17247871171596696,
+                    51.49596398850296
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ27NE15",
+                "name":"CROMWELL RD OUTSIDE S.KENSINGTON H75",
+                "grid_ref":"TQ 27080 79080",
+                "easting":527080.0,
+                "northing":179080.0,
+                "precision":"\u00b1 10 METRES",
+                "length":6.75,
+                "year_known":null,
+                "sitereport":null,
+                "held_at":"KW",
+                "id":587266.0,
+                "length_scan_cat":"1_Y",
+                "bgs_id":587266.0,
+                "date_updated":"2013-01-07T09:39:48",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/587266",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":587266.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.1707330178021671,
+                    51.496386396446276
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ27NE16",
+                "name":"OUTSIDE BROMPTON J32 KENSINGTON",
+                "grid_ref":"TQ 27150 79090",
+                "easting":527150.0,
+                "northing":179090.0,
+                "precision":"\u00b1 10 METRES",
+                "length":4.26,
+                "year_known":null,
+                "sitereport":null,
+                "held_at":"KW",
+                "id":587267.0,
+                "length_scan_cat":"1_Y",
+                "bgs_id":587267.0,
+                "date_updated":"2013-01-07T09:39:48",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/587267",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":587267.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.16972158157195139,
+                    51.496460540417786
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ27NE17",
+                "name":"WESTMINSTER GRAMMAR SCHOOL FULHAM RD J31",
+                "grid_ref":"TQ 27168 78985",
+                "easting":527168.0,
+                "northing":178985.0,
+                "precision":"\u00b1 METRE",
+                "length":11.43,
+                "year_known":null,
+                "sitereport":null,
+                "held_at":"KW",
+                "id":587268.0,
+                "length_scan_cat":"2_Y",
+                "bgs_id":587268.0,
+                "date_updated":"2013-01-07T09:39:48",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/587268",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":587268.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.16950022671112025,
+                    51.495512873308115
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ27NE218",
+                "name":"MINISTRY OF WORKS SOUTH KENSINGTON",
+                "grid_ref":"TQ 26600 79100",
+                "easting":526600.0,
+                "northing":179100.0,
+                "precision":"\u00b1 100 METRES",
+                "length":8.0,
+                "year_known":null,
+                "sitereport":null,
+                "held_at":"KW",
+                "id":587511.0,
+                "length_scan_cat":"1_Y",
+                "bgs_id":587511.0,
+                "date_updated":"2013-01-07T09:24:00",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/587511",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":587511.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.17763675132835494,
+                    51.49667372890038
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ27NE284",
+                "name":"IMPERIAL COLLEGE PRINCE CONSORT",
+                "grid_ref":"TQ 26700 79400",
+                "easting":526700.0,
+                "northing":179400.0,
+                "precision":"\u00b1 100 METRES",
+                "length":4.19,
+                "year_known":null,
+                "sitereport":null,
+                "held_at":"KW",
+                "id":587592.0,
+                "length_scan_cat":"1_Y",
+                "bgs_id":587592.0,
+                "date_updated":"2013-01-07T09:24:22",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/587592",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":587592.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.17608934633651663,
+                    51.49934741931776
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ27NE488",
+                "name":"EXTENSION TO SCIENCE MUSEUM BH1",
+                "grid_ref":"TQ 26810 79160",
+                "easting":526810.0,
+                "northing":179160.0,
+                "precision":"\u00b1 10 METRES",
+                "length":6.0,
+                "year_known":null,
+                "sitereport":null,
+                "held_at":"KW",
+                "id":587847.0,
+                "length_scan_cat":"1_Y",
+                "bgs_id":587847.0,
+                "date_updated":"2013-01-07T09:38:16",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/587847",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":587847.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.174591672214047,
+                    51.497165920390046
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ27NE489",
+                "name":"EXTENSION TO SCIENCE MUSEUM BH2",
+                "grid_ref":"TQ 26840 79160",
+                "easting":526840.0,
+                "northing":179160.0,
+                "precision":"\u00b1 10 METRES",
+                "length":6.0,
+                "year_known":null,
+                "sitereport":null,
+                "held_at":"KW",
+                "id":587848.0,
+                "length_scan_cat":"1_Y",
+                "bgs_id":587848.0,
+                "date_updated":"2013-01-07T09:38:16",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/587848",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":587848.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.17415973395149098,
+                    51.49715919638175
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ27NE508",
+                "name":"ALBERT HALL MANSIONS",
+                "grid_ref":"TQ 26750 79520",
+                "easting":526750.0,
+                "northing":179520.0,
+                "precision":"\u00b1 10 METRES",
+                "length":128.01,
+                "year_known":null,
+                "sitereport":null,
+                "held_at":"WLKW",
+                "id":587877.0,
+                "length_scan_cat":"3_Y",
+                "bgs_id":587877.0,
+                "date_updated":"2013-01-22T18:09:14",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/587877",
+                "ags_log_url":null,
+                "water_well_ref":"TQ27/59A",
+                "scan_quality":"not Entered"
+            },
+            "id":587877.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.17532634289918844,
+                    51.50041464875932
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ27NE509",
+                "name":"ALBERT HALL MANSIONS",
+                "grid_ref":"TQ 26730 79570",
+                "easting":526730.0,
+                "northing":179570.0,
+                "precision":"\u00b1 10 METRES",
+                "length":129.84,
+                "year_known":"1913",
+                "sitereport":null,
+                "held_at":"WLKW",
+                "id":587878.0,
+                "length_scan_cat":"3_Y",
+                "bgs_id":587878.0,
+                "date_updated":"2013-01-22T18:09:14",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/587878",
+                "ags_log_url":null,
+                "water_well_ref":"TQ27/59B",
+                "scan_quality":"not Entered"
+            },
+            "id":587878.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.17559637802211148,
+                    51.50086847401135
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ27NE565",
+                "name":"KENSINGTON GORE",
+                "grid_ref":"TQ 26610 79530",
+                "easting":526610.0,
+                "northing":179530.0,
+                "precision":"\u00b1 10 METRES",
+                "length":122.22,
+                "year_known":"1862",
+                "sitereport":null,
+                "held_at":"WLKW",
+                "id":587946.0,
+                "length_scan_cat":"3_Y",
+                "bgs_id":587946.0,
+                "date_updated":"2013-01-07T09:28:26",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/587946",
+                "ags_log_url":null,
+                "water_well_ref":"TQ27/60",
+                "scan_quality":"not Entered"
+            },
+            "id":587946.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.17733861568940307,
+                    51.50053586431471
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ27NE708",
+                "name":"SITE OPP 64 QUEENS GATE KENSINGTON BH1",
+                "grid_ref":"TQ 26500 78970",
+                "easting":526500.0,
+                "northing":178970.0,
+                "precision":"\u00b1 10 METRES",
+                "length":11.0,
+                "year_known":null,
+                "sitereport":null,
+                "held_at":"KW",
+                "id":588109.0,
+                "length_scan_cat":"2_Y",
+                "bgs_id":588109.0,
+                "date_updated":"2013-01-07T09:24:00",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/588109",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":588109.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.17912309222742717,
+                    51.49552779289726
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ27NE729",
+                "name":"LYCEE EXTENSION CROMWELL ROAD BH1",
+                "grid_ref":"TQ 26688 78958",
+                "easting":526688.0,
+                "northing":178958.0,
+                "precision":"\u00b1 METRE",
+                "length":12.19,
+                "year_known":null,
+                "sitereport":null,
+                "held_at":"KW",
+                "id":588130.0,
+                "length_scan_cat":"2_Y",
+                "bgs_id":588130.0,
+                "date_updated":"2013-01-07T09:38:16",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/588130",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":588130.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.1764206760097814,
+                    51.49537789209476
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ27NE730",
+                "name":"LYCEE EXTENSION CROMWELL ROAD BH2",
+                "grid_ref":"TQ 26635 78950",
+                "easting":526635.0,
+                "northing":178950.0,
+                "precision":"\u00b1 METRE",
+                "length":12.19,
+                "year_known":null,
+                "sitereport":null,
+                "held_at":"KW",
+                "id":588131.0,
+                "length_scan_cat":"2_Y",
+                "bgs_id":588131.0,
+                "date_updated":"2013-01-07T09:38:16",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/588131",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":588131.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.17718660634640335,
+                    51.4953178597616
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ27NE731",
+                "name":"LYCEE EXTENSION CROMWELL ROAD BH3",
+                "grid_ref":"TQ 26660 78954",
+                "easting":526660.0,
+                "northing":178954.0,
+                "precision":"\u00b1 METRE",
+                "length":6.09,
+                "year_known":null,
+                "sitereport":null,
+                "held_at":"KW",
+                "id":588132.0,
+                "length_scan_cat":"1_Y",
+                "bgs_id":588132.0,
+                "date_updated":"2013-01-07T09:39:48",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/588132",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":588132.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.17682523749909998,
+                    51.495348212299184
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ27NE732",
+                "name":"LYCEE EXTENSION CROMWELL ROAD BH4",
+                "grid_ref":"TQ 26671 78948",
+                "easting":526671.0,
+                "northing":178948.0,
+                "precision":"\u00b1 METRE",
+                "length":9.14,
+                "year_known":null,
+                "sitereport":null,
+                "held_at":"KW",
+                "id":588133.0,
+                "length_scan_cat":"1_Y",
+                "bgs_id":588133.0,
+                "date_updated":"2013-01-07T09:38:16",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/588133",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":588133.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.17666901788359018,
+                    51.495291828602106
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ27NE733",
+                "name":"LYCEE EXTENSION CROMWELL ROAD BH5",
+                "grid_ref":"TQ 26653 78945",
+                "easting":526653.0,
+                "northing":178945.0,
+                "precision":"\u00b1 METRE",
+                "length":9.45,
+                "year_known":null,
+                "sitereport":null,
+                "held_at":"KW",
+                "id":588134.0,
+                "length_scan_cat":"1_Y",
+                "bgs_id":588134.0,
+                "date_updated":"2013-01-07T09:39:48",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/588134",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":588134.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.17692924627046644,
+                    51.495268896801875
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ27NE801",
+                "name":"IMPERIAL COLLEGE (BIOCHEMISTRY) BH1",
+                "grid_ref":"TQ 26550 79212",
+                "easting":526550.0,
+                "northing":179212.0,
+                "precision":"\u00b1 METRE",
+                "length":12.19,
+                "year_known":null,
+                "sitereport":null,
+                "held_at":"KW",
+                "id":588203.0,
+                "length_scan_cat":"2_Y",
+                "bgs_id":588203.0,
+                "date_updated":"2013-01-07T09:38:16",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/588203",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":588203.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.17831651193319084,
+                    51.49769144835913
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ27NE802",
+                "name":"IMPERIAL COLLEGE (BIOCHEMISTRY) BH2",
+                "grid_ref":"TQ 26572 79201",
+                "easting":526572.0,
+                "northing":179201.0,
+                "precision":"\u00b1 METRE",
+                "length":12.19,
+                "year_known":null,
+                "sitereport":null,
+                "held_at":"KW",
+                "id":588204.0,
+                "length_scan_cat":"2_Y",
+                "bgs_id":588204.0,
+                "date_updated":"2013-01-07T09:38:16",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/588204",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":588204.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.17800369505201655,
+                    51.49758767150091
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ27NE803",
+                "name":"IMPERIAL COLLEGE C1",
+                "grid_ref":"TQ 26546 79366",
+                "easting":526546.0,
+                "northing":179366.0,
+                "precision":"\u00b1 METRE",
+                "length":24.38,
+                "year_known":"1962",
+                "sitereport":null,
+                "held_at":"KW",
+                "id":588205.0,
+                "length_scan_cat":"2_Y",
+                "bgs_id":588205.0,
+                "date_updated":"2013-01-07T09:38:16",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/588205",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":588205.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.17831892322225984,
+                    51.49907632840376
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ27NE804",
+                "name":"IMPERIAL COLLEGE C2",
+                "grid_ref":"TQ 26638 79380",
+                "easting":526638.0,
+                "northing":179380.0,
+                "precision":"\u00b1 METRE",
+                "length":30.48,
+                "year_known":"1962",
+                "sitereport":null,
+                "held_at":"KW",
+                "id":588206.0,
+                "length_scan_cat":"3_Y",
+                "bgs_id":588206.0,
+                "date_updated":"2013-01-07T09:38:16",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/588206",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":588206.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.17698923461495242,
+                    51.4991815613733
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ27NE805",
+                "name":"IMPERIAL COLLEGE (C3",
+                "grid_ref":"TQ 26660 79332",
+                "easting":526660.0,
+                "northing":179332.0,
+                "precision":"\u00b1 METRE",
+                "length":24.38,
+                "year_known":"1962",
+                "sitereport":null,
+                "held_at":"KW",
+                "id":588207.0,
+                "length_scan_cat":"2_Y",
+                "bgs_id":588207.0,
+                "date_updated":"2013-01-07T09:38:16",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/588207",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":588207.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.17668968091273266,
+                    51.49874526528053
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ27NE806",
+                "name":"IMPERIAL COLLEGE C4",
+                "grid_ref":"TQ 26536 79316",
+                "easting":526536.0,
+                "northing":179316.0,
+                "precision":"\u00b1 METRE",
+                "length":30.48,
+                "year_known":"1962",
+                "sitereport":null,
+                "held_at":"KW",
+                "id":588208.0,
+                "length_scan_cat":"3_Y",
+                "bgs_id":588208.0,
+                "date_updated":"2013-01-07T09:38:16",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/588208",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":588208.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.17848082406423607,
+                    51.49862921894871
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ27NE807",
+                "name":"IMPERIAL COLLEGE BH1",
+                "grid_ref":"TQ 26746 79280",
+                "easting":526746.0,
+                "northing":179280.0,
+                "precision":"\u00b1 METRE",
+                "length":12.19,
+                "year_known":"1958",
+                "sitereport":null,
+                "held_at":"KW",
+                "id":588209.0,
+                "length_scan_cat":"2_Y",
+                "bgs_id":588209.0,
+                "date_updated":"2013-01-07T09:39:48",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/588209",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":588209.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.1754700763217738,
+                    51.498258688261096
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ27NE808",
+                "name":"IMPERIAL COLLEGE BH2",
+                "grid_ref":"TQ 26684 79320",
+                "easting":526684.0,
+                "northing":179320.0,
+                "precision":"\u00b1 METRE",
+                "length":12.49,
+                "year_known":"1958",
+                "sitereport":null,
+                "held_at":"KW",
+                "id":588210.0,
+                "length_scan_cat":"2_Y",
+                "bgs_id":588210.0,
+                "date_updated":"2013-01-07T09:39:48",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/588210",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":588210.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.17634842254958044,
+                    51.498632049368496
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ27NE809",
+                "name":"IMPERIAL COLLEGE BH3",
+                "grid_ref":"TQ 26676 79378",
+                "easting":526676.0,
+                "northing":179378.0,
+                "precision":"\u00b1 METRE",
+                "length":5.03,
+                "year_known":"1958",
+                "sitereport":null,
+                "held_at":"KW",
+                "id":588211.0,
+                "length_scan_cat":"1_Y",
+                "bgs_id":588211.0,
+                "date_updated":"2013-01-07T09:39:48",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/588211",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":588211.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.17644280538957416,
+                    51.49915508115996
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ27NE810",
+                "name":"IMPERIAL COLLEGE 3A",
+                "grid_ref":"TQ 26674 79376",
+                "easting":526674.0,
+                "northing":179376.0,
+                "precision":"\u00b1 METRE",
+                "length":24.38,
+                "year_known":"1958",
+                "sitereport":null,
+                "held_at":"KW",
+                "id":588212.0,
+                "length_scan_cat":"2_Y",
+                "bgs_id":588212.0,
+                "date_updated":"2013-01-07T09:38:16",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/588212",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":588212.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.1764723199596276,
+                    51.49913755511244
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ27NE811",
+                "name":"IMPERIAL COLLEGE BH4",
+                "grid_ref":"TQ 26680 79350",
+                "easting":526680.0,
+                "northing":179350.0,
+                "precision":"\u00b1 METRE",
+                "length":7.32,
+                "year_known":"1958",
+                "sitereport":null,
+                "held_at":"KW",
+                "id":588213.0,
+                "length_scan_cat":"1_Y",
+                "bgs_id":588213.0,
+                "date_updated":"2013-01-07T09:39:48",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/588213",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":588213.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.1763952550078451,
+                    51.49890255218462
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ27NE813",
+                "name":"IMPERIAL COLLEGE BH6",
+                "grid_ref":"TQ 26684 79272",
+                "easting":526684.0,
+                "northing":179272.0,
+                "precision":"\u00b1 METRE",
+                "length":7.32,
+                "year_known":"1958",
+                "sitereport":null,
+                "held_at":"KW",
+                "id":588215.0,
+                "length_scan_cat":"1_Y",
+                "bgs_id":588215.0,
+                "date_updated":"2013-01-07T09:39:48",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/588215",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":588215.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.176365640707637,
+                    51.4982006777588
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ27NE814",
+                "name":"IMPERIAL COLLEGE E1",
+                "grid_ref":"TQ 26772 79318",
+                "easting":526772.0,
+                "northing":179318.0,
+                "precision":"\u00b1 METRE",
+                "length":11.13,
+                "year_known":"1956",
+                "sitereport":null,
+                "held_at":"KW",
+                "id":588216.0,
+                "length_scan_cat":"2_Y",
+                "bgs_id":588216.0,
+                "date_updated":"2013-01-07T09:39:48",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/588216",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":588216.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.17508208016074672,
+                    51.498594365878105
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ27NE815",
+                "name":"IMPERIAL COLLEGE E2",
+                "grid_ref":"TQ 26794 79352",
+                "easting":526794.0,
+                "northing":179352.0,
+                "precision":"\u00b1 METRE",
+                "length":9.45,
+                "year_known":"1956",
+                "sitereport":null,
+                "held_at":"KW",
+                "id":588217.0,
+                "length_scan_cat":"1_Y",
+                "bgs_id":588217.0,
+                "date_updated":"2013-01-07T09:39:48",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/588217",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":588217.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.17475310840914388,
+                    51.49889499092333
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ27NE816",
+                "name":"IMPERIAL COLLEGE E3",
+                "grid_ref":"TQ 26758 79380",
+                "easting":526758.0,
+                "northing":179380.0,
+                "precision":"\u00b1 METRE",
+                "length":12.19,
+                "year_known":"1956",
+                "sitereport":null,
+                "held_at":"KW",
+                "id":588218.0,
+                "length_scan_cat":"2_Y",
+                "bgs_id":588218.0,
+                "date_updated":"2013-01-07T09:38:16",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/588218",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":588218.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.17526140405297294,
+                    51.49915469037228
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ27NE817",
+                "name":"IMPERIAL COLLEGE S1",
+                "grid_ref":"TQ 26648 79288",
+                "easting":526648.0,
+                "northing":179288.0,
+                "precision":"\u00b1 METRE",
+                "length":21.03,
+                "year_known":"1956",
+                "sitereport":null,
+                "held_at":"KW",
+                "id":588219.0,
+                "length_scan_cat":"2_Y",
+                "bgs_id":588219.0,
+                "date_updated":"2013-01-07T09:38:16",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/588219",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":588219.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.17687824138292263,
+                    51.49835252732717
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ27NE818",
+                "name":"IMPERIAL COLLEGE S2",
+                "grid_ref":"TQ 26630 79294",
+                "easting":526630.0,
+                "northing":179294.0,
+                "precision":"\u00b1 METRE",
+                "length":7.16,
+                "year_known":"1956",
+                "sitereport":null,
+                "held_at":"KW",
+                "id":588220.0,
+                "length_scan_cat":"1_Y",
+                "bgs_id":588220.0,
+                "date_updated":"2013-01-07T09:39:48",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/588220",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":588220.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.1771352601324216,
+                    51.49841047745734
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ27NE819",
+                "name":"IMPERIAL COLLEGE W1",
+                "grid_ref":"TQ 26470 79414",
+                "easting":526470.0,
+                "northing":179414.0,
+                "precision":"\u00b1 METRE",
+                "length":7.01,
+                "year_known":"1956",
+                "sitereport":null,
+                "held_at":"KW",
+                "id":588221.0,
+                "length_scan_cat":"1_Y",
+                "bgs_id":588221.0,
+                "date_updated":"2013-01-07T09:39:48",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/588221",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":588221.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.1793960256456259,
+                    51.499524693390576
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ27NE820",
+                "name":"IMPERIAL COLLEGE W2",
+                "grid_ref":"TQ 26474 79378",
+                "easting":526474.0,
+                "northing":179378.0,
+                "precision":"\u00b1 METRE",
+                "length":6.55,
+                "year_known":"1956",
+                "sitereport":null,
+                "held_at":"KW",
+                "id":588222.0,
+                "length_scan_cat":"1_Y",
+                "bgs_id":588222.0,
+                "date_updated":"2013-01-07T09:39:48",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/588222",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":588222.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.1793513236420193,
+                    51.49920027008597
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ27NE821",
+                "name":"IMPERIAL COLLEGE W3",
+                "grid_ref":"TQ 26499 79401",
+                "easting":526499.0,
+                "northing":179401.0,
+                "precision":"\u00b1 METRE",
+                "length":8.38,
+                "year_known":"1956",
+                "sitereport":null,
+                "held_at":"KW",
+                "id":588223.0,
+                "length_scan_cat":"1_Y",
+                "bgs_id":588223.0,
+                "date_updated":"2013-01-07T09:39:48",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/588223",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":588223.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.17898311937083783,
+                    51.499401380473266
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ27NE822",
+                "name":"IMPERIAL COLLEGE W4",
+                "grid_ref":"TQ 26466 79346",
+                "easting":526466.0,
+                "northing":179346.0,
+                "precision":"\u00b1 METRE",
+                "length":18.29,
+                "year_known":null,
+                "sitereport":null,
+                "held_at":"KW",
+                "id":588224.0,
+                "length_scan_cat":"2_Y",
+                "bgs_id":588224.0,
+                "date_updated":"2013-01-07T09:39:48",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/588224",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":588224.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.17947797207009256,
+                    51.49891447672298
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ27NE823",
+                "name":"IMPERIAL COLLEGE W5",
+                "grid_ref":"TQ 26499 79310",
+                "easting":526499.0,
+                "northing":179310.0,
+                "precision":"\u00b1 METRE",
+                "length":7.01,
+                "year_known":"1956",
+                "sitereport":null,
+                "held_at":"KW",
+                "id":588225.0,
+                "length_scan_cat":"1_Y",
+                "bgs_id":588225.0,
+                "date_updated":"2013-01-07T09:38:16",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/588225",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":588225.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.17901571551148993,
+                    51.498583570676296
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ27NE824",
+                "name":"IMPERIAL COLLEGE CHEMISTRY BUILDING BH1",
+                "grid_ref":"TQ 26607 79224",
+                "easting":526607.0,
+                "northing":179224.0,
+                "precision":"\u00b1 METRE",
+                "length":24.54,
+                "year_known":null,
+                "sitereport":"3848",
+                "held_at":"KW",
+                "id":588226.0,
+                "length_scan_cat":"2_Y",
+                "bgs_id":588226.0,
+                "date_updated":"2013-01-07T09:39:48",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/588226",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":588226.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.17749151648698325,
+                    51.497786540336456
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ27NE825",
+                "name":"IMPERIAL COLLEGE CHEMISTRY BUILDING BH2",
+                "grid_ref":"TQ 26638 79180",
+                "easting":526638.0,
+                "northing":179180.0,
+                "precision":"\u00b1 METRE",
+                "length":24.38,
+                "year_known":null,
+                "sitereport":"3848",
+                "held_at":"KW",
+                "id":588227.0,
+                "length_scan_cat":"2_Y",
+                "bgs_id":588227.0,
+                "date_updated":"2013-01-07T09:38:16",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/588227",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":588227.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.1770609503211831,
+                    51.49738417895725
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ27NE826",
+                "name":"VICTORIA & ALBERT MUSEUM BH2",
+                "grid_ref":"TQ 26896 79202",
+                "easting":526896.0,
+                "northing":179202.0,
+                "precision":"\u00b1 METRE",
+                "length":8.0,
+                "year_known":null,
+                "sitereport":"2067",
+                "held_at":"KW",
+                "id":588228.0,
+                "length_scan_cat":"1_Y",
+                "bgs_id":588228.0,
+                "date_updated":"2013-01-07T09:28:26",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/588228",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":588228.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.17333835946657458,
+                    51.49752409024139
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ27NE827",
+                "name":"VICTORIA & ALBERT MUSEUM BH3",
+                "grid_ref":"TQ 26869 79195",
+                "easting":526869.0,
+                "northing":179195.0,
+                "precision":"\u00b1 METRE",
+                "length":12.0,
+                "year_known":null,
+                "sitereport":"2067",
+                "held_at":"KW",
+                "id":588229.0,
+                "length_scan_cat":"2_Y",
+                "bgs_id":588229.0,
+                "date_updated":"2013-01-07T09:24:00",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/588229",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":588229.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.17372962133913114,
+                    51.49746723639526
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ27NE828",
+                "name":"VICTORIA & ALBERT MUSEUM BH7",
+                "grid_ref":"TQ 26872 79170",
+                "easting":526872.0,
+                "northing":179170.0,
+                "precision":"\u00b1 METRE",
+                "length":8.0,
+                "year_known":null,
+                "sitereport":"2067",
+                "held_at":"KW",
+                "id":588230.0,
+                "length_scan_cat":"1_Y",
+                "bgs_id":588230.0,
+                "date_updated":"2013-01-07T09:28:26",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/588230",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":588230.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.1736954077988746,
+                    51.49724189132485
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ27NE829",
+                "name":"VICTORIA & ALBERT MUSEUM BH10",
+                "grid_ref":"TQ 26897 79150",
+                "easting":526897.0,
+                "northing":179150.0,
+                "precision":"\u00b1 METRE",
+                "length":12.0,
+                "year_known":null,
+                "sitereport":"2067",
+                "held_at":"KW",
+                "id":588231.0,
+                "length_scan_cat":"2_Y",
+                "bgs_id":588231.0,
+                "date_updated":"2013-01-07T09:28:26",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/588231",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":588231.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.1733426445930055,
+                    51.4970565474309
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ27NE830",
+                "name":"VICTORIA & ALBERT MUSEUM BH12",
+                "grid_ref":"TQ 26900 79165",
+                "easting":526900.0,
+                "northing":179165.0,
+                "precision":"\u00b1 METRE",
+                "length":11.0,
+                "year_known":null,
+                "sitereport":"2067",
+                "held_at":"KW",
+                "id":588232.0,
+                "length_scan_cat":"2_Y",
+                "bgs_id":588232.0,
+                "date_updated":"2013-01-07T09:28:26",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/588232",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":588232.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.17329406143989595,
+                    51.49719067807097
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ27NE831",
+                "name":"VICTORIA & ALBERT MUSEUM BH14",
+                "grid_ref":"TQ 26905 79190",
+                "easting":526905.0,
+                "northing":179190.0,
+                "precision":"\u00b1 METRE",
+                "length":11.0,
+                "year_known":null,
+                "sitereport":"2067",
+                "held_at":"KW",
+                "id":588233.0,
+                "length_scan_cat":"2_Y",
+                "bgs_id":588233.0,
+                "date_updated":"2013-01-07T09:28:26",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/588233",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":588233.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.17321308886298295,
+                    51.49741422908025
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ27NE832",
+                "name":"VICTORIA & ALBERT MUSEUM BH15",
+                "grid_ref":"TQ 26882 79137",
+                "easting":526882.0,
+                "northing":179137.0,
+                "precision":"\u00b1 METRE",
+                "length":18.0,
+                "year_known":null,
+                "sitereport":"2067",
+                "held_at":"KW",
+                "id":588234.0,
+                "length_scan_cat":"2_Y",
+                "bgs_id":588234.0,
+                "date_updated":"2013-01-07T09:28:26",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/588234",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":588234.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.1735632832832594,
+                    51.496943081476
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ27NE833",
+                "name":"VICTORIA & ALBERT MUSEUM BH16",
+                "grid_ref":"TQ 26888 79122",
+                "easting":526888.0,
+                "northing":179122.0,
+                "precision":"\u00b1 METRE",
+                "length":11.0,
+                "year_known":null,
+                "sitereport":"2067",
+                "held_at":"KW",
+                "id":588235.0,
+                "length_scan_cat":"2_Y",
+                "bgs_id":588235.0,
+                "date_updated":"2013-01-07T09:24:00",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/588235",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":588235.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.17348228495350848,
+                    51.49680693260047
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ27NE834",
+                "name":"VICTORIA & ALBERT MUSEUM BH17",
+                "grid_ref":"TQ 26915 79136",
+                "easting":526915.0,
+                "northing":179136.0,
+                "precision":"\u00b1 METRE",
+                "length":10.0,
+                "year_known":null,
+                "sitereport":"2067",
+                "held_at":"KW",
+                "id":588236.0,
+                "length_scan_cat":"1_Y",
+                "bgs_id":588236.0,
+                "date_updated":"2013-01-07T09:28:26",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/588236",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":588236.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.1730885131280341,
+                    51.49692669394191
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ27NE843",
+                "name":"IMPERIAL COLLEGE BH4",
+                "grid_ref":"TQ 26990 79473",
+                "easting":526990.0,
+                "northing":179473.0,
+                "precision":"\u00b1 METRE",
+                "length":7.92,
+                "year_known":"1959",
+                "sitereport":"3849",
+                "held_at":"KW",
+                "id":588245.0,
+                "length_scan_cat":"1_Y",
+                "bgs_id":588245.0,
+                "date_updated":"2013-01-07T09:38:16",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/588245",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":588245.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.17188749628667388,
+                    51.49993844789346
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ27NE844",
+                "name":"IMPERIAL COLLEGE BH5",
+                "grid_ref":"TQ 26965 79447",
+                "easting":526965.0,
+                "northing":179447.0,
+                "precision":"\u00b1 METRE",
+                "length":9.14,
+                "year_known":"1959",
+                "sitereport":"3849",
+                "held_at":"KW",
+                "id":588246.0,
+                "length_scan_cat":"1_Y",
+                "bgs_id":588246.0,
+                "date_updated":"2013-01-07T09:38:16",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/588246",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":588246.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.17225681422727787,
+                    51.49971039949945
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ27NE845",
+                "name":"IMPERIAL COLLEGE BH6",
+                "grid_ref":"TQ 26992 79426",
+                "easting":526992.0,
+                "northing":179426.0,
+                "precision":"\u00b1 METRE",
+                "length":12.19,
+                "year_known":"1959",
+                "sitereport":"3849",
+                "held_at":"KW",
+                "id":588247.0,
+                "length_scan_cat":"2_Y",
+                "bgs_id":588247.0,
+                "date_updated":"2013-01-07T09:38:16",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/588247",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":588247.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.17187560043282699,
+                    51.499515615444714
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ27NE846",
+                "name":"IMPERIAL COLLEGE BH7",
+                "grid_ref":"TQ 26968 79402",
+                "easting":526968.0,
+                "northing":179402.0,
+                "precision":"\u00b1 METRE",
+                "length":9.14,
+                "year_known":"1959",
+                "sitereport":"3849",
+                "held_at":"KW",
+                "id":588248.0,
+                "length_scan_cat":"1_Y",
+                "bgs_id":588248.0,
+                "date_updated":"2013-01-07T09:38:16",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/588248",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":588248.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.172229797296041,
+                    51.49930531640975
+                ]
+            }
+        },
+        {
+            "type":"Feature",
+            "properties":{
+                "reference":"TQ27NE847",
+                "name":"IMPERIAL COLLEGE BH8",
+                "grid_ref":"TQ 26994 79390",
+                "easting":526994.0,
+                "northing":179390.0,
+                "precision":"\u00b1 METRE",
+                "length":8.53,
+                "year_known":"1959",
+                "sitereport":"3849",
+                "held_at":"KW",
+                "id":588249.0,
+                "length_scan_cat":"1_Y",
+                "bgs_id":588249.0,
+                "date_updated":"2013-01-07T09:38:16",
+                "scan_url":"https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/588249",
+                "ags_log_url":null,
+                "water_well_ref":"N/A",
+                "scan_quality":"not Entered"
+            },
+            "id":588249.0,
+            "geometry":{
+                "type":"Point",
+                "coordinates":[
+                    -0.17185974904473553,
+                    51.49919163870192
+                ]
+            }
+        }
+    ],
+    "numberReturned":60,
+    "numberMatched":111,
+    "links":[
+        {
+            "type":"application/geo+json",
+            "rel":"self",
+            "title":"This document as GeoJSON",
+            "href":"https://ogcapi.bgs.ac.uk/collections/onshoreboreholeindex/items?f=json&bbox=-0.18077,51.49441,-0.16923,51.50159&limit=60"
+        },
+        {
+            "rel":"alternate",
+            "type":"application/ld+json",
+            "title":"This document as RDF (JSON-LD)",
+            "href":"https://ogcapi.bgs.ac.uk/collections/onshoreboreholeindex/items?f=jsonld&bbox=-0.18077,51.49441,-0.16923,51.50159&limit=60"
+        },
+        {
+            "type":"text/html",
+            "rel":"alternate",
+            "title":"This document as HTML",
+            "href":"https://ogcapi.bgs.ac.uk/collections/onshoreboreholeindex/items?f=html&bbox=-0.18077,51.49441,-0.16923,51.50159&limit=60"
+        },
+        {
+            "type":"text/csv; charset=utf-8",
+            "rel":"alternate",
+            "title":"This document as CSV",
+            "href":"https://ogcapi.bgs.ac.uk/collections/onshoreboreholeindex/items?f=csv&bbox=-0.18077,51.49441,-0.16923,51.50159&limit=60"
+        },
+        {
+            "type":"application/geo+json",
+            "rel":"next",
+            "title":"Items (next)",
+            "href":"https://ogcapi.bgs.ac.uk/collections/onshoreboreholeindex/items?f=json&offset=60&bbox=-0.18077,51.49441,-0.16923,51.50159&limit=60"
+        },
+        {
+            "type":"application/json",
+            "title":"Borehole Records",
+            "rel":"collection",
+            "href":"https://ogcapi.bgs.ac.uk/collections/onshoreboreholeindex"
+        }
+    ],
+    "timeStamp":"2026-12-24T03:07:58.713091Z"
+}
