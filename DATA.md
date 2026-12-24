@@ -33,4 +33,4 @@ Checked on 24 December 2026 by calling each service for all 13 test places. The 
 
 ## Surprises
 - The brief's Sonning Eye figures are thicknesses in the memoir, not depths.
-- At Sonning village the national map shows chalk at the surface, while Model Farm, 1.4 km away, was drilled into Reading Beds. Both are right.
+- At Sonning village the national map shows chalk at the surface, while Model Farm, about a kilometre away, was drilled into Reading Beds. Both are right.

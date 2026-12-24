@@ -140,3 +140,36 @@ describe('parsers', () => {
     expect(span(1240)).toBe('1.24 billion years');
   });
 });
+
+describe('life through time', async () => {
+  const { livingIn } = await import('../src/lib/life');
+  const ids = (...a: Parameters<typeof livingIn>) => livingIn(...a).map(l => l.id);
+  it('puts the right things in the chalk sea', () => {
+    expect(ids('chalk-sea', 72, 100.5, 43)).toEqual(expect.arrayContaining(['ammonite', 'mosasaur']));
+    expect(ids('chalk-sea', 72, 100.5, 43)).not.toContain('trilobite');
+  });
+  it('never mixes eras', () => {
+    expect(ids('muddy-sea', 48, 56, 45)).not.toContain('ammonite');
+    expect(ids('muddy-sea', 499, 506, 5)).toEqual(['trilobite']);
+    expect(ids('desert', 276, 280, 5)).toEqual([]);
+    expect(ids('braided-river', 0.13, 0.374, 51)).toContain('mammoth');
+    expect(ids('braided-river', 5, 8, 51)).not.toContain('mammoth');
+    expect(ids('swamp', 307, 315, 2)).toEqual(expect.arrayContaining(['scale-tree', 'griffinfly']));
+  });
+  it('stays quiet when the date is vague', () => expect(ids('floodplain', 66, 359, 10)).toEqual([]));
+});
+
+describe('the descent', async () => {
+  const { makeTimeline, positionAt } = await import('../src/dig/timeline');
+  for (const p of testPlaces) it(`${p.name}: goes down, never back up`, () => {
+    const c = buildColumn(rawFor(p.id)), tl = makeTimeline(c);
+    let y = -1, depth = 0;
+    for (let s = 0; s <= tl.scroll; s += 0.05) {
+      const at = positionAt(tl, s);
+      expect(at.y).toBeGreaterThanOrEqual(y); y = at.y;
+      if (at.depth !== null) { expect(at.depth).toBeGreaterThanOrEqual(depth - 1e-6); depth = at.depth; }
+    }
+    expect(tl.beats.filter(b => b.kind === 'gap').length).toBe(c.gaps.length);
+    expect(positionAt(tl, tl.scroll).depth).toBe(6371e3);
+  });
+});
