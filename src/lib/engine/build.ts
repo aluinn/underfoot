@@ -3,6 +3,7 @@ import type { BgsUnit } from './bgs50k';
 import { publishedLogs, regionalColumns, type RegionalColumn } from './columns';
 import { environmentFor, rockFromText, rockLabels } from './rocks';
 import { ageFromNames, makeAge } from './time';
+import { humanLondon } from './london';
 import type { Age, Column, Confidence, Environment, Gap, Layer, LayerKind, NearbyBorehole, Range, Rock, SourceRef, Surface } from './types';
 
 export interface MacroMapUnit { source_id: number; name: string; strat_name: string; lith: string; descrip: string; t_age: number; b_age: number; scale: string }
@@ -74,7 +75,7 @@ export function buildColumn(raw: RawData): Column {
   const layers = stack(drafts, raw, ocean);
   return {
     lat: raw.lat, lng: raw.lng, setting: ocean ? 'ocean' : 'land', elevation: raw.elevation, surface: raw.surface ?? null, layers,
-    gaps: findGaps(layers), boreholes: raw.boreholeIndex ?? [], knowledge: judge(layers, ocean, failedMaps, raw.boreholeIndex ?? []), problems,
+    gaps: findGaps(layers), human: ocean ? [] : humanLondon(raw.lat, raw.lng), boreholes: raw.boreholeIndex ?? [], knowledge: judge(layers, ocean, failedMaps, raw.boreholeIndex ?? []), problems,
   };
 }
 

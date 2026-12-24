@@ -56,6 +56,9 @@ export interface NearbyBorehole {
   scanUrl: string | null; digital: boolean;
 }
 
+/** Something people put, or left, underground. */
+export interface Human { kind: 'roman' | 'river' | 'tube'; title: string; text: string; depth: number | null; date: string; source: SourceRef; more: string }
+
 export type Knowledge = 'good' | 'some' | 'little';
 
 export interface Column {
@@ -66,6 +69,7 @@ export interface Column {
   surface: Surface | null;
   layers: Layer[];
   gaps: Gap[];
+  human: Human[];
   boreholes: NearbyBorehole[];
   knowledge: { level: Knowledge; text: string };
   problems: string[];

@@ -10,7 +10,7 @@ const decode = (s: string) => s.replace(/&#(\d+);/g, (_, n) => String.fromCharCo
 const real = (s: string | undefined) => (!s || /^(not applicable|not defined|no parent|null|\s*)$/i.test(s) ? '' : s.trim());
 
 const minor = new Set(['And', 'Of', 'The', 'With', 'In']);
-export const tidyName = (s: string) => s.replace(/\s*\(Undifferentiated\)/i, '').split(' ')
+export const tidyName = (s: string) => s.replace(/\s*\(Undifferentiated\)/i, '').replace(/,\s*\d+[A-Za-z]?$/, '').split(' ')
   .map((w, i) => (i && minor.has(w) ? w.toLowerCase() : w)).join(' ').trim()
   .replace(/\s+(Member|Formation)$/, '').replace(/^(\w+), (\w+)$/, (_, a, b) => `${b} ${a.toLowerCase()}`);
 
