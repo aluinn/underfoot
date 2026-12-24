@@ -25,7 +25,7 @@ export function Dig({ column, sound, children, paused }: { column: Column | null
   const deep = useRef<HTMLSpanElement>(null), date = useRef<HTMLSpanElement>(null), mark = useRef<HTMLSpanElement>(null), number = useRef<HTMLSpanElement>(null);
   const [beat, setBeat] = useState<{ i: number; b: Beat } | null>(null), [detail, setDetail] = useState<Layer | null>(null), [broken, setBroken] = useState(false);
   const [lats, setLats] = useState<Record<string, number | null>>({});
-  const tl = useMemo<Timeline>(() => (column ? makeTimeline(column) : { beats: [{ kind: 'today', layer: null, gap: null, y0: 0, y1: 5, s0: 0, s1: 1 }], height: 5, scroll: 0, layers: [] }), [column]);
+  const tl = useMemo<Timeline>(() => (column ? makeTimeline(column) : { beats: [{ kind: 'today', layer: null, gap: null, y0: 0, y1: 5, s0: 0, s1: 1 }], height: 5, scroll: 0, layers: [], surface: 'grass', latitude: 50 }), [column]);
   const live = useRef({ tl, s: 0, hum: null as Hum | null, paused }); live.current.tl = tl; live.current.paused = paused;
   const reduced = useRef(false);
 

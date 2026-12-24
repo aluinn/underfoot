@@ -20,13 +20,13 @@ h1, h2, h3 { font-weight: 800; line-height: .94; text-wrap: balance; letter-spac
 .words { position: fixed; z-index: 5; left: var(--pad); right: 64px; bottom: calc(var(--bottom) + 116px); pointer-events: none; text-shadow: 0 1px 22px rgb(0 0 0 / .55); }
 .words > * { pointer-events: auto; }
 .words h2 { font-size: clamp(34px, 11.2vw, 84px); font-stretch: calc(64% + var(--press, 0) * 61%); font-weight: calc(700 + var(--press, 0) * 200); overflow-wrap: break-word; }
-.words p { margin-top: 10px; font-size: 17px; max-width: 32ch; color: var(--bone); }
+.words p { margin-top: 10px; font-size: 17px; max-width: 32ch; color: var(--bone); text-wrap: pretty; }
 .words .aside { color: var(--dust); }
 .plate { animation: rise .7s cubic-bezier(.2,.7,.2,1) both; }
 @keyframes rise { from { opacity: 0; transform: translateY(14px); } }
 
 .gauge { position: fixed; z-index: 5; left: var(--pad); right: 64px; bottom: var(--bottom); display: grid; gap: 8px; pointer-events: none; text-shadow: 0 1px 18px rgb(0 0 0 / .6); }
-.gauge .deep { font-size: clamp(50px, 15vw, 104px); font-weight: 800; font-stretch: calc(64% + var(--press, 0) * 61%); line-height: .86; letter-spacing: -.03em; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.gauge .deep { font-size: calc(clamp(50px, 15vw, 104px) * (1 - .27 * var(--press, 0))); font-weight: 800; font-stretch: calc(64% + var(--press, 0) * 61%); line-height: .86; letter-spacing: -.03em; font-variant-numeric: tabular-nums; white-space: nowrap; }
 .gauge .deep small { font-size: .42em; letter-spacing: 0; margin-left: .08em; }
 .gauge .deep.lost { font-size: 26px; letter-spacing: -.01em; line-height: 1; }
 .gauge .date { font-size: 21px; font-weight: 650; line-height: 1.1; }
@@ -70,6 +70,6 @@ h1, h2, h3 { font-weight: 800; line-height: .94; text-wrap: balance; letter-spac
 .find input::placeholder { color: #a2988a; }
 .note { font-size: 15px; } .warn { color: #ffd489 !important; }
 
-@media (min-width: 800px) { :root { --pad: 44px; } .words, .gauge { right: 110px; } .words h2 { max-width: 13ch; font-size: clamp(60px, 7vw, 112px); } .strip { right: 24px; } .words p { font-size: 19px; } .sheet { align-items: center; } .sheet > section { border-radius: 12px; } }
+@media (min-width: 800px) { :root { --pad: 44px; } .words, .gauge { right: 110px; } .words { bottom: calc(var(--bottom) + 156px); } .words h2 { max-width: 13ch; font-size: clamp(60px, 7vw, 112px); } .strip { right: 24px; } .words p { font-size: 19px; } .sheet { align-items: center; } .sheet > section { border-radius: 12px; } }
 @media (max-height: 560px) { .words { bottom: calc(var(--bottom) + 70px); } .words h2 { font-size: 34px; } .gauge .deep { font-size: 46px; } .words p { margin-top: 4px; font-size: 15px; } }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
