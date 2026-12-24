@@ -35,7 +35,7 @@ export const urls = {
     action: 'query', format: 'json', formatversion: 2, generator: 'geosearch', ggscoord: `${lat}|${lng}`, ggsradius: radius, ggslimit: 40,
     prop: 'coordinates|pageprops|description|extracts|info', ppprop: 'wikibase_item', exintro: 1, explaintext: 1, exsentences: 2, exlimit: 20, colimit: 50, inprop: 'url',
   })}`,
-  wikidata: (ids: string[]) => `https://www.wikidata.org/w/api.php?${q({ action: 'wbgetentities', format: 'json', ids: ids.slice(0, 50).join('|'), props: 'claims|sitelinks', languages: 'en' })}`,
+  wikidata: (ids: string[]) => `https://www.wikidata.org/w/api.php?${q({ action: 'wbgetentities', format: 'json', ids: ids.slice(0, 50).join('|'), props: 'claims|sitelinks', })}`,
   fossils(lat: number, lng: number, km = 15) {
     const b = box(lat, lng, km * 1000);
     return `https://paleobiodb.org/data1.2/occs/list.json?${q({ lngmin: f(b.w), lngmax: f(b.e), latmin: f(b.s), latmax: f(b.n), show: 'coords,class,strat', limit: 150 })}`;

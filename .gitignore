@@ -6,3 +6,6 @@ next-env.d.ts
 .DS_Store
 .vercel
 .claude
+
+# copied from maplibre-gl before dev and build
+public/map-worker.mjs

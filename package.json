@@ -7,6 +7,9 @@
     "node": ">=20.9"
   },
   "scripts": {
+    "map-worker": "node scripts/copy-map-worker.mjs",
+    "predev": "npm run -s map-worker",
+    "prebuild": "npm run -s map-worker",
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
