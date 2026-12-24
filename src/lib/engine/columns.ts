@@ -20,12 +20,12 @@ const hole = (id: string, name: string, ref: string, year: string, rows: [number
 
 export const publishedLogs = [
   // The memoir gives thicknesses; depths here are those added up from the surface.
-  hole('sonning-eye', 'Sonning Eye borehole', 'SU 7420 7580', '', [
+  { ...hole('sonning-eye', 'Sonning Eye borehole', 'SU 7420 7580', '', [
     [0, 165.6, 'chalk', 'CK', 'Chalk'],
     [165.6, 213.6, 'greensand', 'UGS', 'Calcareous siltstones, silty clays and glauconitic, silty sandstones'],
     [213.6, 315.6, 'clay', 'GLT', 'Blue-grey to pale grey shale over dark grey to black silty shale'],
     [315.6, 321.6, 'greensand', 'LGS', 'Greenish grey, glauconitic, muddy sandstones and silts'],
-  ]),
+  ]), reached: 'Devonian rocks' },
   hole('long-ait', 'Long Ait, Sonning', 'SU 7609 7672', '1973', [
     [0, 3.1, 'clay', 'ALV', 'Soil and clay'], [3.1, 7.2, 'gravel', 'RTD', 'Flint gravel'], [7.2, 7.7, 'chalk', 'CK', 'Chalk'],
   ]),

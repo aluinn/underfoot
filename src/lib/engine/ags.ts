@@ -3,7 +3,9 @@ import { rockFromLog } from './rocks';
 import type { Rock } from './types';
 
 export interface LogInterval { top: number; base: number; desc: string; code: string; rock: Rock }
-export interface BoreholeLog { id: string; name: string; lat: number; lng: number; depth: number; intervals: LogInterval[]; year?: string }
+export interface BoreholeLog { id: string; name: string; lat: number; lng: number; depth: number; intervals: LogInterval[]; year?: string;
+  /** Set when the hole is known to have gone right through its last layer into this one. */
+  reached?: string }
 
 const cells = (line: string) => [...line.matchAll(/"((?:[^"]|"")*)"/g)].map(m => m[1].replace(/""/g, '"'));
 

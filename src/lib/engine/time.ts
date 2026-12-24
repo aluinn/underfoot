@@ -62,6 +62,7 @@ export function ageLabel(young: number, old: number): string {
   }
   if (old >= 1000) {
     const unit = (v: number) => trim(v / 1000, 2);
+    if (unit(young) === unit(old)) return `${unit(old)} billion years ago`;
     return young < 1000 ? `${trim(young)} million–${unit(old)} billion years ago` : `${unit(young)}–${unit(old)} billion years ago`;
   }
   const d = old < 10 ? 1 : 0;

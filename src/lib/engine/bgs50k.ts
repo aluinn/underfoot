@@ -11,7 +11,8 @@ const real = (s: string | undefined) => (!s || /^(not applicable|not defined|no 
 
 const minor = new Set(['And', 'Of', 'The', 'With', 'In']);
 export const tidyName = (s: string) => s.replace(/\s*\(Undifferentiated\)/i, '').split(' ')
-  .map((w, i) => (i && minor.has(w) ? w.toLowerCase() : w)).join(' ').trim();
+  .map((w, i) => (i && minor.has(w) ? w.toLowerCase() : w)).join(' ').trim()
+  .replace(/\s+(Member|Formation)$/, '').replace(/^(\w+), (\w+)$/, (_, a, b) => `${b} ${a.toLowerCase()}`);
 
 export function parseFeatureInfo(xml: string): BgsUnit[] {
   if (/ServiceException/.test(xml)) throw new Error('BGS map returned an error');

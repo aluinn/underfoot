@@ -98,7 +98,7 @@ export function environmentFor({ rock, text, old, region }: EnvClues): Environme
   if (has(/deep.?marine|turbidit|pelagic|abyssal/)) return 'deep-sea';
   if (has(/\breef|coral|warm shallow|carbonate sea|tropical sea/)) return 'warm-sea';
   if (rock === 'limestone' || rock === 'dolomite') return has(/non-marine|lacustrine/) ? 'lake' : 'warm-sea';
-  if (has(/delta|estuar|coastal|lagoon|tidal|foreshore|shoreline|beach/)) return 'coast';
+  if (has(/delta|estuar|coastal(?!\s+plain)|lagoon|tidal|foreshore|shoreline|beach/)) return 'coast';
   if (has(/marine|\bsea\b|seas\b|offshore|shelf/) && !has(/non-marine/)) {
     return ['clay', 'mudstone', 'shale', 'silt', 'siltstone'].includes(rock) ? 'muddy-sea' : 'sandy-sea';
   }

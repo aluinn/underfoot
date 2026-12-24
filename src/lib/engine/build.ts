@@ -1,7 +1,6 @@
 import { mergeIntervals, nearestLog, type BoreholeLog, type LogUnit } from './ags';
 import type { BgsUnit } from './bgs50k';
 import { publishedLogs, regionalColumns, type RegionalColumn } from './columns';
-import { distance } from './geo';
 import { environmentFor, rockFromText, rockLabels } from './rocks';
 import { ageFromNames, makeAge } from './time';
 import type { Age, Column, Confidence, Environment, Gap, Layer, LayerKind, NearbyBorehole, Range, Rock, SourceRef } from './types';
@@ -74,7 +73,7 @@ export function buildColumn(raw: RawData): Column {
   const layers = stack(drafts, raw, ocean);
   return {
     lat: raw.lat, lng: raw.lng, setting: ocean ? 'ocean' : 'land', elevation: raw.elevation, layers,
-    gaps: findGaps(layers), boreholes: raw.boreholeIndex ?? [], knowledge: judge(layers, ocean, failedMaps), problems,
+    gaps: findGaps(layers), boreholes: raw.boreholeIndex ?? [], knowledge: judge(layers, ocean, failedMaps, raw.boreholeIndex ?? []), problems,
   };
 }
 
@@ -92,9 +91,14 @@ function landDrafts(raw: RawData): Draft[] {
   if (!near) return [...cover, ...(below.length ? below : beds)];
 
   const source: SourceRef = { ...('source' in near.log ? (near.log as unknown as { source: SourceRef }).source : S.ags), note: `${near.log.name}, ${Math.round(near.distance)} m away` };
-  const measured = mergeIntervals(near.log.intervals).map(u => fromLog(u, source, [...beds, ...below], cover));
+  const units = mergeIntervals(near.log.intervals);
+  const loose = units.findLastIndex(u => ['gravel', 'peat', 'made-ground', 'soil', 'till'].includes(u.rock) && u.top < 30);
+  // Clay lying on top of river gravel is not the bedrock clay, whatever the map says is below.
+  const measured = units.map((u, i) => fromLog(u, source, i > loose ? [...below, ...beds] : [], cover));
   const deepest = measured.at(-1)!;
   const rest = below.length ? below : beds;
+  const reached = near.log.reached ? rest.findIndex(d => d.name === near.log.reached) : -1;
+  if (reached >= 0) return [...measured, ...rest.slice(reached)];
   let k = rest.findIndex(d => sameUnit(d, deepest));
   const matched = k >= 0;
   if (!matched) k = rest.findIndex(d => d.age && deepest.age && d.age.young >= deepest.age.young);
@@ -126,7 +130,7 @@ function fromLog(u: LogUnit, source: SourceRef, known: Draft[], cover: Draft[]):
     age: human ? null : age, thickness: { min: u.base - u.top, typ: u.base - u.top, max: u.base - u.top }, fixed: { top: u.top, base: u.base },
     confidence: 'measured', depthConfidence: 'measured',
     environment: code?.env ?? match?.environment ?? environmentFor({ rock: u.rock, text: '', young: age?.young ?? 0, old: age?.old ?? 0, region: 'britain' }),
-    kind: human || (age && age.old < 2.6) || (soilish && !age) ? 'superficial' : 'bedrock', source,
+    kind: human || (age && age.old < 2.6) || !age ? 'superficial' : 'bedrock', source,
     uncertainty: match ? `Drilled and logged. The name comes from the geology map.` : 'Drilled and logged.',
   };
 }
@@ -137,14 +141,17 @@ function fromBgs(units: BgsUnit[], thickness: Record<string, Range | null>): Dra
   return [...units].sort((a, b) => rank(a) - rank(b)).map(u => {
     const bed = rank(u) === 3;
     const age = ageFromNames(u.youngest, u.oldest);
-    const rock = rank(u) === 0 ? 'made-ground' : rockFromText(`${u.rockName} ${u.category}`);
+    const rock = rank(u) === 0 ? 'made-ground' : !bed && /gravel/i.test(u.rockName) ? 'gravel' : rockFromText(`${u.rockName} ${u.category}`);
+    // The short "setting" is specific. The long text lists every possibility, so it only fills in.
+    const clues = { rock, young: age?.young ?? 0, old: age?.old ?? 0, region: 'britain' as const };
+    const bySetting = environmentFor({ ...clues, text: u.setting });
     const t = thickness[u.code] ?? null;
     return {
       name: rank(u) === 0 ? 'Made ground' : u.name || u.rockName, rock, rockLabel: u.rockName ? sentence(u.rockName.toLowerCase()) : undefined,
       description: u.environment ? firstSentence(u.environment) : undefined, age,
       // A unit at the surface may have lost its top, so the published figure is a ceiling.
       thickness: t && (bed ? { min: 0, typ: t.max / 2, max: t.max } : t), confidence: 'mapped' as const, depthConfidence: t ? 'estimated' as const : 'unknown' as const,
-      environment: environmentFor({ rock, text: `${u.setting} ${u.environment}`, young: age?.young ?? 0, old: age?.old ?? 0, region: 'britain' }),
+      environment: bySetting !== 'unknown' ? bySetting : environmentFor({ ...clues, text: u.environment.replace(/\(if in a coastal setting\)|or estuary/g, '') }),
       kind: bed ? 'bedrock' as const : 'superficial' as const, source: { ...S.bgsMap, note: u.lexiconUrl || undefined }, codes: undefined,
       uncertainty: t ? `Mapped here. Published thickness ${m(t.min)} to ${m(t.max)} m${bed ? ', less whatever has worn away' : ''}.` : 'Mapped here. Thickness not recorded.',
     };
@@ -155,7 +162,10 @@ const scaleRank = ['tiny', 'small', 'medium', 'large'];
 
 function macroName(u: MacroMapUnit): string {
   const n = (u.name || u.strat_name || u.lith || 'Unnamed rock').replace(/^Igneous: extrusive;.*mafic$/i, 'Basalt').replace(/\bPalaeocene\b/, 'Paleocene');
-  return sentence(n.replace(/\s*\(.*?\)\s*/g, ' ').split(/;|:/)[0].trim());
+  const short = n.replace(/\s*\(.*?\)\s*/g, ' ').split(/;|:/)[0].trim().replace(/^(\w+), (\w+)$/, (_, a, b) => `${b} ${a.toLowerCase()}`).replace(/sedimentary$/i, 'sedimentary rock');
+  if (short.length <= 40) return sentence(short);
+  const rock = rockFromText(u.lith);
+  return rock === 'sedimentary' ? (u.b_age < 2.6 ? 'Loose sediment' : 'Sedimentary rock') : rockLabels[rock];
 }
 
 function fromMacroMap(units: MacroMapUnit[]): Draft[] {
@@ -188,7 +198,7 @@ function regional(col: RegionalColumn, bed: Draft | undefined, raw: RawData): Dr
     // Under a mapped surface some of the top unit has worn away: 0 to its published maximum.
     const thickness = t && atTop ? { min: 0, typ: t.max / 2, max: t.max } : t;
     return {
-      name: u.name, rock: u.rock, description: u.description, age: atTop && bed.age ? bed.age : makeAge(u.young, u.old), thickness,
+      name: u.name, rock: u.rock, description: u.description, age: atTop && bed.age ? makeAge(bed.age.young, Math.max(bed.age.old, u.old)) : makeAge(u.young, u.old), thickness,
       confidence: atTop ? 'mapped' : 'estimated', depthConfidence: thickness ? 'estimated' : 'unknown', environment: u.environment, kind: 'bedrock',
       source: atTop ? { ...bed.source, note: u.source.name } : u.source, codes: u.codes.source,
       uncertainty: [atTop ? 'Mapped here.' : `Typical for ${col.name}.`, u.note ?? (t ? `Published thickness ${m(t.min)} to ${m(t.max)} m${atTop ? ', less whatever has worn away' : ''}.` : 'Thickness not recorded.')].join(' '),
@@ -199,9 +209,9 @@ function regional(col: RegionalColumn, bed: Draft | undefined, raw: RawData): Dr
 function macroColumn(raw: RawData, bed: Draft | undefined): Draft[] {
   const units = raw.macroColumn ?? [];
   if (!units.length) return [];
-  const older = [...units].sort((a, b) => a.t_age - b.t_age).filter(u => !bed?.age || u.b_age > bed.age.young + 0.01);
-  const named = bed ? older.findIndex(u => key(u.unit_name) && key(u.unit_name).slice(0, 6) === key(bed.name).slice(0, 6)) : -1;
-  const list = named >= 0 ? older.slice(named) : older.filter(u => !bed?.age || u.t_age >= bed.age.old - 0.01);
+  const sorted = [...units].sort((a, b) => a.t_age - b.t_age);
+  const named = bed ? sorted.findIndex(u => key(u.unit_name) && key(u.unit_name).slice(0, 6) === key(bed.name).slice(0, 6)) : -1;
+  const list = named >= 0 ? sorted.slice(named) : sorted.filter(u => !bed?.age || u.t_age >= bed.age.old - 0.01);
   const out: Draft[] = named >= 0 || !bed ? [] : [bed];
   for (const [i, u] of list.entries()) {
     const liths = u.lith.map(l => [...(l.atts ?? []), l.name].join(' ')).join(', '), envs = u.environ.map(e => `${e.name} ${e.class ?? ''}`).join(', ');
@@ -280,19 +290,19 @@ export function findGaps(layers: Layer[]): Gap[] {
   const gaps: Gap[] = [];
   for (let i = 1; i < dated.length; i++) {
     const a = dated[i - 1], b = dated[i], missing = b.age!.young - a.age!.old;
-    if (missing >= 2) gaps.push({ afterId: a.id, beforeId: b.id, fromMa: a.age!.old, toMa: b.age!.young, years: missing * 1e6, approximate: a.confidence !== 'measured' || b.confidence !== 'measured' });
+    if (missing >= Math.max(2, b.age!.young * 0.02)) gaps.push({ afterId: a.id, beforeId: b.id, fromMa: a.age!.old, toMa: b.age!.young, years: missing * 1e6, approximate: a.confidence !== 'measured' || b.confidence !== 'measured' });
   }
   return gaps;
 }
 
-function judge(layers: Layer[], ocean: boolean, failed: boolean): Column['knowledge'] {
+function judge(layers: Layer[], ocean: boolean, failed: boolean, holes: NearbyBorehole[]): Column['knowledge'] {
   if (failed) return { level: 'little', text: 'The geology maps did not load, so this is only the general structure of the Earth.' };
   if (ocean) return { level: 'little', text: 'We know how deep the water is. Almost nothing below it has been recorded here.' };
   const known = layers.filter(l => l.kind === 'bedrock' || l.kind === 'superficial');
   if (!known.length) return { level: 'little', text: 'We don’t know much here. No open geology map we use covers this spot.' };
   if (known.some(l => l.confidence === 'measured')) return { level: 'good', text: 'Someone has drilled right by here.' };
-  if (known.filter(l => l.base !== null).length >= 3) return { level: 'some', text: 'Nobody has drilled here that we know of. This is the usual stack for the area.' };
-  return { level: 'little', text: 'We don’t know much here. A map names the rock at the surface, and little else.' };
+  const close = holes.filter(h => h.distance <= VERY_CLOSE).length;
+  const drilled = close ? `${close === 1 ? 'A borehole was' : `${close}${holes.length >= 60 ? ' or more' : ''} boreholes were`} drilled close by, but the records are scans we can’t read.` : '';
+  if (known.length >= 3) return { level: 'some', text: `${drilled || 'We found no borehole here.'} This is the usual stack for the area.` };
+  return { level: 'little', text: `We don’t know much here. A map names the rock at the surface, and little else.${drilled ? ` ${drilled}` : ''}` };
 }
-
-export const withinReach = (at: { lat: number; lng: number }, p: { lat: number; lng: number }) => distance(at, p) <= VERY_CLOSE;
