@@ -4,11 +4,15 @@ import type { DigEngine } from '@/dig/engine';
 import { Hum } from '@/dig/sound';
 import { depthText, makeTimeline, positionAt, type Beat, type Position, type Timeline } from '@/dig/timeline';
 import { fetchAncient } from '@/lib/client';
+import { rockLabels } from '@/lib/engine/rocks';
 import type { Column, Confidence, Human, Layer } from '@/lib/engine/types';
 import { span, when } from '@/lib/engine/time';
 import { livingIn, sceneTitle } from '@/lib/life';
 import { looks } from '@/three/materials';
 import { Sheet } from './Sheet';
+
+/** The map's own word for the rock, unless plain English has a better one. */
+const plainRock = (l: Layer) => (l.rock === 'till' ? rockLabels.till : l.rockLabel);
 
 export const sureness: Record<Confidence, { label: string; about: string }> = {
   measured: { label: 'Measured', about: 'A borehole was drilled within 150 m of here, and someone wrote down what came up.' },
@@ -20,7 +24,7 @@ export const sureness: Record<Confidence, { label: string; about: string }> = {
 const latText = (v: number | null | undefined) => (v === null || v === undefined ? '' : Math.abs(v) < 2 ? 'On the equator' : `At ${Math.round(Math.abs(v))}° ${v > 0 ? 'north' : 'south'}`);
 const list = (a: string[]) => { const s = a.length > 1 ? `${a.slice(0, -1).join(', ')} and ${a.at(-1)}` : a[0] ?? ''; return s.charAt(0).toUpperCase() + s.slice(1); };
 
-export function Dig({ column, sound, children, paused }: { column: Column | null; sound: boolean; paused: boolean; children?: React.ReactNode }) {
+export function Dig({ onSave, column, sound, children, paused }: { onSave: () => void; column: Column | null; sound: boolean; paused: boolean; children?: React.ReactNode }) {
   const canvas = useRef<HTMLCanvasElement>(null), engine = useRef<DigEngine | null>(null), root = useRef<HTMLDivElement>(null);
   const deep = useRef<HTMLSpanElement>(null), date = useRef<HTMLSpanElement>(null), mark = useRef<HTMLSpanElement>(null), number = useRef<HTMLSpanElement>(null);
   const [beat, setBeat] = useState<{ i: number; b: Beat } | null>(null), [detail, setDetail] = useState<Layer | null>(null), [broken, setBroken] = useState(false), [people, setPeople] = useState<Human | null>(null);
@@ -102,7 +106,7 @@ export function Dig({ column, sound, children, paused }: { column: Column | null
     </div>}
     {(b?.kind === 'rock' || b?.kind === 'water') && l && <div className="words plate" key={`r${i}`}>
       <h2>{l.name}</h2>
-      {l.kind === 'unknown' || l.kind === 'deep' ? <p>{l.description}</p> : !l.name.toLowerCase().includes(l.rockLabel.toLowerCase()) && <p>{l.rockLabel}</p>}
+      {l.kind === 'unknown' || l.kind === 'deep' ? <p>{l.description}</p> : !l.name.toLowerCase().includes(plainRock(l).toLowerCase()) && <p>{plainRock(l)}</p>}
       <button className={`sure ${l.kind === 'unknown' ? 'unknown' : l.confidence}`} onClick={() => setDetail(l)}><i /><u>{l.kind === 'unknown' ? 'Unknown' : sureness[l.confidence].label}</u></button>
     </div>}
     {b?.kind === 'gap' && b.gap && <div className="gapcard" key={`g${i}`}>
@@ -110,7 +114,7 @@ export function Dig({ column, sound, children, paused }: { column: Column | null
       <p>No rock from that time is left here. It wore away, or never formed.</p>
       <div className="row"><button className="btn quiet" onClick={() => go(b.s1 + 0.05)}>Skip ahead</button></div>
     </div>}
-    {b?.kind === 'end' && <div className="words plate" key="end"><h2>The centre</h2><p>Everything you have ever known is above you.</p><div className="row"><button className="btn" onClick={() => scrollTo(0, 0)}>Back to the surface</button></div></div>}
+    {b?.kind === 'end' && <div className="words plate" key="end"><h2>The centre</h2><p>Everything you have ever known is above you.</p><div className="row"><button className="btn" onClick={onSave}>Save this core</button><button className="btn quiet" onClick={() => scrollTo(0, 0)}>Back to the surface</button></div></div>}
 
     {column && b?.kind !== 'gap' && b?.kind !== 'today' && b?.kind !== 'skin' && <div className="gauge" aria-hidden="true"><span className="date" ref={date} /><span className="deep" ref={deep} /></div>}
     {column && <div className="strip" role="slider" tabIndex={0} aria-label="Depth" aria-valuemin={0} aria-valuemax={tl.beats.length - 1} aria-valuenow={i} aria-valuetext={b?.human?.title ?? l?.name ?? (b?.kind === 'gap' ? `${span(b.gap!.years / 1e6)} missing` : b?.kind ?? '')}

@@ -28,7 +28,7 @@ h1, h2, h3 { font-weight: 800; line-height: .94; text-wrap: balance; letter-spac
 .gauge { position: fixed; z-index: 5; left: var(--pad); right: 64px; bottom: var(--bottom); display: grid; gap: 8px; pointer-events: none; text-shadow: 0 1px 18px rgb(0 0 0 / .6); }
 .gauge .deep { font-size: calc(clamp(50px, 15vw, 104px) * (1 - .27 * var(--press, 0))); font-weight: 800; font-stretch: calc(64% + var(--press, 0) * 61%); line-height: .86; letter-spacing: -.03em; font-variant-numeric: tabular-nums; white-space: nowrap; }
 .gauge .deep small { font-size: .42em; letter-spacing: 0; margin-left: .08em; }
-.gauge .deep.lost { font-size: 26px; letter-spacing: -.01em; line-height: 1; }
+.gauge .deep.lost { color: #ffd489; font-size: 26px; letter-spacing: -.01em; line-height: 1; }
 .gauge .date { font-size: 21px; font-weight: 650; line-height: 1.1; }
 
 .sure { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; font-weight: 600; font-size: 15px; }
@@ -90,7 +90,7 @@ h1, h2, h3 { font-weight: 800; line-height: .94; text-wrap: balance; letter-spac
 .walking .bar { background: linear-gradient(rgb(10 8 7 / .72), transparent); }
 @media (min-width: 800px) { .walk { grid-template: 1fr / 1fr minmax(400px, 34vw); } .under { padding-top: calc(var(--top) + 70px); } }
 
-.layers { list-style: none; padding: 0; margin-top: 12px; } .layers button { width: 100%; min-height: 56px; display: flex; gap: 14px; align-items: stretch; } .layers i { width: 26px; flex: none; box-shadow: inset 5px 0 6px -3px rgb(255 255 255 / .4), inset -6px 0 6px -3px rgb(0 0 0 / .5); } .layers span { padding: 8px 0; } .layers b { display: block; font-weight: 650; font-size: 18px; color: var(--bone); } .layers small { font-size: 14px; } .lost { padding: 10px 0 10px 40px; color: #ffd489 !important; font-size: 15px; }
+.layers { list-style: none; padding: 0; margin-top: 12px; } .layers button { width: 100%; min-height: 56px; display: flex; gap: 14px; align-items: stretch; } .layers i { width: 26px; flex: none; box-shadow: inset 5px 0 6px -3px rgb(255 255 255 / .4), inset -6px 0 6px -3px rgb(0 0 0 / .5); } .layers span { padding: 8px 0; } .layers b { display: block; font-weight: 650; font-size: 18px; color: var(--bone); } .layers small { font-size: 14px; } .layers .lost { padding: 10px 0 10px 40px; color: #ffd489 !important; font-size: 15px; }
 .scan { display: block; padding: 10px 0; border-top: 1px solid var(--line); font-weight: 650; } .scan small { display: block; font-weight: 400; font-size: 14px; color: var(--dust); }
 
 /* Look down */
@@ -99,3 +99,7 @@ h1, h2, h3 { font-weight: 800; line-height: .94; text-wrap: balance; letter-spac
 .tags div { position: absolute; left: 0; top: 0; text-align: center; pointer-events: none; text-shadow: 0 1px 3px #000, 0 0 16px #000; white-space: nowrap; opacity: 0; } .tags b { display: block; font-size: 21px; font-stretch: 76%; font-weight: 800; line-height: 1; } .tags span { font-size: 14px; }
 .honest { position: absolute; left: 0; right: 0; top: 0; padding: calc(var(--top) + 4px) var(--pad) 26px; font-size: 15px; text-shadow: 0 1px 4px #000; background: linear-gradient(rgb(8 6 5 / .75), transparent); pointer-events: none; }
 .lookbar { position: absolute; left: 0; right: 0; bottom: 0; padding: 30px var(--pad) calc(var(--bottom) + 4px); background: linear-gradient(transparent, rgb(8 6 5 / .8)); display: grid; gap: 10px; } .lookbar > div { display: flex; gap: 10px; } .lookbar p { font-weight: 650; color: #ffd489; text-shadow: 0 1px 4px #000; }
+
+/* Cores */
+.cores { list-style: none; padding: 0; margin-top: 12px; } .cores li { display: flex; align-items: center; justify-content: space-between; gap: 10px; border-top: 1px solid var(--line); padding: 10px 0; } .cores .open { display: flex; align-items: center; gap: 16px; min-height: 84px; flex: 1; min-width: 0; } .cores i { width: 26px; height: 84px; border-radius: 6px; flex: none; box-shadow: inset 6px 0 6px -3px rgb(255 255 255 / .35), inset -7px 0 7px -3px rgb(0 0 0 / .55); } .cores b { font-size: 20px; font-stretch: 82%; color: var(--bone); } .cores li > div { display: grid; } .cores li > div button { min-height: 44px; padding: 0 6px; text-decoration: underline; text-underline-offset: .2em; }
+.preview { display: grid; place-items: center; min-height: 320px; margin-top: 12px; } .preview img { max-width: 100%; max-height: 52svh; box-shadow: 0 10px 40px rgb(0 0 0 / .5); }
