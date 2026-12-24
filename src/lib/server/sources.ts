@@ -5,6 +5,7 @@ import type { MacroColumnUnit, MacroMapUnit, RawData } from '../engine/build';
 import { distance, inBritainBox } from '../engine/geo';
 import { lexiconThicknessText, thicknessRange } from '../engine/lexicon';
 import type { NearbyBorehole, Range } from '../engine/types';
+import { landCover } from './landcover';
 import { getBytes, getJson, getText } from './http';
 import { urls } from './urls';
 
@@ -34,7 +35,7 @@ const settle = async <T>(p: Promise<T>): Promise<T | null> => p.catch(() => null
 
 export async function gather(lat: number, lng: number): Promise<RawData> {
   const gb = inBritainBox(lat, lng);
-  const [logs, boreholeIndex, bgs, macroMap, macroColumn, elevation, crust] = await Promise.all([
+  const [logs, boreholeIndex, bgs, macroMap, macroColumn, elevation, crust, surface] = await Promise.all([
     gb ? settle(boreholeLogs(lat, lng)) : [],
     gb ? settle(getJson<{ features: IndexFeature[] }>(urls.boreholeIndex(lat, lng), { service: 'BGS borehole index', timeout: 9000 }).then(j => parseBoreholeIndex(j, lat, lng))) : [],
     gb ? settle(getText(urls.bgsMap(lat, lng), { service: 'BGS map' }).then(parseFeatureInfo)) : [],
@@ -42,8 +43,9 @@ export async function gather(lat: number, lng: number): Promise<RawData> {
     settle(getJson<{ success: { data: MacroColumnUnit[] } }>(urls.macroColumn(lat, lng), { service: 'Macrostrat' }).then(j => j.success.data)),
     settle(getJson<{ results: { elevation: number }[] }>(urls.elevation(lat, lng), { service: 'Sea depth' }).then(parseElevation)),
     settle(getText(urls.crust(lat, lng), { service: 'Crust model' }).then(parseCrust)),
+    settle(landCover(lat, lng)),
   ]);
-  return { lat, lng, logs, boreholeIndex, bgs, macroMap, macroColumn, elevation, crust, thickness: await thicknesses(bgs ?? []) };
+  return { lat, lng, logs, boreholeIndex, bgs, macroMap, macroColumn, elevation, crust, surface, thickness: await thicknesses(bgs ?? []) };
 }
 
 async function thicknesses(units: BgsUnit[]): Promise<Record<string, Range | null>> {

@@ -19,6 +19,6 @@ export function rawFor(id: string): RawData {
     boreholeIndex: json('borehole-index.json') ? parseBoreholeIndex(json('borehole-index.json'), p.lat, p.lng) : [],
     thickness: Object.fromEntries(bgs.map(u => [u.code, thicknessRange(lexiconThicknessText(read(`lexicon/${u.code}.html`)))])),
     macroMap: json('macrostrat-map.json').success.data, macroColumn: json('macrostrat-column.json').success.data,
-    elevation: parseElevation(json('elevation.json')), crust: parseCrust(read(`${id}/crust.txt`)),
+    elevation: parseElevation(json('elevation.json')), crust: parseCrust(read(`${id}/crust.txt`)), surface: (read(`${id}/surface.txt`) || null) as RawData['surface'],
   };
 }

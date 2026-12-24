@@ -1,4 +1,4 @@
-import type { Column, Gap, Layer } from '@/lib/engine/types';
+import type { Column, Gap, Layer, Surface } from '@/lib/engine/types';
 
 /** One stretch of the descent. World units run downwards; scroll is in screen heights. */
 export type Beat = {
@@ -7,7 +7,7 @@ export type Beat = {
   y0: number; y1: number; s0: number; s1: number;
 };
 
-export interface Timeline { beats: Beat[]; height: number; scroll: number; layers: Layer[] }
+export interface Timeline { beats: Beat[]; height: number; scroll: number; layers: Layer[]; surface: Surface | null; latitude: number }
 
 /** The camera sees this many world units from top to bottom. */
 export const VIEW = 10;
@@ -53,7 +53,7 @@ export function makeTimeline(column: Column): Timeline {
     else { const h = rockHeight(l); add('rock', h, Math.max(0.7, h / VIEW * 1.05), l); }
   }
   add('end', VIEW * 0.5, 0.6);
-  return { beats, height: y, scroll: s, layers: column.layers };
+  return { beats, height: y, scroll: s, layers: column.layers, surface: column.surface, latitude: column.lat };
 }
 
 export interface Position {

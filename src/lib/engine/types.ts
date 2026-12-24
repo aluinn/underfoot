@@ -17,6 +17,9 @@ export type Environment =
 
 export interface Age { young: number; old: number; label: string }
 
+/** What covers the ground today, seen from space. */
+export type Surface = 'trees' | 'shrubs' | 'grass' | 'crops' | 'built' | 'bare' | 'snow' | 'water' | 'wetland' | 'mangroves' | 'moss';
+
 export interface SourceRef { name: string; url: string; licence: string; note?: string }
 
 export type LayerKind = 'superficial' | 'bedrock' | 'water' | 'unknown' | 'deep';
@@ -59,6 +62,8 @@ export interface Column {
   lat: number; lng: number;
   setting: 'land' | 'ocean';
   elevation: number | null;
+  /** null when the satellite map has nothing to say. */
+  surface: Surface | null;
   layers: Layer[];
   gaps: Gap[];
   boreholes: NearbyBorehole[];

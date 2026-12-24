@@ -3,7 +3,7 @@ import type { BgsUnit } from './bgs50k';
 import { publishedLogs, regionalColumns, type RegionalColumn } from './columns';
 import { environmentFor, rockFromText, rockLabels } from './rocks';
 import { ageFromNames, makeAge } from './time';
-import type { Age, Column, Confidence, Environment, Gap, Layer, LayerKind, NearbyBorehole, Range, Rock, SourceRef } from './types';
+import type { Age, Column, Confidence, Environment, Gap, Layer, LayerKind, NearbyBorehole, Range, Rock, SourceRef, Surface } from './types';
 
 export interface MacroMapUnit { source_id: number; name: string; strat_name: string; lith: string; descrip: string; t_age: number; b_age: number; scale: string }
 export interface MacroColumnUnit {
@@ -23,6 +23,7 @@ export interface RawData {
   elevation: number | null;
   /** Metres from surface to mantle, from the plate-model service. */
   crust: number | null;
+  surface?: Surface | null;
 }
 
 /** A borehole further off than this describes somebody else's ground. */
@@ -72,7 +73,7 @@ export function buildColumn(raw: RawData): Column {
   const drafts = ocean ? oceanDrafts(raw) : landDrafts(raw);
   const layers = stack(drafts, raw, ocean);
   return {
-    lat: raw.lat, lng: raw.lng, setting: ocean ? 'ocean' : 'land', elevation: raw.elevation, layers,
+    lat: raw.lat, lng: raw.lng, setting: ocean ? 'ocean' : 'land', elevation: raw.elevation, surface: raw.surface ?? null, layers,
     gaps: findGaps(layers), boreholes: raw.boreholeIndex ?? [], knowledge: judge(layers, ocean, failedMaps, raw.boreholeIndex ?? []), problems,
   };
 }

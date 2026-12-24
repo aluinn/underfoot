@@ -11,7 +11,8 @@
    "logs.ags": "ok 0b 1063ms",
    "ancient-100.json": "ok 58b 1160ms",
    "crust.txt": "ok 11b 1330ms",
-   "borehole-index.json": "ok 12419b 5235ms"
+   "borehole-index.json": "ok 12419b 5235ms",
+   "surface.txt": "ok trees"
   },
   "bank": {
    "bgs-map.xml": "ok 3360b 329ms",
@@ -23,7 +24,8 @@
    "logs.ags": "ok 0b 1107ms",
    "ancient-100.json": "ok 59b 1310ms",
    "crust.txt": "ok 11b 1312ms",
-   "borehole-index.json": "ok 67626b 5323ms"
+   "borehole-index.json": "ok 67626b 5323ms",
+   "surface.txt": "ok built"
   },
   "hampstead": {
    "bgs-map.xml": "ok 1563b 482ms",
@@ -35,7 +37,8 @@
    "wikipedia.json": "ok 30264b 2512ms",
    "crust.txt": "ok 11b 2804ms",
    "elevation.json": "ok 182b 3222ms",
-   "logs.ags": "ok 0b 5348ms"
+   "logs.ags": "ok 0b 5348ms",
+   "surface.txt": "ok built"
   },
   "greenwich": {
    "bgs-map.xml": "ok 1592b 494ms",
@@ -47,7 +50,8 @@
    "wikipedia.json": "ok 32276b 2822ms",
    "elevation.json": "ok 178b 4255ms",
    "borehole-index.json": "ok 17838b 5313ms",
-   "logs.ags": "ok 0b 5327ms"
+   "logs.ags": "ok 0b 5327ms",
+   "surface.txt": "ok trees"
   },
   "kings-cross": {
    "bgs-map.xml": "ok 1663b 496ms",
@@ -59,7 +63,8 @@
    "logs.ags": "ok 0b 1286ms",
    "crust.txt": "ok 11b 1335ms",
    "ancient-100.json": "ok 59b 1614ms",
-   "elevation.json": "ok 180b 2157ms"
+   "elevation.json": "ok 180b 2157ms",
+   "surface.txt": "ok built"
   },
   "south-kensington": {
    "bgs-map.xml": "ok 3341b 60ms",
@@ -71,7 +76,8 @@
    "wikipedia.json": "ok 33459b 837ms",
    "crust.txt": "ok 11b 882ms",
    "borehole-index.json": "ok 67137b 2596ms",
-   "elevation.json": "ok 181b 3142ms"
+   "elevation.json": "ok 181b 3142ms",
+   "surface.txt": "ok built"
   },
   "edinburgh": {
    "bgs-map.xml": "ok 3344b 43ms",
@@ -83,7 +89,8 @@
    "ancient-100.json": "ok 59b 576ms",
    "elevation.json": "ok 181b 1120ms",
    "logs.ags": "ok 0b 2686ms",
-   "borehole-index.json": "ok 67049b 3016ms"
+   "borehole-index.json": "ok 67049b 3016ms",
+   "surface.txt": "ok built"
   },
   "giants-causeway": {
    "bgs-map.xml": "ok 159b 37ms",
@@ -95,7 +102,8 @@
    "ancient-100.json": "ok 59b 1226ms",
    "elevation.json": "ok 180b 2140ms",
    "logs.ags": "ok 0b 2521ms",
-   "borehole-index.json": "ok 1504b 2841ms"
+   "borehole-index.json": "ok 1504b 2841ms",
+   "surface.txt": "ok water"
   },
   "tokyo": {
    "macrostrat-column.json": "ok 61b 134ms",
@@ -104,7 +112,8 @@
    "wikipedia.json": "ok 32287b 436ms",
    "crust.txt": "ok 11b 827ms",
    "ancient-100.json": "ok 60b 985ms",
-   "elevation.json": "ok 182b 4181ms"
+   "elevation.json": "ok 182b 4181ms",
+   "surface.txt": "ok built"
   },
   "grand-canyon": {
    "wikipedia.json": "ok 17838b 499ms",
@@ -113,7 +122,8 @@
    "fossils.json": "ok 57287b 418ms",
    "ancient-100.json": "ok 60b 1101ms",
    "crust.txt": "ok 11b 1188ms",
-   "elevation.json": "ok 185b 137ms"
+   "elevation.json": "ok 185b 137ms",
+   "surface.txt": "ok trees"
   },
   "reykjavik": {
    "macrostrat-map.json": "ok 3316b 228ms",
@@ -122,7 +132,8 @@
    "wikipedia.json": "ok 32242b 502ms",
    "crust.txt": "ok 11b 1222ms",
    "ancient-100.json": "ok 57b 1448ms",
-   "elevation.json": "ok 181b 5241ms"
+   "elevation.json": "ok 181b 5241ms",
+   "surface.txt": "ok built"
   },
   "sahara": {
    "macrostrat-column.json": "ok 61b 113ms",
@@ -131,7 +142,8 @@
    "wikipedia.json": "ok 22b 277ms",
    "crust.txt": "ok 11b 419ms",
    "ancient-100.json": "ok 58b 495ms",
-   "elevation.json": "ok 182b 3478ms"
+   "elevation.json": "ok 182b 3478ms",
+   "surface.txt": "ok bare"
   },
   "mid-atlantic": {
    "macrostrat-map.json": "ok 61b 111ms",
@@ -140,7 +152,8 @@
    "wikipedia.json": "ok 22b 257ms",
    "crust.txt": "ok 10b 425ms",
    "ancient-100.json": "ok 57b 610ms",
-   "elevation.json": "ok 181b 4405ms"
+   "elevation.json": "ok 181b 4405ms",
+   "surface.txt": "ok null"
   },
   "lexicon": {
    "SNCK.html": "ok 32301b 149ms",

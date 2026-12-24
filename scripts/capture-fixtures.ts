@@ -5,6 +5,7 @@ import { parseFeatureInfo } from '../src/lib/engine/bgs50k';
 import { testPlaces } from '../src/lib/places';
 import { getBytes, type Options } from '../src/lib/server/http';
 import { agsFromZip } from '../src/lib/server/sources';
+import { landCover } from '../src/lib/server/landcover';
 import { urls } from '../src/lib/server/urls';
 
 const root = new URL('../tests/fixtures/', import.meta.url).pathname;
@@ -30,6 +31,7 @@ const jobs = testPlaces.filter(p => !only.length || only.includes(p.id)).map(p =
   mkdirSync(root + p.id, { recursive: true });
   const gb = inBritainBox(p.lat, p.lng), a = [p.lat, p.lng] as const;
   await Promise.all([
+    landCover(...a).then(s => { writeFileSync(`${root}${p.id}/surface.txt`, s ?? ''); (report[p.id] ??= {})['surface.txt'] = `ok ${s}`; }, e => { (report[p.id] ??= {})['surface.txt'] = `FAILED ${e.message}`; }),
     ...(gb ? [
       save(p.id, 'logs.ags', urls.agsLogs(...a), { service: 'ags', emptyOn: [404, 422] }, b => agsFromZip(b).join('\n')),
       save(p.id, 'borehole-index.json', urls.boreholeIndex(...a), { service: 'index' }),

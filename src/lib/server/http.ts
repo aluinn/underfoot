@@ -32,17 +32,18 @@ export class ServiceError extends Error {
   constructor(public service: string, public status: number | 'timeout' | 'network') { super(`${service}: ${status}`); }
 }
 
-export interface Options { service: string; timeout?: number; ttl?: number; emptyOn?: number[] }
+export interface Options { service: string; timeout?: number; ttl?: number; emptyOn?: number[]; range?: [number, number] }
 
-export async function getBytes(url: string, { service, timeout = 8000, ttl = 864e5, emptyOn = [] }: Options): Promise<Uint8Array> {
-  const hit = cache.get(url);
+export async function getBytes(address: string, { service, timeout = 8000, ttl = 864e5, emptyOn = [], range }: Options): Promise<Uint8Array> {
+  const url = range ? `${address}#${range.join('-')}` : address, hit = cache.get(url);
   if (hit && Date.now() - hit.at < hit.ttl) { cache.delete(url); cache.set(url, hit); return hit.body; }
   const same = flying.get(url);
   if (same) return same;
   const job = (async () => {
     const release = await slot(new URL(url).host);
     try {
-      const res = await fetch(url, { signal: AbortSignal.timeout(timeout), headers: { 'User-Agent': UA, Accept: '*/*' }, cache: 'no-store' });
+      const res = await fetch(address, { signal: AbortSignal.timeout(timeout), headers: { 'User-Agent': UA, Accept: '*/*', ...(range ? { Range: `bytes=${range.join('-')}` } : {}) }, cache: 'no-store' });
+      if (range && res.status === 200) throw new ServiceError(service, 200); // would be the whole file
       if (!res.ok && !emptyOn.includes(res.status)) throw new ServiceError(service, res.status);
       const body = res.ok ? new Uint8Array(await res.arrayBuffer()) : new Uint8Array();
       cache.set(url, { at: Date.now(), ttl, body });
