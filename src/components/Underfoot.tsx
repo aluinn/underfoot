@@ -1,46 +1,72 @@
 'use client';
-import { useCallback, useState } from 'react';
+import { useCallback, useRef, useState } from 'react';
+import { chime } from '@/dig/sound';
 import { fetchArea, fetchColumn, searchPlaces, type Spot } from '@/lib/client';
 import type { Column } from '@/lib/engine/types';
 import { testPlaces } from '@/lib/places';
+import { LookDown } from '@/look/LookDown';
+import { Walk } from '@/walk/Walk';
+import { AllLayers } from './AllLayers';
+import { Credits } from './Credits';
 import { Dig } from './Dig';
 import { Sheet } from './Sheet';
 
-type Open = null | 'where' | 'places';
+type Open = null | 'where' | 'places' | 'menu' | 'layers' | 'credits';
+type Mode = 'dig' | 'walk' | 'look';
 
 export function Underfoot() {
   const [spot, setSpot] = useState<Spot | null>(null), [column, setColumn] = useState<Column | null>(null), [busy, setBusy] = useState(false), [error, setError] = useState('');
-  const [open, setOpen] = useState<Open>(null), [sound, setSound] = useState(false);
+  const [open, setOpen] = useState<Open>(null), [mode, setMode] = useState<Mode>('dig'), [sound, setSound] = useState(false), [real, setReal] = useState(false);
+  const goal = useRef<Mode>('dig'), soundOn = useRef(sound); soundOn.current = sound;
 
-  const visit = useCallback(async (s: Spot) => {
-    setOpen(null); setBusy(true); setError(''); setSpot(s); setColumn(null); scrollTo(0, 0);
+  const visit = useCallback(async (s: Spot, ready: Column | null = null) => {
+    setOpen(null); setError(''); setSpot(s); setColumn(ready); scrollTo(0, 0);
     if (!s.name) fetchArea(s).then(name => name && setSpot(p => (p && p.lat === s.lat && p.lng === s.lng ? { ...p, name } : p)));
+    if (ready) return;
+    setBusy(true);
     try { setColumn(await fetchColumn(s)); } catch (e) { setError((e as Error).message); } finally { setBusy(false); }
   }, []);
   const locate = () => {
     if (!navigator.geolocation) { setError('This browser can’t share a location. Choose a place instead.'); setOpen('places'); return; }
     setOpen(null); setBusy(true); setError('');
-    navigator.geolocation.getCurrentPosition(p => visit({ lat: p.coords.latitude, lng: p.coords.longitude, name: null }), () => { setBusy(false); setError('No location was shared. Choose a place instead.'); setOpen('places'); }, { enableHighAccuracy: true, timeout: 15000, maximumAge: 30000 });
+    navigator.geolocation.getCurrentPosition(p => { setReal(true); visit({ lat: p.coords.latitude, lng: p.coords.longitude, name: null }); setMode(goal.current); }, () => { setBusy(false); setError('No location was shared. Choose a place instead.'); setOpen('places'); }, { enableHighAccuracy: true, timeout: 15000, maximumAge: 30000 });
   };
-  const close = useCallback(() => setOpen(null), []);
+  const close = useCallback(() => setOpen(null), []), softly = useCallback(() => { if (soundOn.current) chime(); }, []);
+  const enter = (m: Mode) => { goal.current = m; if (spot) { setOpen(null); setMode(m); } else setOpen('where'); };
+  const moved = useCallback((s: Spot) => setSpot(s), []), found = useCallback((c: Column) => setColumn(c), []);
 
-  return <main>
-    <Dig column={column} sound={sound} paused={false}>
+  return <main className={mode === 'walk' ? 'walking' : undefined}>
+    <Dig column={column} sound={sound && mode === 'dig'} paused={mode !== 'dig'}>
       {!spot ? <><h2 style={{ fontSize: 'clamp(66px, 21vw, 190px)' }}>Underfoot</h2><p>Scroll down through the ground beneath you. Every layer was once the surface.</p>
         {error && <p className="warn">{error}</p>}
-        <div className="row"><button className="btn" onClick={() => setOpen('where')} disabled={busy}>{busy ? 'Finding you…' : 'Dig where I am'}</button><button className="btn quiet" onClick={() => setOpen('places')}>Choose a place</button></div></>
+        <div className="row"><button className="btn" onClick={() => { goal.current = 'dig'; setOpen('where'); }} disabled={busy}>{busy ? 'Finding you…' : 'Dig where I am'}</button><button className="btn quiet" onClick={() => setOpen('places')}>Choose a place</button></div></>
         : <><h2>{spot.name ?? 'Here'}</h2>
           {busy && <p>Asking what’s below…</p>}{error && <p className="warn">{error} <button onClick={() => visit(spot)} style={{ textDecoration: 'underline', minHeight: 44 }}>Try again</button></p>}
-          {column && <><p>{column.knowledge.text}</p>{column.problems.map(p => <p className="warn" key={p}>{p}</p>)}<p className="aside">Scroll to dig</p></>}</>}
+          {column && <><p>{column.knowledge.text}</p>{column.problems.map(p => <p className="warn" key={p}>{p}</p>)}<div className="row"><button className="btn" onClick={() => scrollBy({ top: innerHeight * 1.5, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' })}>Dig down</button><button className="btn quiet" onClick={() => enter('look')}>Look down</button><button className="btn quiet" onClick={() => enter('walk')}>Walk</button></div></>}</>}
     </Dig>
-    <nav className="bar" aria-label="Underfoot"><div>{spot && <button className="here" onClick={() => setOpen('places')}>{spot.name ?? 'Here'}</button>}</div><div><button aria-pressed={sound} onClick={() => setSound(s => !s)}>{sound ? 'Sound on' : 'Sound off'}</button></div></nav>
+    <nav className="bar" aria-label="Underfoot">
+      <div>{mode === 'walk' ? <button onClick={() => { setMode('dig'); scrollTo(0, 0); }}>Back to digging</button> : spot && <button className="here" onClick={() => setOpen('places')}>{spot.name ?? 'Here'}</button>}</div>
+      <div><button onClick={() => setOpen('menu')}>Menu</button></div>
+    </nav>
+    {mode === 'walk' && spot && <Walk start={spot} startColumn={column} follow={real} chime={softly} onDig={(s, c) => { setMode('dig'); visit(s, c); }} onSearch={() => setOpen('places')} onSpot={moved} onColumn={found} />}
+    {mode === 'look' && column && <LookDown column={column} name={spot?.name ?? null} onClose={() => setMode('dig')} />}
+    {open === 'menu' && <Sheet title="Underfoot" onClose={close}><ul className="places">
+      <li><button onClick={() => setOpen('places')}>Choose a place</button></li>
+      <li><button onClick={() => enter('walk')}>Walk<small>A map of what you’re standing on, and what happened nearby</small></button></li>
+      {column && <li><button onClick={() => enter('look')}>Look down<small>Open a hole in the ground through your camera</small></button></li>}
+      {column && <li><button onClick={() => setOpen('layers')}>All layers<small>A plain list, with sources</small></button></li>}
+      <li><button aria-pressed={sound} onClick={() => setSound(s => !s)}>Sound is {sound ? 'on' : 'off'}<small>A hum that deepens as you go down</small></button></li>
+      <li><button onClick={() => setOpen('credits')}>Sources and privacy</button></li>
+    </ul></Sheet>}
+    {open === 'layers' && column && <AllLayers column={column} onClose={close} />}
+    {open === 'credits' && <Credits onClose={close} />}
     {open === 'where' && <Sheet title="Your location" onClose={close}>
       <p>To look up the rock below you, Underfoot needs to know where you are. Your phone will ask next.</p>
-      <p><strong>What leaves your phone:</strong> your position rounded to about 100 metres. It goes to geological surveys, Wikipedia and other public databases, which answer with what they know about the spot.</p>
+      <p><strong>What leaves your phone:</strong> your position, rounded to about 100 metres. It goes to geological surveys, Wikipedia and other public databases, which answer with what they know about the spot.</p>
       <p><strong>What doesn’t:</strong> your exact position. We don’t record where you’ve been.</p>
       <div className="row"><button className="btn" onClick={locate}>Share my location</button><button className="btn quiet" onClick={() => setOpen('places')}>Choose a place instead</button></div>
     </Sheet>}
-    {open === 'places' && <Places onPick={visit} onClose={close} note={error} />}
+    {open === 'places' && <Places onPick={s => { setReal(false); visit(s); }} onClose={close} note={error} />}
   </main>;
 }
 
