@@ -33,7 +33,8 @@ export function tunnel(kind: 'iron' | 'brick', uTime: THREE.IUniform): THREE.Gro
     const sl = new THREE.InstancedMesh(new THREE.BoxGeometry(2.5, 0.12, 0.34), wood, 90), mm = new THREE.Matrix4(); for (let i = 0; i < 90; i++) { const z = -1 - i * 0.77; sl.setMatrixAt(i, mm.makeTranslation(bend(z), Y - 2.43, z)); } sl.frustumCulled = false; g.add(sl);
   } else {
     const water = new THREE.Mesh(new THREE.PlaneGeometry(R * 1.9, len, 1, 100), new THREE.ShaderMaterial({ uniforms: { uTime }, vertexShader: 'varying vec3 vP; void main(){ vP=position; gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.); }', fragmentShader: `varying vec3 vP; uniform float uTime; ${noise3} void main(){ float n=fb(vec2(vP.x*1.4,vP.y*.5+uTime*.7)), f=fb(vec2(vP.x*5.,vP.y*1.3+uTime*1.5)); float d=smoothstep(-35.,35.,vP.y); vec3 c=mix(vec3(.03,.03,.022),vec3(.5,.36,.2),smoothstep(.52,.78,n*.6+f*.45)*(.25+d)); gl_FragColor=vec4(c,1.); \n#include <tonemapping_fragment>\n#include <colorspace_fragment>\n}` }));
-    const wp = water.geometry.attributes.position; for (let i = 0; i < wp.count; i++) wp.setX(i, wp.getX(i) + bend(-(35 - wp.getY(i)))); water.rotation.x = -Math.PI / 2; water.position.set(0, Y - 1.75, -len / 2 - 0.6); g.add(water);
+    const wp = water.geometry.attributes.position; for (let i = 0; i < wp.count; i++) wp.setX(i, wp.getX(i) + bend(-(35 + wp.getY(i)))); const cutWater = new THREE.Shape(), a0 = Math.asin(1.75 / R); cutWater.absarc(0, Y, R, Math.PI + a0, Math.PI * 2 - a0, false); const front = new THREE.Mesh(new THREE.ShapeGeometry(cutWater, 40), new THREE.MeshBasicMaterial({ color: 0x15160f })); front.position.z = -0.58; g.add(front);
+    water.rotation.x = -Math.PI / 2; water.position.set(0, Y - 1.75, -len / 2 - 0.6); g.add(water);
   }
   return g;
 }
@@ -55,6 +56,7 @@ export function romanFloor(seed: number): THREE.Group {
     for (let y = 0, row = 0; y < 4 && n < 890; row++) { const tile = row % 6 > 3, h = tile ? 0.12 : 0.34; for (let t = (row % 2) * 0.3; t < length && n < 890;) { const w = tile ? 0.62 : 0.4 + rnd() * 0.4; if (y < top(t / length)) { stone.setMatrixAt(n, mm.compose(new THREE.Vector3(x0 + dx * (t + w / 2) + (rnd() - 0.5) * 0.05, y + h / 2, z0 + dz * (t + w / 2) + (rnd() - 0.5) * 0.05), q.setFromAxisAngle(new THREE.Vector3(0, 1, 0), dz ? Math.PI / 2 : 0), new THREE.Vector3(w - 0.04, h - 0.03, 0.85 + rnd() * 0.08))); stone.setColorAt(n++, c.set(tile ? [0x9c4a30, 0xa9573a][Math.floor(rnd() * 2)] : [0x9a9079, 0x857c69, 0xaaa189][Math.floor(rnd() * 3)])); } t += w; } y += h; }
   };
   wall(-7.5, -13.5, 1, 0, 15, t => 2.7 + Math.sin(t * 9) * 0.5 - (t > 0.55 ? (t - 0.55) * 5 : 0)); wall(-5.6, -13, 0, 1, 9, t => 2.4 - t * 2.2);
+  for (const [x, z, w, d, h] of [[0, -13.5, 14, 0.7, 1.9], [-5.6, -9.4, 0.7, 7, 0.9]]) { const core = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), new THREE.MeshStandardMaterial({ color: 0x6d6350, roughness: 1 })); core.position.set(x, h / 2, z); g.add(core); }
   stone.count = n; stone.castShadow = stone.receiveShadow = true; stone.frustumCulled = false; g.add(stone);
   return g;
 }
