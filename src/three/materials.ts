@@ -38,7 +38,7 @@ const families = {
   crossbed: `
     // uD: 0 is soft bedded sand, 1 is hard cross-bedded rock
     float warp = fbm(p*.5, vec2(4.), 3), b = fbm(p, vec2(8.), 5);
-    float y = p.y*.75 + (warp-.5)*2.6 + .32*sin(p.y*1.5707963+1.) + (b-.5)*.25, set = floor(y), fy = fract(y), sd = mod(set,6.);
+    float y = p.y*.75 + (warp-.5)*mix(2.6,.7,uD) + .32*sin(p.y*1.5707963+1.) + (b-.5)*.25, set = floor(y), fy = fract(y), sd = mod(set,6.);
     float ang = mix(.25,.8,h21(vec2(sd,3.))) * (h21(vec2(sd,9.))>.3?1.:-1.), curve = pow(fy, 1.7);
     float k = floor(3.+3.*h21(vec2(sd,5.)));
     float tilt = (p.x + ang*curve*3.)*k;
@@ -61,27 +61,32 @@ const families = {
     c = mix(uA, uB, f1*.7+lay*.4); c = mix(c, uC, max(peb*.8, smoothstep(.62,.85,lay)*.35));
     c *= .7 + .5*h; c *= .9+.2*grain; r = .95;`,
   blocky: `
-    float b = fbm(p, vec2(8.), 5), f1 = fbm(p*6., vec2(48.), 5);
-    float y = p.y*1. + (b-.5)*.22, row = floor(y), fy = fract(y);
-    float shift = h21(vec2(mod(row,8.),1.))*3., wx = p.x*.75 + shift + (f1-.5)*.12;
-    float id = h21(vec2(mod(floor(wx),6.), mod(row,8.))), fx = fract(wx);
-    float e = min(min(fx,1.-fx)*1.3, min(fy,1.-fy)); float j = smoothstep(.0,.07,e+(f1-.5)*.05);
-    vec3 s = vor(p*7., vec2(56.), 1.); float shell = smoothstep(.05,.0,abs(s.x-.3))*step(.82,s.z);
-    float pit = smoothstep(.62,.72,fbm(p*5.+20., vec2(40.), 3));
-    h = .25 + j*.34 + id*.18 + (f1-.5)*.34 - pit*.1 + shell*.1;
-    c = mix(uA, uB, f1*.6+id*.4); c = mix(c, uC, max(shell*.7, smoothstep(.55,.8,b)*.35)); c *= mix(.42,1.,j); c *= .85+.25*f1;
+    // Beds of uneven thickness, split by thin partings; upright joints are few, short and never line up like bricks.
+    float b = fbm(p, vec2(8.), 5), f1 = fbm(p*6., vec2(48.), 5), f2 = fbm(p*2., vec2(16.), 4);
+    float y = p.y + .38*sin(p.y*1.5707963+.6) + .22*sin(p.y*3.1415927+2.) + (b-.5)*.5 + (f1-.5)*.07, row = floor(y), fy = fract(y), rid = mod(row,8.);
+    float part = smoothstep(.0,.035+.05*vn(vec2(p.x*.75,rid),vec2(6.,8.)), min(fy,1.-fy)); part = mix(1., part, smoothstep(.22,.5,vn(vec2(p.x*.5+rid,rid),vec2(4.,8.))));
+    float wx = p.x*.5 + h21(vec2(rid,1.))*4. + (f2-.5)*.5 + (f1-.5)*.05, cell = mod(floor(wx),4.), fx = fract(wx);
+    float keep = step(.45,h21(vec2(cell,rid+3.))), jx = mix(1., smoothstep(.004,.018,min(fx,1.-fx)), keep*smoothstep(.0,.25,fy));
+    float seam = smoothstep(.0,.03,abs(fract(y*3.+(f1-.5)*.5)-.5)); seam = mix(1.,seam,.35*smoothstep(.5,.7,f2));
+    vec3 s = vor(p*7., vec2(56.), 1.); float shell = smoothstep(.05,.0,abs(s.x-.3))*step(.86,s.z);
+    float pit = smoothstep(.6,.72,fbm(p*5.+20., vec2(40.), 3)), lay = h21(vec2(rid,7.));
+    h = .3 + part*.2 + (jx-1.)*.16 + lay*.2 + (f1-.5)*.34 + (f2-.5)*.3 - pit*.12 + shell*.08 - (1.-seam)*.08;
+    c = mix(uA, uB, clamp(f1*.55+lay*.35+f2*.25,0.,1.)); c = mix(c, uC, max(shell*.6, smoothstep(.55,.8,b)*.35));
+    c = mix(c, c*vec3(.86,.72,.55), smoothstep(.52,.74,fbm(vec2(p.x,p.y*.5)+5.,vec2(8.,4.),4))*.55);
+    c *= mix(.5,1.,part)*mix(.55,1.,jx); c *= .82+.3*f1;
     r = .84;`,
   basalt: `
+    // Straight cooling columns: each shows a flat front and two turned sides.
     float b = fbm(p, vec2(8.), 5), f1 = fbm(p*7., vec2(56.), 5);
-    float wx = p.x*1.25 + (fbm(vec2(p.x,p.y*.5), vec2(8.,4.), 3)-.5)*.9;
-    float col = floor(wx), fx = fract(wx), id = h21(vec2(mod(col,10.),2.));
-    float y = p.y*(.8) ; y = p.y*.75 + id*4.; float fy = fract(y + pow(abs(fx-.5)*2.,2.)*.1);
-    float jv = smoothstep(0.,.09,min(fx,1.-fx)+(f1-.5)*.05), jh = smoothstep(0.,.03,min(fy,1.-fy)+(f1-.5)*.02);
-    float round = 1.-pow(abs(fx-.5)*2.,3.);
-    vec3 v = vor(p*9., vec2(72.), 1.); float ves = smoothstep(.22,.1,v.x)*step(.7,v.z);
-    h = .1 + round*.42*jv + jh*.12 + (f1-.5)*.2 + id*.16 - ves*.1;
-    c = mix(uA, uB, f1*.7+id*.4); c = mix(c, uC, smoothstep(.62,.8,b)*.4*(1.-jv*.5)); c *= mix(.25,1.,jv)*mix(.6,1.,jh); c *= 1.-ves*.4;
-    r = .7-.12*f1;`,
+    float wx = p.x*1.25 + (fbm(vec2(p.x,p.y*.25), vec2(8.,2.), 2)-.5)*.42 + (f1-.5)*.02;
+    float col = floor(wx), fx = fract(wx), id = h21(vec2(mod(col,10.),2.)), id2 = h21(vec2(mod(col,10.),5.));
+    float l = .18+.14*id, r0 = .18+.14*id2, prof = min(1., min(fx/l, (1.-fx)/r0));
+    float y = p.y*.5 + id*4., fy = fract(y + (1.-prof)*.035), jh = smoothstep(0.,.014,min(fy,1.-fy)+(f1-.5)*.012);
+    float jv = smoothstep(0.,.05,min(fx,1.-fx)+(f1-.5)*.03);
+    vec3 v = vor(p*9., vec2(72.), 1.); float ves = smoothstep(.2,.1,v.x)*step(.8,v.z);
+    h = .12 + prof*.44*jv + (jh-1.)*.12 + (f1-.5)*.14 + id2*.18 - ves*.07;
+    c = mix(uA, uB, f1*.6+id*.35+.1); c = mix(c, uC, smoothstep(.62,.8,b)*.3); c *= mix(.22,1.,jv)*mix(.55,1.,jh);
+    r = .72;`,
   crystal: `
     float b = fbm(p, vec2(8.), 4);
     vec3 v = vor(p*uD, vec2(8.*uD), 1.), v2 = vor(p*uD*2.+3., vec2(16.*uD), 1.);
@@ -155,7 +160,7 @@ export const looks: Record<Rock, Look> = {
   conglomerate: { family: 'granular', a: 0x6b4a36, b: 0x94694b, c: 0xb99577, d: 0.8, relief: 0.3, stones: 'clasts', chip: '#92694d' },
   coal: { family: 'coal', a: 0x0b0b0d, b: 0x2a2a2f, c: 0x000000, relief: 0.3, chip: '#17171a' },
   evaporite: { family: 'crystal', a: 0xd8b6a4, b: 0xf1e7df, c: 0xc98f78, d: 2, relief: 0.3, chip: '#e2c9bb' },
-  laterite: { family: 'granular', a: 0x7b2a16, b: 0xb94d26, c: 0xe09a4c, d: 1.4, relief: 0.34, chip: '#a63f20' },
+  laterite: { family: 'granular', a: 0x68240f, b: 0xa04522, c: 0xb8743c, d: 0.9, relief: 0.28, chip: '#a63f20' },
   basalt: { family: 'basalt', a: 0x25282c, b: 0x51565b, c: 0x7b5a41, relief: 0.6, chip: '#3d4146' },
   rhyolite: { family: 'banded', a: 0x9b7f76, b: 0xcbb3a5, c: 0xe0d0c3, relief: 0.3, chip: '#b8a095' },
   tuff: { family: 'granular', a: 0x77706a, b: 0xa79e93, c: 0x4d4844, d: 0.8, relief: 0.3, chip: '#918981' },
@@ -171,7 +176,7 @@ export const looks: Record<Rock, Look> = {
   water: { family: 'fog', a: 0x04202b, b: 0x0a3a48, c: 0x000000, relief: 0, chip: '#0d4352' },
   crust: { family: 'banded', a: 0x1d1a1a, b: 0x6b5f58, c: 0xa07362, relief: 0.4, glow: 0.25, glowColor: 0x8a1c05, chip: '#5a4b45' },
   'ocean-crust': { family: 'pillow', a: 0x2c3133, b: 0x0d0f10, c: 0x59625c, relief: 0.7, chip: '#2d3234' },
-  'upper-mantle': { family: 'crystal', a: 0x3d5320, b: 0x8fa53f, c: 0x26301b, d: 2, relief: 0.4, glow: 1.3, glowColor: 0xb8330a, chip: '#6d8133' },
+  'upper-mantle': { family: 'crystal', a: 0x3d5320, b: 0x8fa53f, c: 0x26301b, d: 2, relief: 0.4, glow: 1.02, glowColor: 0x8a2508, chip: '#6d8133' },
   'transition-mantle': { family: 'crystal', a: 0x14285c, b: 0x3a5fc4, c: 0x3a1d3d, d: 3, relief: 0.35, glow: 1.9, glowColor: 0xe04a12, chip: '#2d4c9e' },
   'lower-mantle': { family: 'crystal', a: 0x5a2410, b: 0xa8501f, c: 0x32120a, d: 1, relief: 0.35, glow: 2.6, glowColor: 0xff6a1c, chip: '#b4541f' },
   'outer-core': { family: 'flow', a: 0x5c1c04, b: 0xd86a1b, c: 0x000000, relief: 0.15, glow: 3.4, glowColor: 0xffa53a, chip: '#ff9a38' },
