@@ -2,7 +2,7 @@ import type { Column, Gap, Layer } from '@/lib/engine/types';
 
 /** One stretch of the descent. World units run downwards; scroll is in screen heights. */
 export type Beat = {
-  kind: 'today' | 'scene' | 'rock' | 'gap' | 'water' | 'end';
+  kind: 'today' | 'skin' | 'scene' | 'rock' | 'gap' | 'water' | 'end';
   layer: Layer | null; gap: Gap | null;
   y0: number; y1: number; s0: number; s1: number;
 };
@@ -33,6 +33,8 @@ export function makeTimeline(column: Column): Timeline {
     y += h; s += scroll;
   };
   add('today', VIEW * 0.5, 0.7);
+  // A thin skin of today's ground, so the first lost world is under something.
+  if (column.setting === 'land' && !['people', 'unknown', 'never-surface'].includes(column.layers[0]?.environment)) add('skin', 3.4, 0.45);
   let lastScene = '', sceneAge = 0;
   for (const l of column.layers) {
     const gap = column.gaps.find(g => g.beforeId === l.id);
