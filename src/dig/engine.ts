@@ -88,7 +88,7 @@ export class DigEngine {
     const hit = this.worlds.get(i);
     if (hit) return hit;
     const b = this.tl!.beats[i], l = b.layer, age = l?.age;
-    const kind: Setting = b.kind === 'today' ? (this.opts.ocean ? 'ocean-surface' : 'today') : l!.environment, latitude = l ? this.opts.latitudes[l.id] ?? null : this.tl!.latitude;
+    const kind: Setting = b.kind === 'today' ? (this.opts.ocean ? 'ocean-surface' : 'today') : b.human ? b.human.kind : l!.environment, latitude = l ? this.opts.latitudes[l.id] ?? null : this.tl!.latitude;
     const w = createWorld(kind, { young: age?.young ?? 0, old: age?.old ?? 0, latitude, life: new Set(age && l ? livingIn(l.environment, age.young, age.old, latitude).map(x => x.id) : []), width: this.wallWidth, seed: i + 3, detail: this.opts.small ? 2 : 3, motion: !this.opts.reduced, rock: l?.rock ?? null, surface: this.tl!.surface });
     this.worlds.set(i, w);
     return w;
@@ -108,7 +108,7 @@ export class DigEngine {
     const near = (b: Beat, m: number) => (b.layer?.rock === 'inner-core' ? 1e9 : b.y1) > this.y - half * (1 - SHIFT) - m && b.y0 < this.y + half * (1 + SHIFT) + m;
     let built = false;
     beats.forEach((b, i) => {
-      const isWall = b.kind === 'rock' || b.kind === 'skin', isWorld = b.kind === 'scene' || b.kind === 'today';
+      const isWall = b.kind === 'rock' || b.kind === 'skin', isWorld = b.kind === 'scene' || b.kind === 'today' || b.kind === 'human';
       if (!isWall && !isWorld) return;
       const store: Map<number, Wall | World> = isWall ? this.walls : this.worlds;
       if (near(b, 1)) { if (isWall) this.wall(i); else this.world(i); }
@@ -120,7 +120,7 @@ export class DigEngine {
 
     const r = this.renderer; r.setScissorTest(false); r.clear();
     beats.forEach((b, i) => {
-      if ((b.kind !== 'scene' && b.kind !== 'today') || !near(b, 0)) return;
+      if ((b.kind !== 'scene' && b.kind !== 'today' && b.kind !== 'human') || !near(b, 0)) return;
       const first = b.kind === 'today', topY = first ? -1e3 : this.screenY(-b.y0 + 1.5), baseY = this.screenY(-b.y1) + 40;
       const t = Math.max(0, topY), e = Math.min(this.height, baseY);
       if (e <= t) return;

@@ -2,9 +2,10 @@ import * as THREE from 'three';
 import type { Environment } from '@/lib/engine/types';
 import { random } from '../stones';
 import { ground, instances, jsNoise, motes, noise3, sky, water, type GroundLook, type SkyLook, type World, type WorldContext } from './kit';
+import { romanFloor, tunnel } from './human';
 import * as L from './life';
 
-export type Setting = Environment | 'today' | 'ocean-surface';
+export type Setting = Environment | 'today' | 'ocean-surface' | 'tube' | 'river' | 'roman';
 
 type Mover = (time: number, eye: number) => void;
 
@@ -154,6 +155,18 @@ export function createWorld(kind: Setting, ctx: WorldContext): World {
       const { h, dry } = valley(1, 0.5, 8);
       base({ top: 0x68808a, mid: 0xb0b6a4, low: 0xd6bd98, cloud: 0.95, cloudColor: 0xb7bab2, sun: [0.15, 0.3, 0.2, 0.35], sunColor: 0xffe3b0 }, { a: 0x7d2f18, b: 0xae5228, c: 0x5c2313, height: h, pattern: 'plain', rough: 0.6 }, 0.026, { sun: 0xffe6c0, sunPower: 2.2, at: [8, 14, -6], fill: 0xbec8bd, under: 0x6a2a14, power: 1.6 });
       add(water(0, 0x6a2c18, 0xd8b994, uTime, 0.6)); trees(h, dry, -13); break;
+    }
+    case 'tube': case 'river': {
+      const iron = kind === 'tube';
+      base({ top: 0x050607, mid: 0x050607, low: 0x050607 }, { a: 0x0a0c0d, b: 0x0a0c0d, c: 0x0a0c0d, height: () => -7 }, 0.012, { sun: 0xffe6c4, sunPower: 1.1, at: [-6, 9, 12], fill: 0x9fb4c0, under: 0x2a2420, power: 0.45 });
+      add(tunnel(iron ? 'iron' : 'brick', uTime));
+      for (let i = 0; i < 5; i++) { const l = add(new THREE.PointLight(iron ? 0xffe2b0 : 0xffb469, iron ? 26 : 20, 16, 1.6)), z = -4 - i * 12; l.position.set(Math.pow(z / 70, 2) * 16 - 1.4, 6.6, z); }
+      const glow = add(new THREE.PointLight(0xfff2d6, 0, 60, 1.2)); glow.position.set(9, 4.6, -56); if (iron) movers.push(t => { const k = (t * 0.06) % 1; glow.intensity = 260 * Math.pow(Math.sin(Math.PI * Math.min(1, k * 1.6)), 4); });
+      break;
+    }
+    case 'roman': {
+      base({ top: 0x1b1410, mid: 0x3a2a1c, low: 0x5a412a, sun: [-0.1, 0.12, 0.2, 0.5], sunColor: 0xffb870 }, { a: 0x33241a, b: 0x4a3626, c: 0x2a1d14, height: (x, z) => -0.1 + THREE.MathUtils.smoothstep(-z, 15, 30) * 4 * f(x * 0.1, z * 0.1), pattern: 'plain' }, 0.03, { sun: 0xffd49a, sunPower: 3.2, at: [-9, 8, 5], fill: 0xa8a090, under: 0x3a2618, power: 0.9 });
+      add(romanFloor(ctx.seed)); add(motes(Math.round(160 * many), 0xffd9a0, 0.04, [22, 9, 16], 0.01, uTime, { glow: true, opacity: 0.4 })); break;
     }
     case 'today': {
       // Dressed to match what a satellite sees here now. Nothing recorded, nothing drawn but bare ground.

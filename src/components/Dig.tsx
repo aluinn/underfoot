@@ -4,7 +4,7 @@ import type { DigEngine } from '@/dig/engine';
 import { Hum } from '@/dig/sound';
 import { depthText, makeTimeline, positionAt, type Beat, type Position, type Timeline } from '@/dig/timeline';
 import { fetchAncient } from '@/lib/client';
-import type { Column, Confidence, Layer } from '@/lib/engine/types';
+import type { Column, Confidence, Human, Layer } from '@/lib/engine/types';
 import { span, when } from '@/lib/engine/time';
 import { livingIn, sceneTitle } from '@/lib/life';
 import { looks } from '@/three/materials';
@@ -23,9 +23,9 @@ const list = (a: string[]) => { const s = a.length > 1 ? `${a.slice(0, -1).join(
 export function Dig({ column, sound, children, paused }: { column: Column | null; sound: boolean; paused: boolean; children?: React.ReactNode }) {
   const canvas = useRef<HTMLCanvasElement>(null), engine = useRef<DigEngine | null>(null), root = useRef<HTMLDivElement>(null);
   const deep = useRef<HTMLSpanElement>(null), date = useRef<HTMLSpanElement>(null), mark = useRef<HTMLSpanElement>(null), number = useRef<HTMLSpanElement>(null);
-  const [beat, setBeat] = useState<{ i: number; b: Beat } | null>(null), [detail, setDetail] = useState<Layer | null>(null), [broken, setBroken] = useState(false);
+  const [beat, setBeat] = useState<{ i: number; b: Beat } | null>(null), [detail, setDetail] = useState<Layer | null>(null), [broken, setBroken] = useState(false), [people, setPeople] = useState<Human | null>(null);
   const [lats, setLats] = useState<Record<string, number | null>>({});
-  const tl = useMemo<Timeline>(() => (column ? makeTimeline(column) : { beats: [{ kind: 'today', layer: null, gap: null, y0: 0, y1: 5, s0: 0, s1: 1 }], height: 5, scroll: 0, layers: [], surface: 'grass', latitude: 50 }), [column]);
+  const tl = useMemo<Timeline>(() => (column ? makeTimeline(column) : { beats: [{ kind: 'today', layer: null, gap: null, y0: 0, y1: 5, s0: 0, s1: 1, part: [0, 1], human: null }], height: 5, scroll: 0, layers: [], surface: 'grass', latitude: 50 }), [column]);
   const live = useRef({ tl, s: 0, hum: null as Hum | null, paused }); live.current.tl = tl; live.current.paused = paused;
   const reduced = useRef(false);
 
@@ -65,8 +65,8 @@ export function Dig({ column, sound, children, paused }: { column: Column | null
     }).catch(() => setBroken(true));
     const write = (p: Position, T: Timeline) => {
       const d = depthText(p.depth), el = deep.current;
-      if (el) { const lost = p.depth === null; el.className = lost ? 'deep lost' : 'deep'; const html = lost ? 'Depth not known' : `${p.approx && p.depth! > 0 ? '<small>about </small>' : ''}${d.value}<small> ${d.unit}</small>`; if (el.innerHTML !== html) el.innerHTML = html; }
-      if (date.current) { const t = p.beat.kind === 'today' || p.beat.kind === 'skin' ? 'Today' : p.ma !== null ? when(p.ma) : p.beat.layer?.kind === 'deep' ? 'Never the surface' : p.beat.kind === 'end' ? 'The centre of the Earth' : p.beat.kind === 'water' ? 'Today' : 'Age not known'; if (date.current.textContent !== t) date.current.textContent = t; }
+      if (el) { const lost = p.depth === null; el.style.display = lost && p.beat.human ? 'none' : ''; el.className = lost ? 'deep lost' : 'deep'; const html = lost ? 'Depth not known' : `${p.approx && p.depth! > 0 ? '<small>about </small>' : ''}${d.value}<small> ${d.unit}</small>`; if (el.innerHTML !== html) el.innerHTML = html; }
+      if (date.current) { const t = p.beat.human ? p.beat.human.date : p.beat.kind === 'today' || p.beat.kind === 'skin' ? 'Today' : p.ma !== null ? when(p.ma) : p.beat.layer?.kind === 'deep' ? 'Never the surface' : p.beat.kind === 'end' ? 'The centre of the Earth' : p.beat.kind === 'water' ? 'Today' : 'Age not known'; if (date.current.textContent !== t) date.current.textContent = t; }
       if (mark.current) mark.current.style.top = `${(T.scroll ? live.current.s / T.scroll : 0) * 100}%`;
       if (number.current && p.beat.gap) number.current.textContent = count(p.beat.gap.years / 1e6 * Math.min(1, Math.max(0.02, (p.t - 0.12) / 0.5)), p.beat.gap.years / 1e6);
       root.current?.style.setProperty('--press', Math.pow(p.index / Math.max(1, T.beats.length - 1), 1.2).toFixed(3));
@@ -96,6 +96,10 @@ export function Dig({ column, sound, children, paused }: { column: Column | null
       <p>{[latText(lats[l.id]), list(alive.slice(0, 3).map(x => x.name))].filter(Boolean).join('. ')}{(alive.length || lats[l.id] != null) ? '.' : ''}</p>
       <button className="sure" onClick={() => setDetail(l)}><u>{l.environment === 'unknown' ? 'Why so empty?' : 'Reconstruction, not a photo'}</u></button>
     </div>}
+    {b?.human && <div className="words plate" key={`h${i}`}>
+      <h2>{b.human.title}</h2><p>{b.human.text}</p>
+      <button className="sure" onClick={() => setPeople(b.human)}><u>Drawing, not a photo</u></button>
+    </div>}
     {(b?.kind === 'rock' || b?.kind === 'water') && l && <div className="words plate" key={`r${i}`}>
       <h2>{l.name}</h2>
       {l.kind === 'unknown' || l.kind === 'deep' ? <p>{l.description}</p> : !l.name.toLowerCase().includes(l.rockLabel.toLowerCase()) && <p>{l.rockLabel}</p>}
@@ -109,19 +113,20 @@ export function Dig({ column, sound, children, paused }: { column: Column | null
     {b?.kind === 'end' && <div className="words plate" key="end"><h2>The centre</h2><p>Everything you have ever known is above you.</p><div className="row"><button className="btn" onClick={() => scrollTo(0, 0)}>Back to the surface</button></div></div>}
 
     {column && b?.kind !== 'gap' && b?.kind !== 'today' && b?.kind !== 'skin' && <div className="gauge" aria-hidden="true"><span className="date" ref={date} /><span className="deep" ref={deep} /></div>}
-    {column && <div className="strip" role="slider" tabIndex={0} aria-label="Depth" aria-valuemin={0} aria-valuemax={tl.beats.length - 1} aria-valuenow={i} aria-valuetext={l?.name ?? (b?.kind === 'gap' ? `${span(b.gap!.years / 1e6)} missing` : b?.kind ?? '')}
+    {column && <div className="strip" role="slider" tabIndex={0} aria-label="Depth" aria-valuemin={0} aria-valuemax={tl.beats.length - 1} aria-valuenow={i} aria-valuetext={b?.human?.title ?? l?.name ?? (b?.kind === 'gap' ? `${span(b.gap!.years / 1e6)} missing` : b?.kind ?? '')}
       onPointerDown={e => { e.currentTarget.setPointerCapture(e.pointerId); drag(e); }} onPointerMove={e => { if (e.buttons) drag(e); }}
       onKeyDown={e => { const n = e.key === 'ArrowDown' ? i + 1 : e.key === 'ArrowUp' ? i - 1 : -1; if (tl.beats[n]) { e.preventDefault(); go(tl.beats[n].s0 + 0.05); } }}>
-      <div className="tube">{tl.beats.map((x, k) => <b key={k} style={{ top: `${x.s0 / tl.scroll * 100}%`, height: `${(x.s1 - x.s0) / tl.scroll * 100 + 0.2}%`, background: x.kind === 'gap' ? '#000' : x.kind === 'today' ? '#8fb2bd' : x.kind === 'skin' ? '#5b4630' : x.kind === 'end' ? '#ffe9c4' : looks[x.layer!.rock].chip }} />)}</div>
+      <div className="tube">{tl.beats.map((x, k) => <b key={k} style={{ top: `${x.s0 / tl.scroll * 100}%`, height: `${(x.s1 - x.s0) / tl.scroll * 100 + 0.2}%`, background: x.kind === 'gap' ? '#000' : x.kind === 'today' ? '#8fb2bd' : x.kind === 'skin' ? '#5b4630' : x.kind === 'end' ? '#ffe9c4' : x.human ? { roman: '#a5492c', river: '#3f6b73', tube: '#d8d2c6' }[x.human.kind] : looks[x.layer!.rock].chip }} />)}</div>
       <span className="mark" ref={mark} />
     </div>}
+    {people && <Sheet title={people.title} onClose={() => setPeople(null)}><p>{people.text}</p><p>{people.more}</p><p>The picture shows the general kind of place, not this one.</p><p>Source: <a href={people.source.url} target="_blank" rel="noreferrer">{people.source.name}</a></p></Sheet>}
     {detail && <LayerSheet layer={detail} scene={b?.kind === 'scene'} onClose={() => setDetail(null)} />}
   </div>;
 }
 
 const count = (v: number, full: number) => (full < 10 ? v.toFixed(1) : full >= 1000 ? Math.round(v).toLocaleString('en-GB') : String(Math.round(v)));
-const m = (v: number) => (v >= 10000 ? `${Math.round(v / 1000).toLocaleString('en-GB')} km` : v < 10 ? `${Number(v.toFixed(1))} m` : `${Math.round(v).toLocaleString('en-GB')} m`);
-const range = (r: Layer['topRange']) => (!r ? 'Not known' : r.max - r.min < 0.06 ? m(r.typ) : `Between ${m(r.min)} and ${m(r.max)}`);
+export const metres = (v: number) => (v >= 10000 ? `${Math.round(v / 1000).toLocaleString('en-GB')} km` : v < 10 ? `${Number(v.toFixed(1))} m` : `${Math.round(v).toLocaleString('en-GB')} m`);
+const range = (r: Layer['topRange']) => (!r ? 'Not known' : r.max - r.min < 0.06 ? metres(r.typ) : `Between ${metres(r.min)} and ${metres(r.max)}`);
 
 export function LayerSheet({ layer: l, scene, onClose }: { layer: Layer; scene?: boolean; onClose: () => void }) {
   return <Sheet title={l.name} onClose={onClose}>

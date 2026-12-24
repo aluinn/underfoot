@@ -20,3 +20,10 @@ export class Hum {
   }
   stop() { this.out.gain.setTargetAtTime(0, this.ctx.currentTime, 0.2); setTimeout(() => this.ctx.close(), 900); }
 }
+
+/** Two soft notes for crossing onto new ground. */
+export function chime() {
+  const c = new AudioContext(), t = c.currentTime;
+  [196, 147].forEach((f, i) => { const o = c.createOscillator(), g = c.createGain(); o.frequency.value = f; g.gain.setValueAtTime(0, t + i * 0.22); g.gain.linearRampToValueAtTime(0.16, t + i * 0.22 + 0.03); g.gain.exponentialRampToValueAtTime(0.0008, t + i * 0.22 + 1.1); o.connect(g).connect(c.destination); o.start(t + i * 0.22); o.stop(t + i * 0.22 + 1.2); });
+  setTimeout(() => c.close(), 1800);
+}

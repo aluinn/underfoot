@@ -1,10 +1,12 @@
-import type { Column, Gap, Layer, Surface } from '@/lib/engine/types';
+import type { Column, Gap, Human, Layer, Surface } from '@/lib/engine/types';
 
 /** One stretch of the descent. World units run downwards; scroll is in screen heights. */
 export type Beat = {
-  kind: 'today' | 'skin' | 'scene' | 'rock' | 'gap' | 'water' | 'end';
+  kind: 'today' | 'skin' | 'scene' | 'rock' | 'gap' | 'water' | 'end' | 'human';
   layer: Layer | null; gap: Gap | null;
   y0: number; y1: number; s0: number; s1: number;
+  /** Which slice of the layer this stretch shows, 0 to 1. */
+  part: [number, number]; human: Human | null;
 };
 
 export interface Timeline { beats: Beat[]; height: number; scroll: number; layers: Layer[]; surface: Surface | null; latitude: number }
@@ -28,13 +30,17 @@ const deepSize: Partial<Record<Layer['rock'], [height: number, scroll: number]>>
 export function makeTimeline(column: Column): Timeline {
   const beats: Beat[] = [];
   let y = 0, s = 0;
-  const add = (kind: Beat['kind'], h: number, scroll: number, layer: Layer | null = null, gap: Gap | null = null) => {
-    beats.push({ kind, layer, gap, y0: y, y1: y + h, s0: s, s1: s + scroll });
+  const add = (kind: Beat['kind'], h: number, scroll: number, layer: Layer | null = null, gap: Gap | null = null, part: [number, number] = [0, 1], human: Human | null = null) => {
+    beats.push({ kind, layer, gap, part, human, y0: y, y1: y + h, s0: s, s1: s + scroll });
     y += h; s += scroll;
   };
   add('today', VIEW * 0.5, 0.7);
   // A thin skin of today's ground, so the first lost world is under something.
   if (column.setting === 'land' && !['people', 'unknown', 'never-surface'].includes(column.layers[0]?.environment)) add('skin', 3.4, 0.45);
+  const people = [...column.human], place = (h: Human) => add('human', 10.5, 1.5, null, null, [0, 1], h);
+  // Things with no known depth come first, just under the streets.
+  people.filter(h => h.depth === null).forEach(place);
+  const sunk = people.filter(h => h.depth !== null).sort((a, b) => a.depth! - b.depth!);
   let lastScene = '', sceneAge = 0;
   for (const l of column.layers) {
     const gap = column.gaps.find(g => g.beforeId === l.id);
@@ -50,7 +56,16 @@ export function makeTimeline(column: Column): Timeline {
     }
     const deep = deepSize[l.rock];
     if (deep) add('rock', deep[0], deep[1], l);
-    else { const h = rockHeight(l); add('rock', h, Math.max(0.7, h / VIEW * 1.05), l); }
+    else {
+      const h = rockHeight(l), t = metres(l), s0 = Math.max(0.7, h / VIEW * 1.05); let from = 0;
+      // A tunnel cuts through whichever layer its depth falls in.
+      while (sunk.length && t && sunk[0].depth! < l.base!) {
+        const it = sunk.shift()!, to = Math.min(0.85, Math.max(from + 0.15, (it.depth! - l.top!) / t)), slab = Math.max(4.5, h * (to - from));
+        add('rock', slab, Math.max(0.6, slab / VIEW), l, null, [from, to]); place(it); from = to;
+      }
+      const rest = from ? Math.max(4.5, h * (1 - from)) : h;
+      add('rock', rest, from ? Math.max(0.6, rest / VIEW) : s0, l, null, [from, 1]);
+    }
   }
   add('end', VIEW * 0.5, 0.6);
   return { beats, height: y, scroll: s, layers: column.layers, surface: column.surface, latitude: column.lat };
@@ -72,11 +87,13 @@ export function positionAt(tl: Timeline, scroll: number): Position {
   const y = lerp(beat.y0, beat.y1, t), l = beat.layer;
   let depth: number | null = 0, approx = false, ma: number | null = 0;
   if (beat.kind === 'rock' || beat.kind === 'water') {
-    depth = l!.top === null ? null : l!.base === null ? (t < 0.02 ? l!.top : null) : lerp(l!.top, l!.base, t);
+    depth = l!.top === null ? null : l!.base === null ? (t < 0.02 ? l!.top : null) : lerp(l!.top, l!.base, lerp(...beat.part, t));
     approx = l!.depthConfidence !== 'measured';
-    ma = l!.age ? lerp(l!.age.young, l!.age.old, t) : null;
+    ma = l!.age ? lerp(l!.age.young, l!.age.old, lerp(...beat.part, t)) : null;
   } else if (beat.kind === 'scene') {
     depth = l!.top; approx = l!.confidence !== 'measured'; ma = l!.age?.young ?? null;
+  } else if (beat.kind === 'human') {
+    depth = beat.human!.depth; approx = true;
   } else if (beat.kind === 'gap') {
     const next = tl.layers.find(x => x.id === beat.gap!.beforeId)!;
     depth = next.top; approx = next.confidence !== 'measured'; ma = lerp(beat.gap!.fromMa, beat.gap!.toMa, t);
