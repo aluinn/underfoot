@@ -5,18 +5,21 @@ import { fetchArea, fetchColumn, searchPlaces, type Spot } from '@/lib/client';
 import type { Column } from '@/lib/engine/types';
 import { testPlaces } from '@/lib/places';
 import { LookDown } from '@/look/LookDown';
+import { Cores, ShareCore } from '@/share/CoreSheets';
+import { saveCore, type Core } from '@/share/cores';
 import { Walk } from '@/walk/Walk';
 import { AllLayers } from './AllLayers';
 import { Credits } from './Credits';
 import { Dig } from './Dig';
 import { Sheet } from './Sheet';
 
-type Open = null | 'where' | 'places' | 'menu' | 'layers' | 'credits';
+type Open = null | 'where' | 'places' | 'menu' | 'layers' | 'credits' | 'cores' | 'share';
 type Mode = 'dig' | 'walk' | 'look';
 
 export function Underfoot() {
   const [spot, setSpot] = useState<Spot | null>(null), [column, setColumn] = useState<Column | null>(null), [busy, setBusy] = useState(false), [error, setError] = useState('');
   const [open, setOpen] = useState<Open>(null), [mode, setMode] = useState<Mode>('dig'), [sound, setSound] = useState(false), [real, setReal] = useState(false);
+  const [core, setCore] = useState<{ core: Core; fresh: boolean } | null>(null);
   const goal = useRef<Mode>('dig'), soundOn = useRef(sound); soundOn.current = sound;
 
   const visit = useCallback(async (s: Spot, ready: Column | null = null) => {
@@ -33,10 +36,11 @@ export function Underfoot() {
   };
   const close = useCallback(() => setOpen(null), []), softly = useCallback(() => { if (soundOn.current) chime(); }, []);
   const enter = (m: Mode) => { goal.current = m; if (spot) { setOpen(null); setMode(m); } else setOpen('where'); };
+  const keep = () => { if (!column) return; const c = saveCore(spot?.name ?? null, column); if (c) { setCore({ core: c, fresh: true }); setOpen('share'); } else { setError('This browser won’t let us save anything.'); setOpen(null); } };
   const moved = useCallback((s: Spot) => setSpot(s), []), found = useCallback((c: Column) => setColumn(c), []);
 
   return <main className={mode === 'walk' ? 'walking' : undefined}>
-    <Dig column={column} sound={sound && mode === 'dig'} paused={mode !== 'dig'}>
+    <Dig onSave={keep} column={column} sound={sound && mode === 'dig'} paused={mode !== 'dig'}>
       {!spot ? <><h2 style={{ fontSize: 'clamp(66px, 21vw, 190px)' }}>Underfoot</h2><p>Scroll down through the ground beneath you. Every layer was once the surface.</p>
         {error && <p className="warn">{error}</p>}
         <div className="row"><button className="btn" onClick={() => { goal.current = 'dig'; setOpen('where'); }} disabled={busy}>{busy ? 'Finding you…' : 'Dig where I am'}</button><button className="btn quiet" onClick={() => setOpen('places')}>Choose a place</button></div></>
@@ -54,11 +58,15 @@ export function Underfoot() {
       <li><button onClick={() => setOpen('places')}>Choose a place</button></li>
       <li><button onClick={() => enter('walk')}>Walk<small>A map of what you’re standing on, and what happened nearby</small></button></li>
       {column && <li><button onClick={() => enter('look')}>Look down<small>Open a hole in the ground through your camera</small></button></li>}
+      {column && <li><button onClick={keep}>Save this core<small>Keep it on this device, or share a picture</small></button></li>}
+      <li><button onClick={() => setOpen('cores')}>Saved cores</button></li>
       {column && <li><button onClick={() => setOpen('layers')}>All layers<small>A plain list, with sources</small></button></li>}
       <li><button aria-pressed={sound} onClick={() => setSound(s => !s)}>Sound is {sound ? 'on' : 'off'}<small>A hum that deepens as you go down</small></button></li>
       <li><button onClick={() => setOpen('credits')}>Sources and privacy</button></li>
     </ul></Sheet>}
     {open === 'layers' && column && <AllLayers column={column} onClose={close} />}
+    {open === 'cores' && <Cores onClose={close} onShare={c => { setCore({ core: c, fresh: false }); setOpen('share'); }} onOpen={c => { setMode('dig'); setReal(false); visit({ lat: c.column.lat, lng: c.column.lng, name: c.name }, c.column); }} />}
+    {open === 'share' && core && <ShareCore core={core.core} justSaved={core.fresh} onClose={close} />}
     {open === 'credits' && <Credits onClose={close} />}
     {open === 'where' && <Sheet title="Your location" onClose={close}>
       <p>To look up the rock below you, Underfoot needs to know where you are. Your phone will ask next.</p>

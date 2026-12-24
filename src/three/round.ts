@@ -21,7 +21,8 @@ export function rockMaterial(l: Layer, baked: Baked): THREE.MeshStandardMaterial
 export function roundLayer(l: Layer, i: number, baked: Baked, top: number, height: number, o: RoundOptions, detail: number): THREE.Group {
   const cols = 140, rows = Math.max(6, Math.round(height * 9)), pos: number[] = [], uv: number[] = [], idx: number[] = [], group = new THREE.Group(), side = o.inside ? -1 : 1;
   for (let r = 0; r <= rows; r++) for (let c = 0; c <= cols; c++) {
-    const a = (c / cols * 2 - 1) * Math.PI, t = r / rows, y = -top - height * t + o.seam(a, i) * (1 - t) + o.seam(a, i + 1) * t, k = o.radius(a, y);
+    // The texture's join goes where nobody looks: behind you in a hole, at the back of a core.
+    const a = (c / cols * 2 - (o.inside ? 1 : 0)) * Math.PI, t = r / rows, y = -top - height * t + o.seam(a, i) * (1 - t) + o.seam(a, i + 1) * t, k = o.radius(a, y);
     pos.push(Math.sin(a) * k, y, -Math.cos(a) * k); uv.push(side * a * o.size / TILE + i * 0.37, y / TILE + i * 0.61);
     if (r < rows && c < cols) { const p = r * (cols + 1) + c, q = p + cols + 1; if (o.inside) idx.push(p, q, p + 1, q, q + 1, p + 1); else idx.push(p, p + 1, q, q, p + 1, q + 1); }
   }
