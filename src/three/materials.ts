@@ -8,9 +8,8 @@ const families = {
   chalk: `
     float b = fbm(p*vec2(1.,1.5), vec2(8.,12.), 6), fine = fbm(p*8., vec2(64.), 4);
     float bed = vn(vec2(p.x*.5, p.y*3.+b*.8), vec2(4.,24.));
-    vec3 v = vor(p*vec2(1.2,1.)*1.+vec2(b,fine)*.35, vec2(8.*1.2>9.?9.6:9.6,8.), .9);
-    v = vor(p+vec2(b,fine)*.35, vec2(8.), .9);
-    float j = crack(v, .035);
+    vec3 v = vor(p*.5+vec2(b,vn(p*3.,vec2(24.)))*.16, vec2(4.), .95);
+    float j = mix(1., crack(v, .012), smoothstep(.35,.6,fbm(p+11.,vec2(8.),3)));
     float scrape = fbm(vec2(p.x*2.+p.y*1., p.y*14.), vec2(16.,112.), 3);
     h = .5 + (b-.5)*.55 + (fine-.5)*.22 + (scrape-.5)*.12 - (1.-j)*.16;
     c = mix(uA, uB, smoothstep(.3,.75,b)); c = mix(c, uC, smoothstep(.72,.9,bed)*.4);
@@ -18,14 +17,15 @@ const families = {
     r = .92;`,
   clay: `
     float b = fbm(p, vec2(8.), 5), fine = fbm(p*vec2(6.,10.), vec2(48.,80.), 4);
-    vec2 w = p*vec2(1.,1.)+vec2(fbm(p*1., vec2(8.),3), b)*1.1;
-    vec3 v = vor(w, vec2(8.), 1.), v2 = vor(w*2.+4., vec2(16.), 1.);
-    float j = crack(v,.05), j2 = crack(v2,.04);
-    float lam = vn(vec2(p.x*1.,p.y*9.+b*3.), vec2(8.,72.));
-    h = .5 + (b-.5)*.7 + (v.z-.5)*.22 + (fine-.5)*.06 - (1.-j)*.22 - (1.-j2)*.07;
-    c = mix(uA, uB, b*.8+v.z*.35); c = mix(c, uC, (1.-j)*.55*smoothstep(.4,.7,fbm(p+9.,vec2(8.),3)));
-    c *= .9+.16*lam; c *= mix(.62,1.,j);
-    r = mix(.34, .72, smoothstep(.35,.7, b+fine*.3)) ;`,
+    vec2 w = p*.5+vec2(fbm(p, vec2(8.),3), b)*.95;
+    vec3 v = vor(w, vec2(4.), 1.), v2 = vor(w*3.+4., vec2(12.), 1.);
+    float j = crack(v,.022), j2 = mix(1., crack(v2,.02), smoothstep(.45,.6,fbm(p+4.,vec2(8.),3)));
+    float smear = fbm(vec2(p.x*1.+p.y*.5, p.y*5.+b*4.), vec2(8.,40.), 4), lam = vn(vec2(p.x*.5,p.y*5.+b*2.), vec2(4.,40.));
+    float fold = abs(fbm(p*vec2(1.,2.)+b*1.6, vec2(8.,16.), 4)-.5)*2.;
+    h = .5 + (b-.5)*.75 + (smear-.5)*.34 - fold*.18 + (v.z-.5)*.16 + (fine-.5)*.05 - (1.-j)*.16 - (1.-j2)*.05;
+    c = mix(uA, uB, clamp(b*.7+smear*.5+(v.z-.5)*.2,0.,1.)); c = mix(c, uC, (1.-smoothstep(0.,.09,v.y-v.x))*.35*smoothstep(.45,.7,fbm(p+9.,vec2(8.),3)));
+    c *= .9+.16*lam; c *= mix(.6,1.,j);
+    r = mix(.2, .62, smoothstep(.3,.68, smear*.7+b*.4));`,
   laminated: `
     float b = fbm(p, vec2(8.), 5), warp = fbm(vec2(p.x*.5,p.y*1.), vec2(4.,8.), 3);
     float y = p.y*6. + warp*2.2;
@@ -36,19 +36,22 @@ const families = {
     c = mix(uA, uB, l1*.7+l2*.3); c = mix(c, uC, smoothstep(.7,.86,vn(vec2(p.x*.5,y*.5),vec2(4.,24.)))*.7);
     c *= .75 + .4*h; r = .78 - .2*step1*fine;`,
   crossbed: `
-    float warp = fbm(p*.5, vec2(4.), 3);
-    float y = p.y + warp*.5, set = floor(y), fy = fract(y);
-    float ang = mix(.35,.95,h21(vec2(mod(set,8.),3.))) * (h21(vec2(mod(set,8.),9.))>.35?1.:-1.);
-    float curve = pow(fy, 1.6);
-    float k = floor(4.+3.*h21(vec2(mod(set,8.),5.)));
-    float lam = vn(vec2((p.x + ang*curve*2.2)*k, mod(set,8.)*7.), vec2(8.*k, 64.));
-    float lam2 = vn(vec2((p.x + ang*curve*2.2)*k*3., mod(set,8.)*5.), vec2(24.*k, 64.));
-    float grain = vn(p*40., vec2(320.)), gr2 = fbm(p*10., vec2(80.), 4), b = fbm(p, vec2(8.), 4);
-    float seam = smoothstep(0.,.05,fy)*smoothstep(1.,.96,fy);
-    h = .42 + (lam-.5)*.32 + (lam2-.5)*.14 + (gr2-.5)*.2 + (grain-.5)*.08 + (b-.5)*.35 - (1.-seam)*.2;
-    c = mix(uA, uB, lam*.65+lam2*.35); c = mix(c, uC, smoothstep(.66,.9,vn(vec2(p.x*.5,y*2.),vec2(4.,16.)))*.55);
-    c *= .82+.3*grain*gr2+.14*b; c *= mix(.7,1.,seam);
-    r = .9;`,
+    // uD: 0 is soft bedded sand, 1 is hard cross-bedded rock
+    float warp = fbm(p*.5, vec2(4.), 3), b = fbm(p, vec2(8.), 5);
+    float y = p.y*.75 + (warp-.5)*2.6 + .32*sin(p.y*1.5707963+1.) + (b-.5)*.25, set = floor(y), fy = fract(y), sd = mod(set,6.);
+    float ang = mix(.25,.8,h21(vec2(sd,3.))) * (h21(vec2(sd,9.))>.3?1.:-1.), curve = pow(fy, 1.7);
+    float k = floor(3.+3.*h21(vec2(sd,5.)));
+    float tilt = (p.x + ang*curve*3.)*k;
+    float lam = fbm(vec2(tilt, sd*7.+fy*.6), vec2(8.*k, 64.), 3), lam2 = vn(vec2(tilt*4., sd*5.), vec2(32.*k, 64.));
+    float flat1 = fbm(vec2(p.x*.5, p.y*7.+b*4.), vec2(4.,56.), 4);
+    lam = mix(flat1, lam, uD); lam2 = mix(flat1, lam2, uD*.8+.1);
+    float grain = vn(p*40., vec2(320.)), gr2 = fbm(p*10., vec2(80.), 4);
+    float seam = mix(1., smoothstep(0.,.05+.05*b,fy), uD*smoothstep(.35,.6,vn(vec2(p.x*.75+sd,sd),vec2(6.,8.))));
+    vec3 bu = vor(p*1.5+b, vec2(12.), 1.); float burrow = smoothstep(.2,.1,bu.x)*step(.72,bu.z)*(1.-uD);
+    h = .44 + (lam-.5)*.42 + (lam2-.5)*.1*uD + (gr2-.5)*.24 + (grain-.5)*.07 + (b-.5)*.5 - (1.-seam)*.13 - burrow*.12;
+    c = mix(uA, uB, clamp(lam*.9+lam2*.25-.08,0.,1.)); c = mix(c, uC, max(smoothstep(.56,.75,fbm(vec2(p.x*.5,y*2.),vec2(4.,12.),3))*.5, burrow*.6));
+    c *= .8+.34*grain*gr2+.22*b; c *= mix(.78,1.,seam);
+    r = .92;`,
   granular: `
     float b = fbm(p, vec2(8.), 5), f1 = fbm(p*7., vec2(56.), 5), grain = vn(p*36., vec2(288.));
     vec3 v = vor(p*4.+b, vec2(32.), 1.), v2 = vor(p*11.+f1, vec2(88.), 1.);
@@ -133,9 +136,9 @@ export interface Look {
 
 export const looks: Record<Rock, Look> = {
   chalk: { family: 'chalk', a: 0xd9d4c6, b: 0xf6f3ea, c: 0xb9b6aa, relief: 0.3, stones: 'flint-bands', chip: '#ece8dc' },
-  clay: { family: 'clay', a: 0x34434b, b: 0x71848c, c: 0x8a6a45, relief: 0.34, chip: '#5a6b74' },
+  clay: { family: 'clay', a: 0x2b3d4a, b: 0x6b8493, c: 0x8a6a45, relief: 0.5, chip: '#566d7b' },
   silt: { family: 'granular', a: 0x4d4334, b: 0x7b6c54, c: 0x958264, d: 0.4, relief: 0.2, chip: '#6d6049' },
-  sand: { family: 'crossbed', a: 0xb08d55, b: 0xd9bd84, c: 0x8d6a3c, relief: 0.2, chip: '#c9aa70' },
+  sand: { family: 'crossbed', a: 0xa88550, b: 0xdcc48f, c: 0x8d6a3c, d: 0.12, relief: 0.34, chip: '#c9aa70' },
   gravel: { family: 'granular', a: 0x7a5630, b: 0xa77c49, c: 0xc6a476, d: 0.8, relief: 0.3, stones: 'gravel', chip: '#b0834c' },
   till: { family: 'granular', a: 0x453c35, b: 0x6e6155, c: 0x8b8177, d: 1, relief: 0.32, stones: 'boulders', chip: '#675a4e' },
   soil: { family: 'granular', a: 0x241a12, b: 0x4a3625, c: 0x6d5339, d: 1.3, relief: 0.4, chip: '#3a2a1d' },
@@ -145,7 +148,7 @@ export const looks: Record<Rock, Look> = {
   dolomite: { family: 'blocky', a: 0x8d7a66, b: 0xc0a98d, c: 0xd6c4a8, relief: 0.4, chip: '#b19b80' },
   sandstone: { family: 'crossbed', a: 0x9a7c55, b: 0xcfb285, c: 0x7c5a38, relief: 0.32, chip: '#bd9f72' },
   'red-sandstone': { family: 'crossbed', a: 0x7e2f1c, b: 0xbd6038, c: 0x521c12, relief: 0.34, chip: '#a4492b' },
-  greensand: { family: 'crossbed', a: 0x46563f, b: 0x8a9470, c: 0x2f3d30, relief: 0.24, chip: '#6d7a58' },
+  greensand: { family: 'crossbed', a: 0x3f5140, b: 0x8d9a78, c: 0x26352a, d: 0, relief: 0.42, chip: '#6d7a58' },
   mudstone: { family: 'laminated', a: 0x37363a, b: 0x605d5c, c: 0x7f7668, relief: 0.34, chip: '#514f50' },
   shale: { family: 'laminated', a: 0x2b2a2f, b: 0x534e52, c: 0x7a5f4a, relief: 0.4, chip: '#454247' },
   siltstone: { family: 'laminated', a: 0x5c5044, b: 0x8d7d69, c: 0xa8967c, relief: 0.32, chip: '#7c6d5b' },
