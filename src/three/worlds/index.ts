@@ -115,8 +115,9 @@ export function createWorld(kind: Setting, ctx: WorldContext): World {
       add(motes(Math.round(160 * many), 0xf3efc0, 0.05, [22, 10, 18], -0.004, uTime, { sway: 2, glow: true, opacity: 0.5 })); break;
     }
     case 'desert': {
-      const h = (x: number, z: number) => { const u = x * 0.09 + z * 0.17 + f(x * 0.05, z * 0.05) * 2.6, w = u - Math.floor(u); return (w < 0.7 ? w / 0.7 : (1 - w) / 0.3) * (1 + -z * 0.075) * THREE.MathUtils.smoothstep(-z, 1, 14) + f(x * 0.3, z * 0.3) * 0.25; };
-      base({ top: 0x5a8bb0, mid: 0xe1c79a, low: 0xf0c48a, sun: [0.2, 0.22, 0.11, 1.1], sunColor: 0xffd793 }, { a: 0xb8683a, b: 0xdd9a5c, c: 0x9c4f2c, height: h, pattern: 'ripples', scale: 1.5 }, 0.011, { sun: 0xffd9a0, sunPower: 4.6, at: [15, 6, -8], fill: 0xd8c3a5, under: 0x8a4a26, power: 0.9 });
+      // Long windward backs, short steep lee faces, crests that wander.
+      const h = (x: number, z: number) => { const u = x * 0.028 - z * 0.062 + f(x * 0.035, z * 0.03, 2) * 1.9, w = u - Math.floor(u), s = w < 0.72 ? THREE.MathUtils.smootherstep(w / 0.72, -0.15, 1.35) / 0.93 : Math.pow((1 - w) / 0.28, 1.15); return s * (1.1 - z * 0.062) * THREE.MathUtils.smoothstep(-z, 0, 9) * (0.55 + 0.75 * f(x * 0.03 + 4, z * 0.05, 2)) + 0.05; };
+      base({ top: 0x5a8bb0, mid: 0xe1c79a, low: 0xf0c48a, sun: [0.2, 0.22, 0.11, 1.1], sunColor: 0xffd793 }, { a: 0xc67a45, b: 0xdc9a5e, c: 0xb8663a, height: h, pattern: 'dunes', fine: true }, 0.009, { sun: 0xffd9a0, sunPower: 5, at: [15, 5.5, -5], fill: 0xd8c3a5, under: 0x8a4a26, power: 0.9 });
       add(motes(Math.round(200 * many), 0xf0c48f, 0.035, [30, 4, 20], 0.01, uTime, { sway: 9, opacity: 0.5 })); break;
     }
     case 'ice-sheet': {
@@ -132,12 +133,16 @@ export function createWorld(kind: Setting, ctx: WorldContext): World {
       trees(h, dry); if (has('mammoth')) herd(L.mammoth, [[0.8, -18, 1.1, 0], [-3.4, -22, 1, 0.2], [5, -25, 1.05, -0.1]], h); break;
     }
     case 'eruption': {
-      const h = (x: number, z: number) => (f(x * 0.4, z * 0.4) - 0.5) * 0.9 + Math.max(0, 15 - Math.hypot(x + 9, z + 58) * 0.62) + THREE.MathUtils.smoothstep(-z, 30, 80) * 2;
-      base({ top: 0x17141c, mid: 0x4a2a2a, low: 0xa2482a, cloud: 0.95, cloudColor: 0x3c2f33, sun: [-0.16, 0.3, 0.12, 1.5], sunColor: 0xff6a24 }, { a: 0x17161a, b: 0x302c2e, c: 0x45312b, height: h, pattern: 'lava', scale: 0.8, rough: 0.6 }, 0.015, { sun: 0xff8a4a, sunPower: 2.6, at: [-9, 8, -18], fill: 0x6a4a52, under: 0x40180c, power: 1.1 });
-      const k = Math.round(520 * many), seeds = new Float32Array(k * 3).map(() => rnd()), g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.BufferAttribute(seeds, 3));
-      const m = new THREE.ShaderMaterial({ transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, uniforms: { uTime }, vertexShader: 'uniform float uTime; varying float vT; void main(){ vec3 s=position; float t=fract(uTime*(.16+.1*s.z)+s.x*7.); vT=t; float a=s.y*6.28, v=(.4+s.z)*3.6; vec3 p=vec3(-9.+cos(a)*v*t*1.7, 14.6+t*(19.+s.z*12.)-t*t*(34.+s.x*8.), -57.+sin(a)*v*t); vec4 mv=modelViewMatrix*vec4(p,1.); gl_Position=projectionMatrix*mv; gl_PointSize=(3.4-2.*t)*(.6+s.z)*230./-mv.z*.55; }', fragmentShader: 'varying float vT; void main(){ float d=length(gl_PointCoord-.5); gl_FragColor=vec4(mix(vec3(1.,.82,.4),vec3(.9,.16,.02),vT)*smoothstep(.5,.1,d)*(1.-vT*.5),1.); }' });
+      // Runny basalt pours from long cracks. Stickier ash and rhyolite build a steep cone.
+      const cone = ctx.rock === 'tuff' || ctx.rock === 'rhyolite', bend = (x: number) => Math.sin(x * 0.17 + ctx.seed) * 3 + (f(x * 0.2, 5) - 0.5) * 3;
+      const h = (x: number, z: number) => (f(x * 0.4, z * 0.4) - 0.5) * 0.9 + (cone ? Math.max(0, 15 - Math.hypot(x + 9, z + 58) * 0.62) : 2.6 * Math.exp(-(((z + 33 - bend(x)) / 4.5) ** 2)) * (0.6 + f(x * 0.35, 9) * 0.8)) + THREE.MathUtils.smoothstep(-z, 40, 85) * f(x * 0.05, z * 0.05) * 11;
+      base({ top: 0x14131a, mid: 0x352629, low: 0x7a3b28, cloud: 0.95, cloudColor: 0x3a3135, sun: cone ? [-0.16, 0.3, 0.12, 1.5] : [0, 0.03, 0.3, 0.9], sunColor: 0xff6a24 }, { a: 0x17161a, b: 0x322e2f, c: 0x40322d, height: h, pattern: 'lava', scale: 0.7, rough: 0.6 }, 0.015, { sun: 0xff9a5a, sunPower: 2.2, at: [-4, 7, -24], fill: 0x7a6670, under: 0x40180c, power: 1.3 });
+      const k = Math.round((cone ? 520 : 1700) * many), vents = Array.from({ length: 9 }, (_, i) => { const x = (i - 4) * 5 + (rnd() - 0.5) * 4; return [x, 1.6 + rnd(), -33 + bend(x), cone ? 1 : 0.35 + rnd() * 0.75]; });
+      const seeds = new Float32Array(k * 3).map(() => rnd()), at = new Float32Array(k * 4); for (let i = 0; i < k; i++) at.set(cone ? [-9, 14.6, -57, 1] : vents[i % 9], i * 4);
+      const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.BufferAttribute(seeds, 3)); g.setAttribute('vent', new THREE.BufferAttribute(at, 4));
+      const m = new THREE.ShaderMaterial({ transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, uniforms: { uTime }, vertexShader: 'attribute vec4 vent; uniform float uTime; varying float vT; void main(){ vec3 s=position; float t=fract(uTime*(.16+.1*s.z)+s.x*7.); vT=t; float a=s.y*6.28, v=(.4+s.z)*3.6, k=vent.w; vec3 p=vent.xyz+vec3(cos(a)*v*t*1.5*k, (t*(19.+s.z*12.)-t*t*(26.+s.x*8.))*k, sin(a)*v*t*k); vec4 mv=modelViewMatrix*vec4(p,1.); gl_Position=projectionMatrix*mv; gl_PointSize=(3.4-2.*t)*(.6+s.z)*126./-mv.z; }', fragmentShader: 'varying float vT; void main(){ float d=length(gl_PointCoord-.5); gl_FragColor=vec4(mix(vec3(1.,.8,.4),vec3(.9,.16,.02),vT)*smoothstep(.5,.1,d)*(1.-vT*.5),1.); }' });
       const p = add(new THREE.Points(g, m)); p.frustumCulled = false;
-      const glow = new THREE.PointLight(0xff5a18, 900, 60, 1.6); glow.position.set(-9, 20, -50); add(glow); movers.push(t => { glow.intensity = 800 + Math.sin(t * 3.1) * 140 + Math.sin(t * 7.7) * 90; });
+      const glow = new THREE.PointLight(0xff5a18, 900, 60, 1.6); glow.position.set(cone ? -9 : 0, cone ? 20 : 7, cone ? -50 : -27); add(glow); movers.push(t => { glow.intensity = 800 + Math.sin(t * 3.1) * 140 + Math.sin(t * 7.7) * 90; });
       add(motes(Math.round(300 * many), 0xff8a3a, 0.045, [30, 12, 22], -0.03, uTime, { sway: 5, glow: true })); break;
     }
     case 'evaporating-sea': {
@@ -147,13 +152,35 @@ export function createWorld(kind: Setting, ctx: WorldContext): World {
     }
     case 'hot-soil': {
       const { h, dry } = valley(1, 0.5, 8);
-      base({ top: 0x68808a, mid: 0xb0b6a4, low: 0xd6bd98, cloud: 0.95, cloudColor: 0xb7bab2, sun: [0.15, 0.3, 0.2, 0.35], sunColor: 0xffe3b0 }, { a: 0x7d2f18, b: 0xae5228, c: 0x5c2313, height: h, pattern: 'cracks', rough: 0.55 }, 0.026, { sun: 0xffe6c0, sunPower: 2.2, at: [8, 14, -6], fill: 0xbec8bd, under: 0x6a2a14, power: 1.6 });
+      base({ top: 0x68808a, mid: 0xb0b6a4, low: 0xd6bd98, cloud: 0.95, cloudColor: 0xb7bab2, sun: [0.15, 0.3, 0.2, 0.35], sunColor: 0xffe3b0 }, { a: 0x7d2f18, b: 0xae5228, c: 0x5c2313, height: h, pattern: 'plain', rough: 0.6 }, 0.026, { sun: 0xffe6c0, sunPower: 2.2, at: [8, 14, -6], fill: 0xbec8bd, under: 0x6a2a14, power: 1.6 });
       add(water(0, 0x6a2c18, 0xd8b994, uTime, 0.6)); trees(h, dry, -13); break;
     }
     case 'today': {
-      const h = (x: number, z: number) => (f(x * 0.14, z * 0.14) - 0.5) * 1.1 + THREE.MathUtils.smoothstep(-z, 22, 80) * f(x * 0.05, z * 0.05) * 9;
-      base({ top: 0x4d8fc0, mid: 0xaed3e2, low: 0xf1ead2, cloud: 0.62, sun: [0.2, 0.26, 0.13, 0.8], sunColor: 0xfff0c8 }, { a: 0x3f5a26, b: 0x6c8a3a, c: 0x8b9a4e, height: h, pattern: 'plain', scale: 1.3 }, 0.013, { sun: 0xfff0cf, sunPower: 3.4, at: [11, 12, -4], fill: 0xc3dde8, under: 0x4a5a2a, power: 1.5 });
-      for (let k = 0; k < 2; k++) L.plant(scene, L.tuft(k + 5, 22, 0.42), k ? 0x86a043 : 0x5f8433, L.spread(Math.round(900 * many), ctx.seed + 40 + k, 5, [0, -13], [0.55, 1.35], (x, z) => h(x, z) * THREE.MathUtils.smoothstep(-z, 0, 2.5)));
+      // Dressed to match what a satellite sees here now. Nothing recorded, nothing drawn but bare ground.
+      const c = ctx.surface, lat = Math.abs(ctx.latitude ?? 50), cold = lat > 55, wet = c === 'water' || c === 'wetland' || c === 'mangroves';
+      const green: [number, number, number] = [0x3f5a26, 0x6c8a3a, 0x8b9a4e];
+      const [a, b, d] = c === 'bare' ? (lat < 38 ? [0xa97f52, 0xcfa977, 0x8f6a47] : [0x5d5852, 0x8a837a, 0x6b6a55]) : c === 'snow' ? [0xc3d4dd, 0xf2f6f8, 0xdfe8ec] : c === 'built' ? [0x5f5c58, 0x8b8782, 0x77726b] : c === 'crops' ? [0x6a5a34, 0x9a8a4a, 0x7f8f43] : c === 'shrubs' ? [0x77683f, 0xa39263, 0x66703c] : c === 'moss' ? [0x4f5636, 0x7b8152, 0x5b554c] : c === null || c === 'water' ? [0x7a7163, 0x9a8f7f, 0x6a6458] : green;
+      const flat = c === 'built' ? 0.12 : wet ? 0.35 : 1;
+      const h = (x: number, z: number) => ((f(x * 0.14, z * 0.14) - 0.5) * 1.1 + THREE.MathUtils.smoothstep(-z, 22, 80) * f(x * 0.05, z * 0.05) * (c === 'water' ? 0 : 9)) * flat - (c === 'water' ? 0.75 * THREE.MathUtils.smoothstep(-z, 0.5, 3) : 0);
+      const near = (x: number, z: number) => h(x, z) * THREE.MathUtils.smoothstep(-z, 0, 2.5), anywhere = () => true;
+      base({ top: 0x4d8fc0, mid: 0xaed3e2, low: c === 'bare' && lat < 38 ? 0xf0dcb8 : 0xe9e8dc, cloud: c === 'bare' && lat < 38 ? 0.1 : 0.62, sun: [0.2, 0.26, 0.13, 0.8], sunColor: 0xfff0c8 }, { a, b, c: d, height: h, pattern: 'plain', scale: c === 'built' ? 0.8 : 1.3 }, c === 'built' ? 0.027 : 0.013, { sun: 0xfff0cf, sunPower: 3.4, at: [11, 12, -4], fill: 0xc3dde8, under: 0x4a4a3a, power: 1.5 });
+      const lawn = (count: number, size: [number, number], tints: [number, number], far = -13) => { for (let k = 0; k < 2; k++) L.plant(scene, L.tuft(k + 5, 22, 0.42), tints[k], L.spread(Math.round(count * many), ctx.seed + 40 + k, 5, [0, far], size, near)); };
+      if (c === 'grass' || c === 'trees') lawn(900, [0.55, 1.35], [0x5f8433, 0x86a043]);
+      if (c === 'crops') lawn(1300, [0.8, 1.1], [0x7c9a3a, 0xb0a24a], -20);
+      if (c === 'shrubs') lawn(110, [0.5, 1.5], [0x7a7f45, 0x9a8c55], -26);
+      if (c === 'moss') lawn(260, [0.2, 0.45], [0x6d7a40, 0x8f8a58]);
+      if (c === 'wetland' || c === 'mangroves') lawn(700, [0.7, 1.9], [0x6d8440, 0x9a9a58], -18);
+      if (wet) add(water(c === 'water' ? -0.12 : 0.02, 0x2d5566, 0xcfe2e6, uTime, 0.8));
+      if (c === 'trees' || c === 'mangroves') { if (cold) for (let k = 0; k < 2; k++) L.plant(scene, L.conifer(9, k + 3), k ? 0x4a6a4a : 0x3d5a42, L.spread(Math.round(26 * many), ctx.seed + k, 9, [-12, -50], [0.6, 1.25], h, anywhere)); else for (let k = 0; k < 2; k++) { const t = L.broadleaf(8, k + ctx.seed), s = L.spread(Math.round(20 * many), ctx.seed + k, 9, [-12, -50], [0.7, 1.2], h, anywhere); add(instances(t.wood, L.matte(0x4b3a2c, 1), s)); L.plant(scene, t.leaves, k ? 0x6f8a45 : 0x567542, s); } }
+      if (c === 'built') {
+        // Plain blocks in haze: "a town is here", not a picture of this street.
+        const box = new THREE.BoxGeometry(1, 1, 1).translate(0, 0.5, 0), mat = L.matte(0xffffff, 0.9);
+        mat.onBeforeCompile = s => { s.vertexShader = s.vertexShader.replace('#include <common>', '#include <common>\nvarying vec3 vB; varying vec3 vN2;').replace('#include <begin_vertex>', '#include <begin_vertex>\nvB = (instanceMatrix*vec4(position,1.)).xyz; vN2 = normal;'); s.fragmentShader = s.fragmentShader.replace('#include <common>', '#include <common>\nvarying vec3 vB; varying vec3 vN2;').replace('#include <color_fragment>', '#include <color_fragment>\nif(abs(vN2.y)<.5){ vec2 q=vec2(abs(vN2.x)>.5?vB.z:vB.x, vB.y)/vec2(.95,1.35), w=fract(q); float n=step(.28,w.x)*step(w.x,.72)*step(.25,w.y)*step(w.y,.78); diffuseColor.rgb*=mix(1.,.34,n); }'); };
+        mat.customProgramCacheKey = () => 'block';
+        const o = new THREE.InstancedMesh(box, mat, 46), mm = new THREE.Matrix4(), q = new THREE.Quaternion(), col = new THREE.Color();
+        for (let i = 0; i < 46; i++) { const row = i % 3, x = (i - 23) * 1.55 + rnd(), w = 3 + rnd() * 3, t = 4 + rnd() * 5 + row * 3.4; o.setMatrixAt(i, mm.compose(new THREE.Vector3(x * (1 + row * 0.5), -0.3, -19 - row * 9 - rnd() * 3), q, new THREE.Vector3(w, t, 5))); o.setColorAt(i, col.set([0xb7a68d, 0xa5786a, 0xcfc6b6, 0x9a958c, 0xc0b09a][Math.floor(rnd() * 5)])); }
+        o.frustumCulled = false; add(o);
+      }
       break;
     }
     default: {

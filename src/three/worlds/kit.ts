@@ -1,7 +1,8 @@
 import * as THREE from 'three';
+import type { Rock, Surface } from '@/lib/engine/types';
 import { random } from '../stones';
 
-export interface WorldContext { young: number; old: number; latitude: number | null; life: Set<string>; width: number; seed: number; detail: number; motion: boolean }
+export interface WorldContext { young: number; old: number; latitude: number | null; life: Set<string>; width: number; seed: number; detail: number; motion: boolean; rock: Rock | null; surface: Surface | null }
 export interface World { scene: THREE.Scene; update(time: number, eye: number): void; dispose(): void }
 
 export const noise3 = /* glsl */ `
@@ -38,17 +39,18 @@ void main(){ float y = (vW.y-uEye)/52.; vec2 q = vec2(vW.x/52., y);
   return mesh;
 }
 
-export interface GroundLook { a: number; b: number; c: number; height: (x: number, z: number) => number; rough?: number; pattern?: 'ripples' | 'cracks' | 'polygons' | 'plain' | 'lava' | 'caustics'; scale?: number }
+export interface GroundLook { a: number; b: number; c: number; height: (x: number, z: number) => number; rough?: number; pattern?: 'ripples' | 'cracks' | 'polygons' | 'plain' | 'lava' | 'caustics' | 'dunes'; scale?: number; fine?: boolean }
 
 export function ground(look: GroundLook, uTime: THREE.IUniform, detail: number): THREE.Mesh {
-  const sx = detail > 2 ? 150 : 90, sz = detail > 2 ? 110 : 70;
+  const k = look.fine ? 1.9 : 1, sx = Math.round((detail > 2 ? 150 : 90) * k), sz = Math.round((detail > 2 ? 110 : 70) * k);
   const g = new THREE.PlaneGeometry(1, 1, sx, sz), p = g.attributes.position;
   for (let i = 0; i < p.count; i++) {
     const v = 0.5 + p.getY(i), z = 0.05 - (Math.pow(v, 2.1) * 95), x = p.getX(i) * (26 - z * 2.2);
     p.setXYZ(i, x, look.height(x, z) * THREE.MathUtils.smoothstep(-z, 0, 2.5), z);
+    if (v < 1e-4) p.setXYZ(i, x, -5, 0.05); // the cut face, so no sky shows under the turf
   }
   g.computeVertexNormals();
-  const kinds = { ripples: 1, cracks: 2, polygons: 3, plain: 0, lava: 4, caustics: 5 };
+  const kinds = { ripples: 1, cracks: 2, polygons: 3, plain: 0, lava: 4, caustics: 5, dunes: 6 };
   const m = new THREE.MeshStandardMaterial({ roughness: look.rough ?? 0.95 });
   m.onBeforeCompile = s => {
     Object.assign(s.uniforms, { uTime, uA: { value: new THREE.Color(look.a) }, uB: { value: new THREE.Color(look.b) }, uC: { value: new THREE.Color(look.c) }, uKind: { value: kinds[look.pattern ?? 'plain'] }, uScale: { value: look.scale ?? 1 } });
@@ -56,16 +58,16 @@ export function ground(look: GroundLook, uTime: THREE.IUniform, detail: number):
     s.fragmentShader = s.fragmentShader.replace('#include <common>', `#include <common>
 varying vec3 vG; uniform float uTime,uKind,uScale; uniform vec3 uA,uB,uC; ${noise3}
 vec3 vr(vec2 p){ vec2 i=floor(p), f=fract(p); float a=9.,b=9.,k=0.; for(int y=-1;y<=1;y++)for(int x=-1;x<=1;x++){ vec2 g=vec2(x,y); float r=hs(i+g); float d=length(g+vec2(r,hs(i+g+r+3.1))-f); if(d<a){b=a;a=d;k=r;}else if(d<b)b=d; } return vec3(a,b,k); }
-float relief(vec2 q){ q*=uScale; float h = fb(q*1.4)*.5+fb(q*6.)*.12;
+float relief(vec2 q){ q*=uScale; if(uKind==6.) return .5+.09*sin(q.y*11.+q.x*2.+fb(q*.7)*10.)+.05*fb(q*9.); float h = fb(q*1.4)*.5+fb(q*6.)*.12;
  if(uKind==1.||uKind==5.) h += .16*(.5+.5*sin(q.y*7.+fb(q*.8)*9.+q.x*.7)); if(uKind==2.||uKind==3.) { vec3 v=vr(q*(uKind==3.?.55:1.1)+fb(q)*.4); h += .3*smoothstep(0.,.09,v.y-v.x); } if(uKind==4.){ vec3 v=vr(q*.8+fb(q)*.7); h += .5*smoothstep(0.,.3,v.y-v.x)+.1*sin(q.x*9.+fb(q*2.)*12.); } return h; }`)
       .replace('#include <color_fragment>', `#include <color_fragment>
- vec2 gq = vG.xz; float gf = fb(gq*uScale*1.3), gr = relief(gq), fade = smoothstep(46.,4.,-vG.z);
+ vec2 gq = vG.xz; float gf = fb(gq*uScale*1.3), gr = relief(gq), fade = uKind==6. ? smoothstep(20.,3.,-vG.z) : smoothstep(46.,4.,-vG.z);
  diffuseColor.rgb = mix(uA,uB,smoothstep(.25,.7,gf)); diffuseColor.rgb = mix(diffuseColor.rgb,uC,smoothstep(.55,.8,fb(gq*uScale*.45+9.))*.7);
  diffuseColor.rgb *= mix(1., .55+.75*gr, fade); diffuseColor.rgb *= .9+.2*ns(gq*uScale*22.);`)
       .replace('#include <normal_fragment_maps>', `#include <normal_fragment_maps>
  { float e = .03; float h0 = gr; vec2 dh = vec2(relief(gq+vec2(e,0.))-h0, relief(gq+vec2(0.,e))-h0)/e*.42*fade; normal = normalize(normal - (viewMatrix*vec4(dh.x,0.,dh.y,0.)).xyz); }`)
       .replace('#include <emissivemap_fragment>', `
- if(uKind==4.){ vec2 q=gq*uScale; vec3 v=vr(q*.8+fb(q)*.7); float k = smoothstep(.16,0.,v.y-v.x)*smoothstep(.42,.7,fb(q*.35+3.)); totalEmissiveRadiance += vec3(5.,.9,.08)*k*(.75+.25*sin(uTime*.9+v.z*20.)); }
+ if(uKind==4.){ vec2 q=gq*uScale; vec3 v=vr(q*.8+fb(q)*.7); float far = smoothstep(4.,30.,-vG.z), k = smoothstep(mix(.09,.14,far),0.,v.y-v.x)*smoothstep(.52,.7,fb(q*.42+3.))*mix(1.,.55,far); k = max(k, smoothstep(.62,.72,fb(q*vec2(.5,.16)+uTime*.01+20.))*(.55+.45*fb(q*3.-uTime*.05))); totalEmissiveRadiance += mix(vec3(3.2,.42,.03),vec3(6.,1.7,.25),k)*k*(.8+.2*sin(uTime*.9+v.z*20.)); }
  if(uKind==5.){ vec2 q=gq*.7; float a = abs(sin(q.x*1.7+fb(q+uTime*.10)*6.)+sin(q.y*1.9+fb(q*1.2-uTime*.12)*6.)); totalEmissiveRadiance += diffuseColor.rgb*pow(max(0.,1.-a*.75),4.)*1.5*fade; }`);
   };
   m.customProgramCacheKey = () => 'ground';

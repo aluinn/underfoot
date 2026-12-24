@@ -27,7 +27,7 @@ export const life: Life[] = [
   { id: 'giant-horsetail', name: 'giant horsetails', from: 350, to: 290, where: ['swamp'], taxon: 'Calamitaceae' },
   { id: 'fern', name: 'ferns', from: 350, to: 0, where: ['swamp', 'floodplain'], minLatitude: 0, maxLatitude: 65, taxon: 'Polypodiopsida' },
   { id: 'griffinfly', name: 'griffinflies', from: 318, to: 270, where: ['swamp'], taxon: 'Meganisoptera' },
-  { id: 'conifer', name: 'conifers', from: 300, to: 0, where: [...wetLand, 'eruption', 'hot-soil'], taxon: 'Pinopsida' },
+  { id: 'conifer', name: 'conifers', from: 300, to: 0, where: [...wetLand, 'hot-soil'], taxon: 'Pinopsida' },
   { id: 'palm', name: 'mangrove palms', from: 66, to: 34, where: ['coast', 'floodplain'], maxLatitude: 55, taxon: 'Nypa' },
   { id: 'broadleaf', name: 'broadleaf trees', from: 90, to: 0, where: [...wetLand, 'hot-soil', 'swamp'], maxLatitude: 65, taxon: 'Magnoliopsida' },
   { id: 'sauropod', name: 'long-necked dinosaurs', from: 200, to: 66.1, where: ['floodplain'], taxon: 'Sauropoda' },
