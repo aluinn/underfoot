@@ -19,12 +19,21 @@ Checked on 24 December 2026 by calling each service for all 13 test places. The 
 | [Paleobiology Database](https://paleobiodb.org) | Fossils found nearby | Yes, 0.5 s | Empty at sea. The licence is not on the pages we could read; [Creative Commons reports it](https://creativecommons.org/2013/12/19/paleobiology-database-now-cc-by/) | CC BY 4.0 |
 | [Nominatim](https://nominatim.org) | Search and area names | Yes | 1 call a second, no search-as-you-type | ODbL, © OpenStreetMap contributors |
 | [OpenFreeMap](https://openfreemap.org) | The map behind the pin | Yes | No service guarantee | OpenFreeMap © OpenMapTiles, data from OpenStreetMap |
+| [ESA WorldCover 2021](https://esa-worldcover.org) | What covers the ground today, so the opening scene fits | Yes. Read in small pieces from the public AWS copy | Nothing at sea. ESA's own map service refused connections | CC BY 4.0. © ESA WorldCover project, contains modified Copernicus Sentinel data |
 
 ## Published sources, read by hand
 - [Geology of London](https://webapps.bgs.ac.uk/memoirs/docs/B06069.html) (BGS memoir): thickness table for London.
 - [Reading district](https://webapps.bgs.ac.uk/memoirs/docs/B06128.html) (BGS memoir): the Sonning Eye borehole.
 - [Sand and gravel around Sonning](https://nora.nerc.ac.uk/534831/1/B02560_32_Sonning.pdf): Long Ait and Model Farm, as given in the brief.
 - [Giant's Causeway](https://www.geosociety.org/gsa-today/july-2026/giants-causeway-northern-ireland) (GSA Today, 2026): lava thicknesses.
+
+## London underground
+Built once into `src/data/london.json` by `scripts/build-london.ts`; nothing is fetched while you use it.
+- **Tube tunnels, stations, Fleet, Tyburn and Walbrook:** OpenStreetMap. Open Database Licence 1.0, © OpenStreetMap contributors. The data file stays under that licence. Sidings and depots are left out.
+- **Platform depths:** Transport for London's released spreadsheet, [FOI-0493-2223](https://tfl.gov.uk/corporate/transparency/freedom-of-information/foi-request-detail?referenceId=FOI-0493-2223). It lists ground and rail heights, with rail heights raised by 100 m. We read that offset from the numbers: it gives 59 m at Hampstead, matching the published figure. The page states no reuse licence, so we use the facts with a link.
+- **Roman street level, about 7 m down:** [Bank of England Museum](https://www.bankofengland.co.uk/museum/online-collections/blog/archaeology-at-the-bank-of-england).
+- **Roman wall:** a rough outline drawn between its gates, using positions from Wikipedia. The river side is our approximation.
+- **Not found:** depths for the buried rivers, or for tunnels between stations. The app says so.
 
 ## Dropped
 - **National Library of Scotland map layers.** They need a MapTiler account and are non-commercial. We link to the NLS viewer.
